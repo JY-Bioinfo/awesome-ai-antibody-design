@@ -1,0 +1,123 @@
+# Data resources: plm corpora - 4 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: bfd
+  name: Big Fantastic Database
+  aliases:
+  - BFD
+  url: https://bfd.mmseqs.com
+  content_type:
+  - sequence
+  access: open
+  license: null
+  key_papers:
+  - 10.1038/s41467-018-04964-5
+  related_methods:
+  - alphafold2
+  - prottrans
+  tags:
+  - general_protein
+  - pretraining_corpus
+  - msa_conditioning
+  - dataset
+  keywords:
+  - clustered metagenomic and reference sequences
+  - linclust linear time clustering
+  - profile hmms for msa search
+  - deep alignments for structure prediction
+  - billions of sequences clustered
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: esm_atlas
+  name: ESM Metagenomic Atlas
+  url: https://esmatlas.com/
+  content_type:
+  - structure
+  - sequence
+  access: open
+  license: null
+  key_papers:
+  - 10.1126/science.ade2574
+  related_methods:
+  - esm_2_esmfold
+  tags:
+  - general_protein
+  - structure_prediction
+  - protein_language_model
+  - dataset
+  keywords:
+  - predicted metagenomic protein structures
+  - hundreds of millions of predictions
+  - single sequence folding at scale
+  - plddt and ptm confidence records
+  - structures for uncharacterised families
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: mgnify
+  name: MGnify
+  url: https://www.ebi.ac.uk/metagenomics
+  content_type:
+  - sequence
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/nar/gkac1080
+  related_methods:
+  - esm_2_esmfold
+  tags:
+  - general_protein
+  - pretraining_corpus
+  - dataset
+  keywords:
+  - microbiome sequence data resource
+  - assembled metagenomic protein catalogues
+  - environmental sequence diversity
+  - source corpus for metagenomic folding
+  - analysis pipelines and taxonomies
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: uniref
+  name: UniRef
+  url: https://www.uniprot.org/help/uniref
+  content_type:
+  - sequence
+  access: open
+  license: CC-BY-4.0
+  license_url: https://rest.uniprot.org/help/license
+  license_quote: License We have chosen to apply the [Creative Commons Attribution 4.0 International
+    (CC BY 4.0) License](https://creativecommons.org/licenses/by/4.0/) to all copyrightable parts
+    of our databases.
+  license_verified_on: '2026-08-15'
+  key_papers:
+  - 10.1093/bioinformatics/btu739
+  related_methods:
+  - esm_2_esmfold
+  - esm_1b
+  - prottrans
+  - ankh
+  tags:
+  - general_protein
+  - pretraining_corpus
+  - dataset
+  keywords:
+  - clustered uniprot sequence sets
+  - uniref100 uniref90 and uniref50
+  - redundancy reduced pretraining corpus
+  - cluster representative sequences
+  - sequence similarity thresholds
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: official_page

@@ -1,0 +1,180 @@
+# Data resources: antibody structure - 5 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abdb
+  name: AbDb, antibody structure database
+  aliases:
+  - AbDb
+  - abYbank
+  url: http://www.abybank.org/abdb/
+  content_type:
+  - structure
+  - complex_structure
+  - annotation
+  access: open
+  license: null
+  bulk_download: true
+  key_papers:
+  - 10.1093/database/bay040
+  related_methods:
+  - abodybuilder
+  - pigs
+  - kotai_antibody_builder
+  tags:
+  - antibody
+  - structure_prediction
+  - dataset
+  keywords:
+  - abdb
+  - pdb-derived antibody structures
+  - redundant and non-redundant sets
+  - numbered fv regions
+  - abybank
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: imgt_3dstructure_db
+  name: IMGT/3Dstructure-DB
+  url: https://www.imgt.org/3Dstructure-DB/
+  content_type:
+  - structure
+  - complex_structure
+  - annotation
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/nar/gkp946
+  related_methods:
+  - imgt_unique_numbering
+  tags:
+  - antibody
+  - tcr
+  - sequence_numbering
+  - dataset
+  keywords:
+  - imgt numbered receptor structures
+  - antibody tcr and mhc entries
+  - contact analysis between domains
+  - domaingapalign sequence to structure
+  - standardised gene and allele labels
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: sabdab
+  name: Structural Antibody Database
+  aliases:
+  - SAbDab
+  - SAbDab-nano
+  url: https://sabdab.opig.stats.ox.ac.uk/
+  content_type:
+  - structure
+  - complex_structure
+  - affinity
+  - benchmark_split
+  scale: grown from 1,624 entries at first publication (2013) to over 5,400 by the 2022 update
+    paper, tracking new PDB depositions at roughly 100+ structures per week; SAbDab-nano tracks
+    nanobodies separately
+  paired: true
+  access: open
+  license: CC-BY-4.0
+  license_url: https://europepmc.org/article/MED/34986602
+  license_quote: SAbDab and SAbDab-nano can be accessed freely online under a CC-BY 4.0 license
+    at opig.stats.ox.ac.uk/webapps/newsabdab/ or at opig.stats.ox.ac.uk/webapps/newsabdab/nano
+    respectively.
+  license_verified_on: '2026-08-13'
+  update_cadence: weekly
+  bulk_download: true
+  key_papers:
+  - 10.1093/nar/gkt1043
+  - 10.1093/nar/gkab1050
+  related_methods:
+  - immunebuilder_abodybuilder2
+  - igfold
+  - h3_opt
+  - diffab
+  - iggm
+  - rfantibody
+  tags:
+  - antibody
+  - nanobody_vhh
+  - dataset
+  - benchmark
+  keywords:
+  - sabdab
+  - curated pdb antibody subset
+  - structural antibody database
+  - nanobody subset
+  - weekly updates
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: publisher_page
+- id: sabdab_nano
+  name: SAbDab-nano
+  url: https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/sabdab/nano/
+  content_type:
+  - structure
+  - complex_structure
+  - annotation
+  access: open
+  license: null
+  update_cadence: weekly
+  bulk_download: true
+  key_papers:
+  - 10.1093/nar/gkab1050
+  related_methods:
+  - immunebuilder_abodybuilder2
+  tags:
+  - nanobody_vhh
+  - structure_prediction
+  - dataset
+  - open_source
+  keywords:
+  - nanobody structures
+  - single domain antibody subset of sabdab
+  - weekly refreshed structural annotation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: therasabdab
+  name: Therapeutic Structural Antibody Database
+  aliases:
+  - Thera-SAbDab
+  url: https://sabdab.opig.stats.ox.ac.uk/therasabdab/
+  content_type:
+  - sequence
+  - structure
+  - clinical
+  scale: 461 unique therapeutics with mapped variable-domain sequences out of 558 INNs tracked,
+    as of 18 July 2019 in the original publication; synchronised weekly with SAbDab since
+  paired: true
+  access: open
+  license: null
+  update_cadence: weekly
+  bulk_download: true
+  key_papers:
+  - 10.1093/nar/gkz827
+  related_methods:
+  - jain_et_al_2017_pnas
+  tags:
+  - antibody
+  - developability
+  - dataset
+  keywords:
+  - thera-sabdab
+  - clinical-stage antibodies
+  - who inn list
+  - therapeutic sequences
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found

@@ -1,0 +1,206 @@
+# Reading: books - 5 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/reading.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/reading.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: book_antibody_engineering_mimb
+  name: Antibody Engineering
+  resource_type: book
+  year: 2026
+  publisher: Springer US
+  series: Methods in Molecular Biology
+  identifiers:
+    doi: 10.1007/978-1-0716-5041-7
+    isbn13: '9781071650417'
+  covers:
+  - library_repertoire
+  - epitope_paratope
+  - affinity_maturation
+  - developability
+  - generative_design
+  - physics_cadd
+  - humanization_immunogenicity
+  access: paywalled
+  tags:
+  - antibody
+  - book
+  - protocol
+  - affinity_maturation
+  - developability
+  - humanization
+  - epitope_prediction
+  - library_design
+  - high_throughput_screening
+  - docking
+  keywords:
+  - imgt nomenclature and unique numbering
+  - deep learning and physics-based antibody design
+  - epitope prediction by in silico docking
+  - computational affinity maturation workflow
+  - fab and scfv phage display library construction
+  - phage and mammalian display screening
+  - ribosome display
+  - yeast display with competitive facs
+  - transient expression in mammalian cells
+  - biacore spr affinity measurement
+  - epitope binning
+  - abmap epitope profiling
+  - ultra-dilute self-association measurement
+  - ph-dependent fcrn binding by spr
+  - edited volume nevoltris and ollier
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: book_computer_aided_antibody_design
+  name: Computer-Aided Antibody Design
+  resource_type: book
+  year: 2023
+  publisher: Springer US
+  series: Methods in Molecular Biology
+  identifiers:
+    doi: 10.1007/978-1-0716-2609-2
+    isbn13: '9781071626092'
+  covers:
+  - folding
+  - conformational_ensembles
+  - md_simulation
+  - physics_cadd
+  - epitope_paratope
+  - developability
+  - humanization_immunogenicity
+  - library_repertoire
+  access: paywalled
+  tags:
+  - antibody
+  - nanobody_vhh
+  - book
+  - protocol
+  - molecular_dynamics
+  - cdr_loop_modelling
+  - epitope_prediction
+  - developability
+  - immunogenicity
+  - thermostability
+  - docking
+  keywords:
+  - imgt at 30 years
+  - cdr-h3 classification in vhh domains
+  - cdr3 loop modelling
+  - molecular dynamics of antigen-antibody interaction
+  - geometric simulation of conformational dynamics
+  - pitha immunogenicity web tool
+  - thermal stability of single-domain antibodies
+  - asparagine deamidation prediction
+  - structure-based developability optimisation
+  - b-cell epitope prediction and design
+  - haddock information-driven modelling
+  - structural modelling of adaptive immune responses
+  - antibody stability engineering
+  - edited volume tsumoto and kuroda
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: chapter_antibody_humanization
+  name: Antibody Humanization
+  resource_type: protocol_chapter
+  year: 2026
+  publisher: Springer US
+  series: Methods in Molecular Biology
+  identifiers:
+    doi: 10.1007/978-1-0716-5041-7_17
+  covers:
+  - humanization_immunogenicity
+  - developability
+  access: paywalled
+  tags:
+  - antibody
+  - protocol
+  - humanization
+  - humanness
+  - immunogenicity
+  - developability
+  keywords:
+  - human acceptor template selection
+  - murine residue retention
+  - cdr grafting
+  - framework residues supporting cdr structure
+  - anti-drug antibody response
+  - physicochemical optimisation during humanization
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: chapter_computational_affinity_maturation
+  name: Antibody Affinity Maturation by Computational Design
+  resource_type: protocol_chapter
+  year: 2026
+  publisher: Springer US
+  series: Methods in Molecular Biology
+  identifiers:
+    doi: 10.1007/978-1-0716-5041-7_4
+  covers:
+  - affinity_maturation
+  - folding
+  - physics_cadd
+  - developability
+  access: paywalled
+  tags:
+  - antibody
+  - protocol
+  - affinity_maturation
+  - structure_prediction
+  - complex_prediction
+  - affinity
+  - stability
+  - developability
+  keywords:
+  - bottom-up workflow without known structures
+  - antibody structure prediction
+  - antibody-antigen complex prediction
+  - affinity prediction
+  - stability and developability prediction
+  - affinity-matured variant selection
+  - guidance notes and best practices
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: chapter_therapeutic_antibody_profiler
+  name: The Therapeutic Antibody Profiler for Computational Developability Assessment
+  resource_type: protocol_chapter
+  year: 2022
+  publisher: Springer US
+  series: Methods in Molecular Biology
+  identifiers:
+    doi: 10.1007/978-1-0716-1450-1_5
+  covers:
+  - developability
+  - folding
+  access: paywalled
+  tags:
+  - antibody
+  - protocol
+  - developability
+  - web_server
+  - homology_modelling
+  - surface_representation
+  - solubility
+  - specificity
+  - aggregation
+  keywords:
+  - therapeutic antibody profiler
+  - five developability-linked surface descriptors
+  - clinical-stage therapeutic reference distributions
+  - variable domain sequence to structural model
+  - physicochemical druglikeness flags
+  - high-throughput developability assessment
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found

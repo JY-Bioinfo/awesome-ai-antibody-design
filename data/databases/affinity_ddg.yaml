@@ -1,0 +1,139 @@
+# Data resources: affinity ddg - 4 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abbind
+  name: AB-Bind
+  url: https://github.com/sarahsirin/AB-Bind-Database
+  content_type:
+  - ddg
+  - affinity
+  - complex_structure
+  paired: true
+  access: open
+  license: null
+  bulk_download: true
+  key_papers:
+  - 10.1002/pro.2829
+  related_methods:
+  - abdesign
+  tags:
+  - antibody
+  - ddg_prediction
+  - affinity
+  - dataset
+  keywords:
+  - ab-bind
+  - antibody-antigen mutations
+  - binding free energy change
+  - interface mutations
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: alphaseq
+  name: AlphaSeq antibody affinity dataset
+  aliases:
+  - AlphaSeq
+  url: https://doi.org/10.5281/zenodo.5095284
+  content_type:
+  - affinity
+  - sequence
+  - benchmark_split
+  scale: binding measurements for 104,972 antibody sequences against a SARS-CoV-2 target peptide
+  access: open
+  license: CC-BY-4.0
+  license_url: https://doi.org/10.5281/zenodo.5095284
+  license_quote: Zenodo record 10.5281/zenodo.5095284 states license id "cc-by-4.0".
+  license_verified_on: '2026-08-13'
+  update_cadence: static
+  bulk_download: true
+  key_papers:
+  - 10.1038/s41597-022-01779-4
+  related_methods:
+  - gearbind
+  - rde_network
+  tags:
+  - antibody
+  - affinity
+  - high_throughput_screening
+  - dataset
+  keywords:
+  - alphaseq
+  - quantitative binding assay
+  - yeast-based multiplexed assay
+  - sars-cov-2 target
+  - affinity regression labels
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page
+- id: proximate
+  name: PROXiMATE
+  aliases:
+  - PROXiMATE
+  url: https://www.iitm.ac.in/bioinfo/PROXiMATE/
+  content_type:
+  - ddg
+  - affinity
+  - complex_structure
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/bioinformatics/btx312
+  related_methods:
+  - mutabind2
+  - flex_ddg
+  tags:
+  - general_protein
+  - ddg_prediction
+  - affinity
+  - dataset
+  keywords:
+  - proximate
+  - mutant protein-protein complexes
+  - thermodynamics and kinetics
+  - association and dissociation rates
+  - experimental ddg
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: skempi2
+  name: SKEMPI 2.0
+  aliases:
+  - SKEMPI
+  url: https://life.bsc.es/pid/skempi2
+  content_type:
+  - ddg
+  - affinity
+  - complex_structure
+  scale: 7,085 mutations (provider page, checked 2026-08-13)
+  access: open
+  license: null
+  bulk_download: true
+  key_papers:
+  - 10.1093/bioinformatics/bty635
+  related_methods:
+  - mint
+  - abdesign
+  tags:
+  - general_protein
+  - ddg_prediction
+  - affinity
+  - dataset
+  keywords:
+  - skempi 2.0
+  - mutation thermodynamics
+  - binding free energy change
+  - protein complexes
+  - alanine scanning
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found

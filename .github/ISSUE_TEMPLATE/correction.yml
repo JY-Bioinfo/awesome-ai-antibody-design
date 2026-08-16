@@ -1,0 +1,59 @@
+name: Correction
+description: A recorded fact is wrong or has gone stale (DOI, licence, venue, repository URL, scale)
+title: "correction: <entry id> <field>"
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections are merged before they are debated. The only thing needed is a URL that
+        shows the current state of the source.
+
+  - type: input
+    id: entry_id
+    attributes:
+      label: Entry id
+      description: The `id` field, for example `rfantibody` or `plabdab`
+      placeholder: rfantibody
+    validations:
+      required: true
+
+  - type: input
+    id: field
+    attributes:
+      label: Field
+      description: Which field is wrong, for example `paper.doi`, `code.license`, `license`, `scale`
+      placeholder: code.license
+    validations:
+      required: true
+
+  - type: textarea
+    id: recorded
+    attributes:
+      label: What the catalogue currently says
+    validations:
+      required: true
+
+  - type: textarea
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence URL
+      description: The page, licence file or DOI that shows the correct value. Required.
+      placeholder: https://github.com/org/repo/blob/main/LICENSE
+    validations:
+      required: true
+
+  - type: input
+    id: checked_on
+    attributes:
+      label: Date you checked the evidence
+      placeholder: 2026-08-13
+    validations:
+      required: true

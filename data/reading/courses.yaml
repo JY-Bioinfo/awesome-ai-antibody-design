@@ -1,0 +1,109 @@
+# Reading: courses - 3 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/reading.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/reading.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: course_ebi_alphafold_practical_guide
+  name: 'AlphaFold: A practical guide'
+  resource_type: course
+  year: 2025
+  publisher: EMBL-EBI
+  identifiers:
+    url: https://www.ebi.ac.uk/training/online/courses/alphafold/
+  covers:
+  - folding
+  access: open
+  license: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_quote: All materials are free cultural works licensed under a Creative Commons Attribution
+    4.0 International (CC BY 4.0) license, except where further licensing details are provided.
+  license_verified_on: '2026-08-15'
+  tags:
+  - general_protein
+  - course
+  - structure_prediction
+  - msa_conditioning
+  - uncertainty_quantification
+  keywords:
+  - how alphafold works
+  - experimental validation of predictions
+  - alphafold protein structure database access
+  - confidence metric interpretation
+  - choosing a structure prediction route
+  - activities quizzes and videos
+  verified:
+    'on': '2026-08-15'
+    id_source: publisher_page
+    license_source: official_page
+- id: course_stanford_cs279_biomolecules
+  name: 'CS279: Structure and Organization of Biomolecules and Cells'
+  resource_type: course
+  year: 2024
+  publisher: Stanford University
+  identifiers:
+    url: https://web.stanford.edu/class/cs279/
+  covers:
+  - folding
+  - md_simulation
+  - physics_cadd
+  - generative_design
+  - conformational_ensembles
+  access: open
+  tags:
+  - general_protein
+  - course
+  - structure_prediction
+  - molecular_dynamics
+  - docking
+  - de_novo_design
+  - single_particle_reconstruction
+  keywords:
+  - atomic-level molecular modeling methods
+  - structure prediction and molecular dynamics
+  - docking and protein design
+  - x-ray crystallography and cryo-electron microscopy
+  - biomolecular motions and function
+  - computational analysis of experimental measurements
+  verified:
+    'on': '2026-08-15'
+    id_source: publisher_page
+    license_source: none_found
+- id: notes_deep_learning_molecules_materials
+  name: Deep Learning for Molecules and Materials
+  resource_type: lecture_notes
+  year: 2022
+  publisher: Living Journal of Computational Molecular Science
+  identifiers:
+    doi: 10.33011/livecoms.3.1.1499
+    url: https://dmol.pub/
+  covers:
+  - geometric_dl
+  - force_fields
+  access: open
+  tags:
+  - general_ml
+  - small_molecule
+  - book
+  - graph_neural_network
+  - equivariant_network
+  - variational_autoencoder
+  - normalizing_flow
+  - interpretability
+  - energy_and_force_prediction
+  keywords:
+  - living textbook on deep learning for chemistry
+  - graph neural networks chapter
+  - input data and equivariances
+  - equivariant neural networks chapter
+  - explaining predictions
+  - attention layers
+  - modern molecular neural networks
+  - predicting dft energies with gnns
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found

@@ -1,0 +1,409 @@
+# Molecular dynamics and free-energy simulation - 14 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: cg_mab_viscosity
+  name: Coarse-grained simulation of concentrated mAb viscosity
+  route: md_simulation
+  year: 2020
+  venue: Molecular Pharmaceutics
+  venue_type: journal
+  paper:
+    title: Coarse-Grained Molecular Dynamics Simulations for Understanding the Impact of Short-Range
+      Anisotropic Attractions on Structure and Viscosity of Concentrated Monoclonal Antibody Solutions
+    doi: 10.1021/acs.molpharmaceut.9b00960
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - coarse_grained
+  - molecular_dynamics
+  - viscosity
+  - developability
+  keywords:
+  - coarse-grained mab model
+  - anisotropic attraction
+  - high concentration viscosity
+  - self-association
+  - cluster formation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: clark_fep_bnab
+  name: FEP for broadly neutralizing antibody binding
+  route: md_simulation
+  year: 2017
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: Free Energy Perturbation Calculation of Relative Binding Free Energy between Broadly
+      Neutralizing Antibodies and the gp120 Glycoprotein of HIV-1
+    doi: 10.1016/j.jmb.2016.11.021
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - free_energy_perturbation
+  - molecular_dynamics
+  - affinity
+  - ddg_prediction
+  keywords:
+  - fep+
+  - broadly neutralizing antibodies
+  - gp120 glycoprotein
+  - relative binding free energy
+  - hiv-1 antibody optimisation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: clark_fep_charge_change
+  name: FEP for charge-changing interface mutations
+  route: md_simulation
+  year: 2019
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: Relative Binding Affinity Prediction of Charge-Changing Sequence Mutations with FEP
+      in Protein-Protein Interfaces
+    doi: 10.1016/j.jmb.2019.02.003
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - free_energy_perturbation
+  - molecular_dynamics
+  - affinity
+  - ddg_prediction
+  keywords:
+  - charge-changing mutations
+  - alchemical transformation
+  - protein-protein interface fep
+  - co-alchemical ion
+  - net charge correction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: developability_index
+  name: Developability Index
+  route: md_simulation
+  year: 2012
+  venue: Journal of Pharmaceutical Sciences
+  venue_type: journal
+  paper:
+    title: 'Developability Index: A Rapid In Silico Tool for the Screening of Antibody Aggregation
+      Propensity'
+    doi: 10.1002/jps.22758
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - molecular_dynamics
+  - aggregation
+  - developability
+  - solubility
+  keywords:
+  - developability index
+  - sap and net charge combination
+  - aggregation propensity screening
+  - in silico developability score
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: fq_cdr_ensembles_vs_xray
+  name: CDR loops as solution ensembles versus canonical clusters
+  route: md_simulation
+  year: 2020
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: Antibody CDR loops as ensembles in solution vs. canonical clusters from X-ray structures
+    doi: 10.1080/19420862.2020.1744328
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - molecular_dynamics
+  - conformational_ensemble
+  - cdr_loop_modelling
+  - structure_prediction
+  keywords:
+  - cdr solution ensembles
+  - canonical cluster transitions
+  - crystal structure snapshots
+  - loop state interconversion
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: fq_cdrh3_ensembles
+  name: CDR-H3 conformational ensembles and binding properties
+  route: md_simulation
+  year: 2019
+  venue: Frontiers in Immunology
+  venue_type: journal
+  paper:
+    title: Characterizing the Diversity of the CDR-H3 Loop Conformational Ensembles in Relationship
+      to Antibody Binding Properties
+    doi: 10.3389/fimmu.2018.03065
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - molecular_dynamics
+  - enhanced_sampling
+  - conformational_ensemble
+  - cdr_loop_modelling
+  keywords:
+  - cdr-h3 ensemble
+  - accelerated molecular dynamics
+  - loop flexibility
+  - binding site diversity
+  - germline versus matured
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: fq_conformational_selection
+  name: CDR-H3 conformational selection upon binding
+  route: md_simulation
+  year: 2019
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: CDR-H3 loop ensemble in solution - conformational selection upon antibody binding
+    doi: 10.1080/19420862.2019.1618676
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - molecular_dynamics
+  - conformational_ensemble
+  - cdr_loop_modelling
+  - affinity
+  keywords:
+  - conformational selection
+  - cdr-h3 solution ensemble
+  - bound state pre-existing
+  - induced fit comparison
+  - markov state model
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: fq_paratope_states
+  name: Paratope states improve structure prediction and docking
+  route: md_simulation
+  year: 2022
+  venue: Structure
+  venue_type: journal
+  paper:
+    title: Paratope states in solution improve structure prediction and docking
+    doi: 10.1016/j.str.2021.11.001
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - molecular_dynamics
+  - conformational_ensemble
+  - docking
+  - complex_prediction
+  keywords:
+  - paratope states
+  - ensemble docking input
+  - vh-vl orientation states
+  - structure prediction improvement
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: fq_rigidification_maturation
+  name: Local and global rigidification upon affinity maturation
+  route: md_simulation
+  year: 2020
+  venue: Frontiers in Molecular Biosciences
+  venue_type: journal
+  paper:
+    title: Local and Global Rigidification Upon Antibody Affinity Maturation
+    doi: 10.3389/fmolb.2020.00182
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - molecular_dynamics
+  - conformational_ensemble
+  - affinity_maturation
+  - affinity
+  keywords:
+  - rigidification
+  - germline to mature
+  - entropy reduction
+  - paratope preorganisation
+  - affinity maturation mechanism
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: metadynamics
+  name: Metadynamics
+  route: md_simulation
+  year: 2002
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Escaping free-energy minima
+    doi: 10.1073/pnas.202427399
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - enhanced_sampling
+  - conformational_ensemble
+  - no_code
+  keywords:
+  - metadynamics
+  - collective variables
+  - history-dependent bias
+  - free energy surface reconstruction
+  - escaping free-energy minima
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: mmpbsa_mmgbsa_review
+  name: MM/PBSA and MM/GBSA end-state methods
+  route: md_simulation
+  year: 2015
+  venue: Expert Opinion on Drug Discovery
+  venue_type: journal
+  paper:
+    title: The MM/PBSA and MM/GBSA methods to estimate ligand-binding affinities
+    doi: 10.1517/17460441.2015.1032936
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - mmpbsa
+  - molecular_dynamics
+  - affinity
+  - review
+  - no_code
+  keywords:
+  - mm/pbsa
+  - mm/gbsa
+  - end-state free energy
+  - implicit solvent
+  - entropy approximation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: mmpbsa_protein_protein
+  name: MM/PBSA and MM/GBSA for protein-protein complexes
+  route: md_simulation
+  year: 2016
+  venue: Physical Chemistry Chemical Physics
+  venue_type: journal
+  paper:
+    title: Assessing the performance of the MM/PBSA and MM/GBSA methods. 6. Capability to predict
+      protein-protein binding free energies and re-rank binding poses generated by protein-protein
+      docking
+    doi: 10.1039/c6cp03670h
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - mmpbsa
+  - molecular_dynamics
+  - implicit_solvent
+  - interface_scoring
+  - affinity
+  - no_code
+  keywords:
+  - mm/pbsa protein-protein binding free energy
+  - mm/gbsa pose rescoring
+  - protein-protein docking decoy ranking
+  - solute dielectric constant setting
+  - end-point free energy calculation
+  - interior dielectric constant scan
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: replica_exchange_md
+  name: Replica-exchange molecular dynamics
+  route: md_simulation
+  year: 1999
+  venue: Chemical Physics Letters
+  venue_type: journal
+  paper:
+    title: Replica-exchange molecular dynamics method for protein folding
+    doi: 10.1016/s0009-2614(99)01123-9
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - enhanced_sampling
+  - conformational_ensemble
+  - no_code
+  keywords:
+  - replica exchange
+  - parallel tempering
+  - temperature ladder
+  - enhanced conformational sampling
+  - protein folding simulation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: spatial_aggregation_propensity
+  name: Spatial Aggregation Propensity
+  route: md_simulation
+  year: 2009
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Design of therapeutic proteins with enhanced stability
+    doi: 10.1073/pnas.0904191106
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - molecular_dynamics
+  - aggregation
+  - developability
+  - thermostability
+  keywords:
+  - spatial aggregation propensity
+  - sap
+  - dynamic hydrophobic exposure
+  - aggregation-prone region
+  - therapeutic protein stability
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified

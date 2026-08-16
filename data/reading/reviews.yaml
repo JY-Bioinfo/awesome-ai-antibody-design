@@ -1,0 +1,1046 @@
+# Reading: reviews - 33 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/reading.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/reading.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: review_ammar_2026_monoclonal_ai_tools
+  name: Artificial intelligence advancements in monoclonal antibody development technology
+  resource_type: review
+  year: 2026
+  publisher: Frontiers in Immunology
+  identifiers:
+    doi: 10.3389/fimmu.2026.1802038
+  covers:
+  - generative_design
+  - epitope_paratope
+  - affinity_maturation
+  - folding
+  - developability
+  access: open
+  tags:
+  - antibody
+  - review
+  - de_novo_design
+  - epitope_prediction
+  - paratope_prediction
+  - affinity
+  - structure_prediction
+  - developability
+  keywords:
+  - ai-driven in silico antibody tools
+  - antibody sequence design
+  - epitope-paratope prediction
+  - affinity optimisation
+  - developability assessment
+  - integration with experimental validation
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_bai_2023_ai_antibody_discovery
+  name: 'Accelerating antibody discovery and design with artificial intelligence: Recent advances
+    and prospects'
+  resource_type: review
+  year: 2023
+  publisher: Seminars in Cancer Biology
+  identifiers:
+    doi: 10.1016/j.semcancer.2023.06.005
+  covers:
+  - folding
+  - epitope_paratope
+  - developability
+  - generative_design
+  access: paywalled
+  tags:
+  - antibody
+  - review
+  - structure_prediction
+  - interface_scoring
+  - developability
+  - de_novo_design
+  keywords:
+  - machine learning predictors of antibody structure
+  - antigen interface interaction prediction
+  - developability evaluation
+  - preclinical and clinical stage ml antibodies
+  - fully computational antibody design
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_bielska_2025_protein_design_discovery
+  name: Applying computational protein design to therapeutic antibody discovery - current state
+    and perspectives
+  resource_type: review
+  year: 2025
+  publisher: Frontiers in Immunology
+  identifiers:
+    doi: 10.3389/fimmu.2025.1571371
+  covers:
+  - generative_design
+  - epitope_paratope
+  - folding
+  - closed_loop
+  access: open
+  tags:
+  - antibody
+  - review
+  - de_novo_design
+  - epitope_targeted_design
+  - structure_prediction
+  - diffusion_model
+  - protein_language_model
+  keywords:
+  - computational protein design applied to antibodies
+  - antigen-specific binder discovery
+  - unique structural biology of antibodies
+  - in silico molecule design
+  - drug discovery process context
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_buchanan_2025_smart_antibodies_genai
+  name: 'How to think about designing smart antibodies in the age of genAI: integrating biology,
+    technology, and experience'
+  resource_type: review
+  year: 2025
+  publisher: mAbs
+  identifiers:
+    doi: 10.1080/19420862.2025.2490790
+  covers:
+  - generative_design
+  - developability
+  - closed_loop
+  access: open
+  tags:
+  - antibody
+  - review
+  - de_novo_design
+  - developability
+  - multi_objective_optimisation
+  - specificity
+  keywords:
+  - smart biologics mechanisms of action
+  - targeting antagonism and agonism
+  - target-independent function
+  - genai antibody design strategy
+  - real-world drug discovery challenges
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_casp15_assessment_2023
+  name: Critical assessment of methods of protein structure prediction (CASP)-Round XV
+  resource_type: review
+  year: 2023
+  publisher: 'Proteins: Structure, Function, and Bioinformatics'
+  identifiers:
+    doi: 10.1002/prot.26617
+  covers:
+  - folding
+  - benchmarks
+  - conformational_ensembles
+  access: open
+  tags:
+  - general_protein
+  - review
+  - benchmark
+  - structure_prediction
+  - complex_prediction
+  - msa_conditioning
+  - ensemble_prediction
+  keywords:
+  - casp round xv results
+  - alphafold2 at the core of successful methods
+  - default protocol covers two thirds of targets
+  - more extensive sampling required
+  - community experiment every two years
+  - deep learning driven progress
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_cia_2023_bcell_epitope_assessment
+  name: Critical review of conformational B-cell epitope prediction methods
+  resource_type: review
+  year: 2023
+  publisher: Briefings in Bioinformatics
+  identifiers:
+    doi: 10.1093/bib/bbac567
+  covers:
+  - epitope_paratope
+  - benchmarks
+  access: open
+  tags:
+  - antibody
+  - antigen
+  - review
+  - benchmark
+  - epitope_prediction
+  - web_server
+  keywords:
+  - nine conformational b-cell epitope webservers
+  - over 250 antibody-antigen structures
+  - randomly generated surface patch baseline
+  - consensus strategy assessment
+  - sars-cov-2 spike case study
+  - evaluation methodology for predictors
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_foundation_models_atomistic_2026
+  name: Foundation models for atomistic simulation of chemistry and materials
+  resource_type: review
+  year: 2026
+  publisher: Nature Reviews Chemistry
+  identifiers:
+    doi: 10.1038/s41570-025-00793-5
+  covers:
+  - force_fields
+  - md_simulation
+  - geometric_dl
+  access: paywalled
+  tags:
+  - general_ml
+  - review
+  - machine_learning_potential
+  - transfer_learning
+  - transformer
+  - energy_and_force_prediction
+  - force_field
+  keywords:
+  - foundation models for atomistic simulation
+  - data and parameter scaling
+  - transferable interatomic potentials
+  - fine-tuning to downstream observables
+  - development and evaluation criteria
+  - emergent capabilities
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_guarra_2023_immunology_vaccinology
+  name: 'Computational Methods in Immunology and Vaccinology: Design and Development of Antibodies
+    and Immunogens'
+  resource_type: review
+  year: 2023
+  publisher: Journal of Chemical Theory and Computation
+  identifiers:
+    doi: 10.1021/acs.jctc.3c00513
+  covers:
+  - physics_cadd
+  - md_simulation
+  - epitope_paratope
+  - generative_design
+  access: open
+  tags:
+  - antibody
+  - antigen
+  - review
+  - epitope_prediction
+  - molecular_dynamics
+  - de_novo_design
+  - immunogenicity
+  keywords:
+  - antibody and immunogen design
+  - b-cell and t-cell epitope identification
+  - structure- and physics-based models
+  - tumor-associated antigens
+  - engineering tailored immunological properties
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_hie_2022_adaptive_machine_learning
+  name: Adaptive machine learning for protein engineering
+  resource_type: review
+  year: 2022
+  publisher: Current Opinion in Structural Biology
+  identifiers:
+    doi: 10.1016/j.sbi.2021.11.002
+  covers:
+  - closed_loop
+  - plm
+  - affinity_maturation
+  access: open
+  tags:
+  - general_protein
+  - review
+  - active_learning
+  - bayesian_optimisation
+  - uncertainty_quantification
+  - supervised_regression
+  - directed_evolution
+  - zero_shot_scoring
+  keywords:
+  - sequence-to-function surrogate model
+  - selecting sequences for experimental measurement
+  - single round of machine learning optimisation
+  - sequential rounds of training and measurement
+  - combinatorial complexity of sequences
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_hummer_2022_structure_based_design
+  name: Advances in computational structure-based antibody design
+  resource_type: review
+  year: 2022
+  publisher: Current Opinion in Structural Biology
+  identifiers:
+    doi: 10.1016/j.sbi.2022.102379
+  covers:
+  - folding
+  - epitope_paratope
+  - generative_design
+  - affinity_maturation
+  access: open
+  tags:
+  - antibody
+  - review
+  - structure_prediction
+  - complex_prediction
+  - epitope_prediction
+  - de_novo_design
+  - docking
+  keywords:
+  - in silico structure-based antibody design
+  - accurate antibody structure prediction
+  - binding site prediction
+  - modelling most antibodies and antigens
+  - paradigm shift toward computational design
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_joubbi_2024_deep_learning_antibody
+  name: 'Antibody design using deep learning: from sequence and structure design to affinity maturation'
+  resource_type: review
+  year: 2024
+  publisher: Briefings in Bioinformatics
+  identifiers:
+    doi: 10.1093/bib/bbae307
+  covers:
+  - folding
+  - generative_design
+  - affinity_maturation
+  - epitope_paratope
+  - plm
+  access: open
+  tags:
+  - antibody
+  - review
+  - structure_prediction
+  - complex_prediction
+  - docking
+  - affinity_maturation
+  - de_novo_design
+  keywords:
+  - sequence and structure design
+  - antibody-antigen docking
+  - affinity maturation with deep learning
+  - lead candidate generation
+  - design against complex antigens
+  - in vitro and in silico combination
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_kim_2023_ai_antibody_development
+  name: Computational and artificial intelligence-based methods for antibody development
+  resource_type: review
+  year: 2023
+  publisher: Trends in Pharmacological Sciences
+  identifiers:
+    doi: 10.1016/j.tips.2022.12.005
+  covers:
+  - folding
+  - generative_design
+  - developability
+  - affinity_maturation
+  - library_repertoire
+  access: open
+  tags:
+  - antibody
+  - review
+  - cdr_loop_modelling
+  - structure_prediction
+  - developability
+  - dataset
+  - de_novo_design
+  keywords:
+  - antibody databases
+  - computational predictors of antibody properties
+  - complementarity-determining region loop design
+  - machine learning models for antibody design
+  - empirical development process limitations
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_kim_2024_antibody_antigen_interactions
+  name: Leveraging Artificial Intelligence to Expedite Antibody Design and Enhance Antibody-Antigen
+    Interactions
+  resource_type: review
+  year: 2024
+  publisher: Bioengineering
+  identifiers:
+    doi: 10.3390/bioengineering11020185
+  covers:
+  - epitope_paratope
+  - generative_design
+  - plm
+  - diffusion_flow
+  - benchmarks
+  access: open
+  tags:
+  - antibody
+  - review
+  - protein_language_model
+  - diffusion_model
+  - interface_scoring
+  - benchmark
+  - complex_prediction
+  keywords:
+  - protein-protein interaction prediction
+  - language models and diffusion techniques
+  - independent benchmark studies
+  - accuracy and ease of execution metrics
+  - practical recommendations for design tools
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_kuroda_2020_stability_viscosity_immunogenicity
+  name: Engineering Stability, Viscosity, and Immunogenicity of Antibodies by Computational Design
+  resource_type: review
+  year: 2020
+  publisher: Journal of Pharmaceutical Sciences
+  identifiers:
+    doi: 10.1016/j.xphs.2020.01.011
+  covers:
+  - developability
+  - humanization_immunogenicity
+  - physics_cadd
+  access: open
+  tags:
+  - antibody
+  - review
+  - stability
+  - viscosity
+  - immunogenicity
+  - developability
+  - empirical_energy_function
+  keywords:
+  - engineering antibody stability
+  - viscosity prediction
+  - immunogenicity prediction
+  - physicochemical property prediction
+  - experimental validation requirement
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_luo_2026_generative_protein_design
+  name: 'Generative Protein Design: From Deep Learning Algorithms to Translational Applications'
+  resource_type: review
+  year: 2026
+  publisher: International Journal of Molecular Sciences
+  identifiers:
+    doi: 10.3390/ijms27093917
+  covers:
+  - generative_design
+  - geometric_dl
+  - diffusion_flow
+  - benchmarks
+  access: open
+  tags:
+  - general_protein
+  - review
+  - de_novo_design
+  - hallucination
+  - inverse_folding
+  - equivariant_network
+  - diffusion_model
+  - benchmark
+  keywords:
+  - sequence-structure decoupled design
+  - integrated two-stage architectures
+  - sequence-structure co-design
+  - se(3)-equivariant structural manifolds
+  - backbone-conditioned sequence design
+  - physical validity and folding consistency
+  - design coverage evaluation
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_matsunaga_2025_high_throughput_ml
+  name: Accelerating antibody discovery and optimization with high-throughput experimentation
+    and machine learning
+  resource_type: review
+  year: 2025
+  publisher: Journal of Biomedical Science
+  identifiers:
+    doi: 10.1186/s12929-025-01141-x
+  covers:
+  - closed_loop
+  - affinity_maturation
+  - developability
+  - plm
+  - library_repertoire
+  access: open
+  tags:
+  - antibody
+  - review
+  - high_throughput_screening
+  - protein_language_model
+  - affinity
+  - specificity
+  - viscosity
+  - developability
+  - supervised_regression
+  keywords:
+  - high-throughput experimentation with machine learning
+  - feature extraction from sequence and structure
+  - predictive models for rational design
+  - manufacturability optimisation
+  - experimental and computational synergy
+  - antibody engineering case studies
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_miho_2018_immune_repertoires
+  name: Computational Strategies for Dissecting the High-Dimensional Complexity of Adaptive Immune
+    Repertoires
+  resource_type: review
+  year: 2018
+  publisher: Frontiers in Immunology
+  identifiers:
+    doi: 10.3389/fimmu.2018.00224
+  covers:
+  - library_repertoire
+  - plm
+  access: open
+  tags:
+  - antibody
+  - tcr
+  - review
+  - repertoire_mining
+  - next_generation_sequencing
+  - classification
+  - dataset
+  keywords:
+  - airr-seq repertoire profiling
+  - repertoire diversity measures
+  - clustering and network analysis
+  - phylogenetic methods for repertoires
+  - machine learning on immune receptors
+  - systems immunology directions
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_mlff_drug_design_2024
+  name: The emergence of machine learning force fields in drug design
+  resource_type: review
+  year: 2024
+  publisher: Medicinal Research Reviews
+  identifiers:
+    doi: 10.1002/med.22008
+  covers:
+  - force_fields
+  - physics_cadd
+  - md_simulation
+  access: paywalled
+  tags:
+  - general_ml
+  - small_molecule
+  - review
+  - force_field
+  - machine_learning_potential
+  - equivariant_network
+  - energy_and_force_prediction
+  keywords:
+  - machine learning force fields in drug design
+  - structure to potential energy relationship
+  - equivariant neural networks
+  - development and validation guidelines
+  - training dataset quality and volume
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_mlip_biomolecular_modeling_2025
+  name: 'Machine learning interatomic potentials in biomolecular modeling: principles, architectures,
+    and applications'
+  resource_type: review
+  year: 2025
+  publisher: Biophysical Reviews
+  identifiers:
+    doi: 10.1007/s12551-025-01351-5
+  covers:
+  - force_fields
+  - md_simulation
+  - conformational_ensembles
+  - geometric_dl
+  access: paywalled
+  tags:
+  - general_ml
+  - review
+  - machine_learning_potential
+  - force_field
+  - equivariant_network
+  - graph_neural_network
+  - molecular_dynamics
+  - energy_and_force_prediction
+  - quantum_reference_data
+  keywords:
+  - machine learning interatomic potentials
+  - training on energy and force data
+  - symmetry constraints
+  - descriptor-based to graph-based architectures
+  - conformational sampling and enzymatic catalysis
+  - ligand binding applications
+  - openmm and lammps integration
+  - out-of-distribution generalisation
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_mlip_practical_guide_2025
+  name: A practical guide to machine learning interatomic potentials - Status and future
+  resource_type: review
+  year: 2025
+  publisher: Current Opinion in Solid State and Materials Science
+  identifiers:
+    doi: 10.1016/j.cossms.2025.101214
+  covers:
+  - force_fields
+  - md_simulation
+  - benchmarks
+  access: paywalled
+  tags:
+  - general_ml
+  - review
+  - machine_learning_potential
+  - force_field
+  - energy_and_force_prediction
+  - transfer_learning
+  - benchmark
+  keywords:
+  - practical guide to mlips
+  - universal potentials for organic and inorganic systems
+  - execution speed estimation
+  - choosing a pre-trained potential
+  - fitting a potential from scratch
+  - sources of training data
+  - hardware resource guidance
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_norman_2020_antibody_design
+  name: 'Computational approaches to therapeutic antibody design: established methods and emerging
+    trends'
+  resource_type: review
+  year: 2020
+  publisher: Briefings in Bioinformatics
+  identifiers:
+    doi: 10.1093/bib/bbz095
+  covers:
+  - folding
+  - epitope_paratope
+  - affinity_maturation
+  - developability
+  - humanization_immunogenicity
+  - library_repertoire
+  - generative_design
+  access: open
+  tags:
+  - antibody
+  - nanobody_vhh
+  - review
+  - structure_prediction
+  - cdr_loop_modelling
+  - epitope_prediction
+  - developability
+  - next_generation_sequencing
+  - affinity_maturation
+  keywords:
+  - established methods and emerging trends
+  - antibody-specific computational protocols
+  - antibody database overview
+  - next generation sequencing data volume
+  - nanobody drug modalities
+  - candidate antibody therapeutic engineering
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_phage_display_libraries_2023
+  name: Evolution of phage display libraries for therapeutic antibody discovery
+  resource_type: review
+  year: 2023
+  publisher: mAbs
+  identifiers:
+    doi: 10.1080/19420862.2023.2213793
+  covers:
+  - library_repertoire
+  - developability
+  access: open
+  tags:
+  - antibody
+  - review
+  - library_design
+  - high_throughput_screening
+  - directed_evolution
+  - developability
+  keywords:
+  - antibody phage display principles
+  - three generations of phage display libraries
+  - fully human antibody discovery
+  - difficult-to-target antigens
+  - libraries optimised for drug-like properties
+  - approved antibodies from phage display
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_protein_language_model_explainability_2026
+  name: Towards the explainability of protein language models
+  resource_type: review
+  year: 2026
+  publisher: Nature Machine Intelligence
+  identifiers:
+    doi: 10.1038/s42256-026-01232-w
+  covers:
+  - plm
+  - benchmarks
+  access: paywalled
+  tags:
+  - general_protein
+  - review
+  - protein_language_model
+  - interpretability
+  - transformer
+  - benchmark
+  keywords:
+  - explainable artificial intelligence for plms
+  - four information contexts
+  - training sequences and input prompt
+  - model architecture and input-output pairs
+  - five roles for xai in protein research
+  - community benchmarks and open-source tooling
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_safdari_2013_humanization_methods
+  name: Antibody humanization methods - a review and update
+  resource_type: review
+  year: 2013
+  publisher: Biotechnology and Genetic Engineering Reviews
+  identifiers:
+    doi: 10.1080/02648725.2013.801235
+  covers:
+  - humanization_immunogenicity
+  access: paywalled
+  tags:
+  - antibody
+  - review
+  - humanization
+  - humanness
+  - immunogenicity
+  keywords:
+  - framework-homology-based humanization
+  - germline humanization
+  - cdr-homology-based humanization
+  - specificity determining residue grafting
+  - humanization method comparison
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_santuari_2024_practical_insights
+  name: 'AI-accelerated therapeutic antibody development: practical insights'
+  resource_type: review
+  year: 2024
+  publisher: Frontiers in Drug Discovery
+  identifiers:
+    doi: 10.3389/fddsv.2024.1447867
+  covers:
+  - library_repertoire
+  - folding
+  - developability
+  - generative_design
+  - plm
+  access: open
+  tags:
+  - antibody
+  - review
+  - structure_prediction
+  - developability
+  - repertoire_mining
+  - next_generation_sequencing
+  - protein_language_model
+  keywords:
+  - information-rich in silico antibody representations
+  - structure prediction from sequence
+  - developability-driven optimisation
+  - antibody sequencing dataset analysis
+  - practical ai workflow insights
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_soleymani_2024_egnn_diffusion
+  name: 'Structure-based protein and small molecule generation using EGNN and diffusion models:
+    A comprehensive review'
+  resource_type: review
+  year: 2024
+  publisher: Computational and Structural Biotechnology Journal
+  identifiers:
+    doi: 10.1016/j.csbj.2024.06.021
+  covers:
+  - geometric_dl
+  - diffusion_flow
+  - generative_design
+  access: open
+  tags:
+  - general_protein
+  - small_molecule
+  - review
+  - equivariant_network
+  - graph_neural_network
+  - diffusion_model
+  - score_matching
+  - de_novo_design
+  keywords:
+  - equivariant graph neural networks
+  - rotation translation and reflection equivariance
+  - score of the probability density function
+  - structure-based protein and molecule generation
+  - de novo protein design frameworks
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_tang_2023_cryoem_heterogeneity
+  name: Conformational heterogeneity and probability distributions from single-particle cryo-electron
+    microscopy
+  resource_type: review
+  year: 2023
+  publisher: Current Opinion in Structural Biology
+  identifiers:
+    doi: 10.1016/j.sbi.2023.102626
+  covers:
+  - conformational_ensembles
+  - md_simulation
+  access: paywalled
+  tags:
+  - general_protein
+  - review
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - conformational_ensemble
+  - equilibrium_distribution
+  - map_reconstruction
+  keywords:
+  - single-particle cryo-em heterogeneity
+  - probability distributions over conformations
+  - dimensionality reduction in 3d reconstruction
+  - linear transformation and deep generative models
+  - subspaces predefined by atomistic simulation
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_vecchietti_2025_ai_antibody_design
+  name: Artificial intelligence-driven computational methods for antibody design and optimization
+  resource_type: review
+  year: 2025
+  publisher: mAbs
+  identifiers:
+    doi: 10.1080/19420862.2025.2528902
+  covers:
+  - generative_design
+  - epitope_paratope
+  - folding
+  - diffusion_flow
+  access: open
+  tags:
+  - antibody
+  - review
+  - de_novo_design
+  - epitope_targeted_design
+  - diffusion_model
+  - hallucination
+  - miniprotein_binder
+  keywords:
+  - antigen-conditioned antibody design
+  - scaffold generation for a given motif
+  - experimentally confirmed de novo antibodies
+  - generative sequence and structure methods
+  - target-specific binder generation
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_wang_2025_sequence_structure_cogeneration
+  name: Toward deep learning sequence-structure co-generation for protein design
+  resource_type: review
+  year: 2025
+  publisher: Current Opinion in Structural Biology
+  identifiers:
+    doi: 10.1016/j.sbi.2025.103018
+  covers:
+  - generative_design
+  - diffusion_flow
+  - plm
+  access: paywalled
+  tags:
+  - general_protein
+  - review
+  - de_novo_design
+  - diffusion_model
+  - inverse_folding
+  - protein_language_model
+  keywords:
+  - sequence-structure co-generation
+  - deep generative models for protein design
+  - methodological and evaluation principles
+  - controllable protein design
+  - modelling both modalities simultaneously
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_willis_2024_biophysical_developability
+  name: Biophysical Analysis of Therapeutic Antibodies in the Early Development Pipeline
+  resource_type: review
+  year: 2024
+  publisher: 'Biologics: Targets and Therapy'
+  identifiers:
+    doi: 10.2147/btt.s486345
+  covers:
+  - developability
+  access: open
+  tags:
+  - antibody
+  - review
+  - developability
+  - aggregation
+  - solubility
+  - viscosity
+  - stability
+  keywords:
+  - biophysical techniques for developability
+  - early development pipeline
+  - assay inter-relationships and redundancy
+  - in silico support for developability
+  - drug-like biophysical properties
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_winnifrith_2024_generative_de_novo
+  name: Generative artificial intelligence for de novo protein design
+  resource_type: review
+  year: 2024
+  publisher: Current Opinion in Structural Biology
+  identifiers:
+    doi: 10.1016/j.sbi.2024.102794
+  covers:
+  - generative_design
+  - diffusion_flow
+  - plm
+  - benchmarks
+  access: open
+  tags:
+  - general_protein
+  - miniprotein_binder
+  - review
+  - de_novo_design
+  - diffusion_model
+  - protein_language_model
+  - benchmark
+  keywords:
+  - generative architectures for de novo design
+  - experimental success rates near 20 percent
+  - in silico metrics for design prioritisation
+  - large conformational changes
+  - post-translational modification regulation
+  - biochemical knowledge for interpretability
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_yim_2024_diffusion_structure_docking
+  name: Diffusion models in protein structure and docking
+  resource_type: review
+  year: 2024
+  publisher: WIREs Computational Molecular Science
+  identifiers:
+    doi: 10.1002/wcms.1711
+  covers:
+  - diffusion_flow
+  - folding
+  - physics_cadd
+  - benchmarks
+  access: open
+  tags:
+  - general_protein
+  - small_molecule
+  - review
+  - diffusion_model
+  - denoising_diffusion
+  - docking
+  - structure_prediction
+  - benchmark
+  keywords:
+  - diffusion models for protein structure generation
+  - small molecule docking
+  - molecular representation choices
+  - generation capabilities and prevailing heuristics
+  - evaluation procedures and rigorous benchmarking
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found
+- id: review_zheng_2024_ml_antibody_optimisation
+  name: The Application of Machine Learning on Antibody Discovery and Optimization
+  resource_type: review
+  year: 2024
+  publisher: Molecules
+  identifiers:
+    doi: 10.3390/molecules29245923
+  covers:
+  - generative_design
+  - affinity_maturation
+  - developability
+  access: open
+  tags:
+  - antibody
+  - review
+  - de_novo_design
+  - affinity_maturation
+  - developability
+  - dataset
+  keywords:
+  - in silico antibody candidate design
+  - reported time and cost reduction
+  - antibody design ai agents
+  - data foundries
+  - ethical and regulatory considerations
+  verified:
+    'on': '2026-08-15'
+    id_source: crossref
+    license_source: none_found

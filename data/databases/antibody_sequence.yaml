@@ -1,0 +1,207 @@
+# Data resources: antibody sequence - 6 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abysis
+  name: abYsis
+  url: http://www.abysis.org/
+  content_type:
+  - sequence
+  - structure
+  - annotation
+  access: open
+  license: null
+  key_papers:
+  - 10.1016/j.jmb.2016.08.019
+  related_methods:
+  - t20_humanness_score
+  tags:
+  - antibody
+  - sequence_numbering
+  - humanness
+  - dataset
+  keywords:
+  - integrated antibody sequence and structure
+  - automatic numbering and cdr definition
+  - residue frequency at each position
+  - unusual residue flagging
+  - kabat chothia and imgt annotation
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: covabdab
+  name: Coronavirus Antibody Database
+  aliases:
+  - CoV-AbDab
+  url: https://opig.stats.ox.ac.uk/webapps/covabdab/
+  content_type:
+  - sequence
+  - structure
+  - specificity
+  - epitope
+  scale: 12,916 unique entries (last updated 8 February 2024, per provider page)
+  paired: true
+  access: open
+  license: CC-BY-4.0
+  license_url: https://opig.stats.ox.ac.uk/webapps/covabdab/
+  license_quote: Please note that the data contained within CoV-AbDab is available under a CC-BY
+    4.0 license.
+  license_verified_on: '2026-08-13'
+  update_cadence: static
+  bulk_download: true
+  key_papers:
+  - 10.1093/bioinformatics/btaa739
+  tags:
+  - antibody
+  - nanobody_vhh
+  - antigen
+  - specificity
+  - dataset
+  keywords:
+  - cov-abdab
+  - sars-cov-2 antibodies
+  - neutralisation records
+  - epitope region annotation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page
+- id: imgt
+  name: IMGT, the international ImMunoGeneTics information system
+  aliases:
+  - IMGT
+  url: https://www.imgt.org/
+  content_type:
+  - sequence
+  access: registration
+  license: CC-BY-4.0
+  license_url: https://www.imgt.org/about/termsofuse.php
+  license_quote: "The IMGT\xAE data are provided to both public and private users under the CC\
+    \ BY-4.0 license."
+  license_verified_on: '2026-08-13'
+  key_papers:
+  - 10.1093/nar/gku1056
+  related_methods:
+  - ablang
+  - sakhnini_et_al_2025
+  tags:
+  - antibody
+  - tcr
+  - sequence_numbering
+  - dataset
+  - registration
+  keywords:
+  - imgt
+  - germline gene reference
+  - imgt numbering
+  - immunoglobulin loci
+  - t-cell receptor loci
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page
+- id: indi
+  name: Integrated Nanobody Database for Immunoinformatics
+  aliases:
+  - INDI
+  url: https://naturalantibody.com/nanobodies/
+  content_type:
+  - sequence
+  - repertoire
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/nar/gkab1021
+  related_methods:
+  - nanobert
+  tags:
+  - nanobody_vhh
+  - repertoire_mining
+  - next_generation_sequencing
+  - dataset
+  keywords:
+  - nanobody sequences from many sources
+  - patents literature and repertoires
+  - single domain antibody collection
+  - annotated vhh records
+  - training corpus for nanobody models
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: oas
+  name: Observed Antibody Space
+  aliases:
+  - OAS
+  url: https://opig.stats.ox.ac.uk/webapps/oas/
+  content_type:
+  - sequence
+  - repertoire
+  scale: over one billion antibody sequences drawn from more than 80 studies, split into an unpaired
+    collection and a smaller paired (heavy+light) collection (provider page, checked 2026-08-13)
+  paired: true
+  access: open
+  license: CC-BY-4.0
+  license_url: https://opig.stats.ox.ac.uk/webapps/oas/
+  license_quote: Please note that the data contained within OAS is available under a CC-BY 4.0
+    license.
+  license_verified_on: '2026-08-13'
+  bulk_download: true
+  key_papers:
+  - 10.1002/pro.4205
+  - 10.4049/jimmunol.1800708
+  related_methods:
+  - ablang
+  - antiberta
+  - igbert_igt5
+  tags:
+  - antibody
+  - next_generation_sequencing
+  - repertoire_mining
+  - dataset
+  keywords:
+  - observed antibody space
+  - bcr repertoire
+  - unpaired and paired sequences
+  - anarci numbering
+  - pretraining corpus
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page
+- id: plabdab
+  name: Patent and Literature Antibody Database
+  aliases:
+  - PLAbDab
+  url: https://opig.stats.ox.ac.uk/webapps/plabdab/
+  content_type:
+  - sequence
+  - structure
+  scale: over 150,000 paired antibody sequences; downloads are paired sequences (11.0 MB), unpaired
+    sequences (42.0 MB) and precomputed ABodyBuilder2 models (4.6 GB) (provider page, checked
+    2026-08-13)
+  paired: true
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/nar/gkad1056
+  tags:
+  - antibody
+  - repertoire_mining
+  - dataset
+  keywords:
+  - plabdab
+  - patent antibodies
+  - literature-mined sequences
+  - paired sequences
+  - precomputed models
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found

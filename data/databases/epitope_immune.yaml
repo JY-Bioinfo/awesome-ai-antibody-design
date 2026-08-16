@@ -1,0 +1,45 @@
+# Data resources: epitope immune - 1 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: iedb
+  name: Immune Epitope Database
+  aliases:
+  - IEDB
+  url: https://www.iedb.org/
+  content_type:
+  - epitope
+  - annotation
+  - sequence
+  access: open
+  license: null
+  update_cadence: continuous
+  has_api: true
+  bulk_download: true
+  key_papers:
+  - 10.1093/nar/gky1006
+  related_methods:
+  - netmhciipan4
+  - discotope3
+  - bepipred3
+  tags:
+  - antigen
+  - tcr
+  - epitope_prediction
+  - dataset
+  keywords:
+  - iedb
+  - curated epitopes
+  - b-cell epitopes
+  - t-cell epitopes
+  - mhc binding assays
+  - experimental epitope records
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found

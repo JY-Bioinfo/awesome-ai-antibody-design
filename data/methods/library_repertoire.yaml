@@ -1,0 +1,462 @@
+# Library design and repertoire mining - 15 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: airr_standards
+  name: AIRR Community standards
+  route: library_repertoire
+  year: 2018
+  venue: Frontiers in Immunology
+  venue_type: journal
+  paper:
+    title: AIRR Community Standardized Representations for Annotated Immune Repertoires
+    doi: 10.3389/fimmu.2018.02206
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - tcr
+  - next_generation_sequencing
+  - repertoire_mining
+  - dataset
+  keywords:
+  - airr community standards
+  - rearrangement schema
+  - minimal information about airr
+  - metadata specification
+  - data sharing format
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: amimeur_2020_gan_libraries
+  name: Humanoid antibody discovery libraries with GANs
+  route: library_repertoire
+  year: 2020
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Designing Feature-Controlled Humanoid Antibody Discovery Libraries Using Generative
+      Adversarial Networks
+    doi: 10.1101/2020.04.12.024844
+    biorxiv: 2020.04.12.024844
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - autoregressive_generation
+  - library_design
+  - de_novo_design
+  keywords:
+  - generative adversarial network for antibodies
+  - library design
+  - variable domain generation
+  - transfer learning to germline families
+  - developability-aware generation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: anarcii
+  name: ANARCII
+  route: library_repertoire
+  year: 2026
+  venue: Communications Biology
+  venue_type: journal
+  paper:
+    title: ANARCII enables alignment-free antigen receptor numbering using a generalised language
+      model
+    doi: 10.1038/s42003-026-10186-z
+    biorxiv: 2025.04.16.648720
+  code:
+    status: open
+    url: https://github.com/oxpig/ANARCII
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/ANARCII/blob/HEAD/LICENCE
+  tags:
+  - antibody
+  - nanobody_vhh
+  - tcr
+  - sequence_numbering
+  - transformer
+  - open_source
+  keywords:
+  - anarcii
+  - alignment-free antigen receptor numbering
+  - generalised language model numbering
+  - encoder decoder sequence labelling
+  - antibody nanobody and tcr chains
+  - successor to anarci
+  - numbering scheme output
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: fellouse_2007_minimalist_libraries
+  name: Minimalist synthetic antibody libraries
+  route: library_repertoire
+  year: 2007
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: High-throughput Generation of Synthetic Antibodies from Highly Functional Minimalist
+      Phage-displayed Libraries
+    doi: 10.1016/j.jmb.2007.08.005
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - high_throughput_screening
+  - library_design
+  - no_code
+  keywords:
+  - minimalist libraries
+  - tyrosine serine binary code
+  - phage display
+  - synthetic antibody generation
+  - cdr diversity design
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: georgiou_2014_repertoire_review
+  name: Antibody repertoire sequencing landscape
+  route: library_repertoire
+  year: 2014
+  venue: Nature Biotechnology
+  venue_type: journal
+  paper:
+    title: The promise and challenge of high-throughput sequencing of the antibody repertoire
+    doi: 10.1038/nbt.2782
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - next_generation_sequencing
+  - repertoire_mining
+  - review
+  - no_code
+  keywords:
+  - antibody repertoire sequencing
+  - paired chain sequencing challenge
+  - error correction
+  - clonal lineage reconstruction
+  - high-throughput immunosequencing
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: honegger_numbering
+  name: AHo numbering
+  route: library_repertoire
+  year: 2001
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: 'Yet Another Numbering Scheme for Immunoglobulin Variable Domains: An Automatic Modeling
+      and Analysis Tool'
+    doi: 10.1006/jmbi.2001.4662
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - tcr
+  - sequence_numbering
+  - numbering_scheme
+  - homology_modelling
+  - no_code
+  keywords:
+  - aho numbering scheme
+  - structure-based gap placement
+  - spatial alignment of variable domains
+  - automatic modelling and analysis tool
+  - unified light heavy and tcr numbering
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: igdiscover
+  name: IgDiscover
+  route: library_repertoire
+  year: 2016
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Production of individualized V gene databases reveals high levels of immunoglobulin
+      genetic diversity
+    doi: 10.1038/ncomms13642
+  code:
+    status: open
+    url: https://github.com/NBISweden/IgDiscover
+    license: MIT
+    license_url: https://github.com/NBISweden/IgDiscover/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - next_generation_sequencing
+  - repertoire_mining
+  - sequence_numbering
+  - open_source
+  keywords:
+  - igdiscover
+  - individualised v gene database
+  - germline gene inference
+  - allelic diversity
+  - iterative clustering
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: imgt_unique_numbering
+  name: IMGT unique numbering
+  route: library_repertoire
+  year: 2003
+  venue: Developmental & Comparative Immunology
+  venue_type: journal
+  paper:
+    title: IMGT unique numbering for immunoglobulin and T cell receptor variable domains and Ig
+      superfamily V-like domains
+    doi: 10.1016/s0145-305x(02)00039-3
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - tcr
+  - sequence_numbering
+  - numbering_scheme
+  - no_code
+  keywords:
+  - imgt unique numbering
+  - immunoglobulin and t cell receptor domains
+  - ig superfamily v-like domains
+  - standardised gap placement
+  - imgt-ontology and scientific chart
+  - cross-species annotation
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: immunesim
+  name: immuneSIM
+  route: library_repertoire
+  year: 2020
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'immuneSIM: tunable multi-feature simulation of B- and T-cell receptor repertoires
+      for immunoinformatics benchmarking'
+    doi: 10.1093/bioinformatics/btaa158
+  code:
+    status: open
+    url: https://github.com/GreiffLab/immuneSIM
+    license: GPL-3.0
+    license_url: https://github.com/GreiffLab/immuneSIM/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - tcr
+  - next_generation_sequencing
+  - repertoire_mining
+  - benchmark
+  - open_source
+  keywords:
+  - immunesim
+  - in silico repertoire simulation
+  - tunable vdj recombination
+  - somatic hypermutation model
+  - benchmarking ground truth
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: ka_search
+  name: KA-Search
+  route: library_repertoire
+  year: 2023
+  venue: Scientific Reports
+  venue_type: journal
+  paper:
+    title: KA-Search, a method for rapid and exhaustive sequence identity search of known antibodies
+    doi: 10.1038/s41598-023-38108-7
+    biorxiv: 2022.11.01.513855
+  code:
+    status: open
+    url: https://github.com/oxpig/kasearch
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/kasearch/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - repertoire_mining
+  - software_tool
+  - open_source
+  keywords:
+  - ka-search
+  - antibody sequence identity search
+  - observed antibody space queries
+  - whole chain cdr3 and sub-region modes
+  - exhaustive and approximate search modes
+  - numbered residue alignment free comparison
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: kabat_numbering
+  name: Kabat numbering
+  route: library_repertoire
+  year: 1970
+  venue: The Journal of Experimental Medicine
+  venue_type: journal
+  paper:
+    title: AN ANALYSIS OF THE SEQUENCES OF THE VARIABLE REGIONS OF BENCE JONES PROTEINS AND MYELOMA
+      LIGHT CHAINS AND THEIR IMPLICATIONS FOR ANTIBODY COMPLEMENTARITY
+    doi: 10.1084/jem.132.2.211
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - sequence_numbering
+  - numbering_scheme
+  - no_code
+  keywords:
+  - bence jones protein sequences
+  - variable and constant region comparison
+  - complementarity determining residues
+  - statistical variability analysis
+  - original antibody numbering convention
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: mcmahon_2018_nanobody_yeast_display
+  name: Synthetic nanobody yeast-display library
+  route: library_repertoire
+  year: 2018
+  venue: Nature Structural & Molecular Biology
+  venue_type: journal
+  paper:
+    title: Yeast surface display platform for rapid discovery of conformationally selective nanobodies
+    doi: 10.1038/s41594-018-0028-6
+  code:
+    status: unknown
+    license: null
+  tags:
+  - nanobody_vhh
+  - high_throughput_screening
+  - library_design
+  - specificity
+  keywords:
+  - synthetic nanobody library
+  - yeast surface display
+  - conformationally selective nanobodies
+  - cdr randomisation design
+  - nb library sorting
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: ravn_2010_ngs_display
+  name: NGS-guided selection from display libraries
+  route: library_repertoire
+  year: 2010
+  venue: Nucleic Acids Research
+  venue_type: journal
+  paper:
+    title: By-passing in vitro screening-next generation sequencing technologies applied to antibody
+      display and in silico candidate selection
+    doi: 10.1093/nar/gkq789
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - next_generation_sequencing
+  - high_throughput_screening
+  - repertoire_mining
+  - library_design
+  keywords:
+  - next generation sequencing of display output
+  - in silico candidate selection
+  - enrichment ranking
+  - bypassing clone screening
+  - phage display deep sequencing
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: resp_ai
+  name: RESP AI
+  route: library_repertoire
+  year: 2023
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: The RESP AI model accelerates the identification of tight-binding antibodies
+    doi: 10.1038/s41467-023-36028-8
+  code:
+    status: open
+    url: https://github.com/Wang-lab-UCSD/RESP
+    license: null
+    license_url: https://github.com/Wang-lab-UCSD/RESP/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - uncertainty_quantification
+  - active_learning
+  - library_design
+  - affinity
+  - open_source
+  keywords:
+  - resp
+  - uncertainty-aware sequence scoring
+  - variational bayesian model
+  - in silico directed evolution
+  - tight-binding antibody identification
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: toucan
+  name: TouCAN
+  route: library_repertoire
+  year: 2024
+  venue: Briefings in Bioinformatics
+  venue_type: journal
+  paper:
+    title: TCR clustering by contrastive learning on antigen specificity
+    doi: 10.1093/bib/bbae375
+    biorxiv: 2024.04.04.587695
+  code:
+    status: open
+    url: https://github.com/LSSI-ETH/TouCAN
+    license: MIT
+    license_url: https://github.com/LSSI-ETH/TouCAN/blob/HEAD/LICENSE
+  tags:
+  - tcr
+  - contrastive_learning
+  - specificity
+  - repertoire_mining
+  - open_source
+  keywords:
+  - tcr antigen specificity clustering
+  - convolutional encoder over plm embeddings
+  - esm-1v and esm-2 encodings
+  - triplet loss with hard mining
+  - semihard triplet mining
+  - paired alpha beta chains
+  - v domain and vc domain inputs
+  - vdjdb and mcpas-tcr data
+  - levenshtein distance baseline
+  - umap embedding visualisation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file

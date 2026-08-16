@@ -1,0 +1,7361 @@
+{
+ "counts": {
+  "databases": 50,
+  "methods": 336,
+  "reading": 41,
+  "software": 40
+ },
+ "entries": {
+  "a99sb_disp": {
+   "kind": "method",
+   "name": "a99SB-disp",
+   "ref": "10.1073/pnas.1800690115",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "force_field",
+    "molecular_dynamics",
+    "no_code"
+   ],
+   "year": 2018
+  },
+  "ab_ag_benchmark_critique_a": {
+   "kind": "method",
+   "name": "Ab-Ag benchmark critique A",
+   "ref": "10.1093/bioinformatics/btag136",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "complex_prediction",
+    "benchmark",
+    "dataset",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "ab_ag_benchmark_critique_b": {
+   "kind": "method",
+   "name": "Ab-Ag benchmark critique B",
+   "ref": "10.1080/19420862.2025.2545601",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "antigen",
+    "complex_prediction",
+    "benchmark",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "ab_ligity": {
+   "kind": "method",
+   "name": "Ab-Ligity",
+   "ref": "10.1080/19420862.2021.1873478",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "surface_representation",
+    "epitope_prediction",
+    "specificity"
+   ],
+   "year": 2021
+  },
+  "abag_affinity_tool_benchmark": {
+   "kind": "method",
+   "name": "Structure-based affinity tool benchmark",
+   "ref": "10.1016/j.bpc.2024.107253",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "affinity",
+    "interface_scoring",
+    "benchmark",
+    "web_server"
+   ],
+   "year": 2024
+  },
+  "abag_docking_benchmark": {
+   "kind": "method",
+   "name": "Expanded antibody-antigen docking benchmark",
+   "ref": "10.1016/j.str.2021.01.005",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "docking",
+    "affinity",
+    "complex_prediction",
+    "benchmark",
+    "dataset",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "abag_structure_benchmark": {
+   "kind": "method",
+   "name": "Ab-Ag structure-prediction evaluation",
+   "ref": "10.1101/2025.07.11.662141",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "benchmark",
+    "complex_prediction",
+    "dataset",
+    "interface_scoring"
+   ],
+   "year": 2025
+  },
+  "abangle": {
+   "kind": "method",
+   "name": "ABangle",
+   "ref": "10.1093/protein/gzt020",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "software_tool",
+    "web_server",
+    "dataset"
+   ],
+   "year": 2013
+  },
+  "abbibench": {
+   "kind": "method",
+   "name": "AbBiBench",
+   "ref": "arXiv:2506.04235",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "affinity",
+    "affinity_maturation",
+    "benchmark",
+    "dataset",
+    "protein_language_model",
+    "inverse_folding",
+    "zero_shot_scoring"
+   ],
+   "year": 2025
+  },
+  "abbibench_data": {
+   "kind": "data",
+   "name": "AbBiBench binding assay collection",
+   "ref": "10.48550/arXiv.2506.04235",
+   "route": null,
+   "tags": [
+    "antibody",
+    "antigen",
+    "affinity",
+    "affinity_maturation",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "abbind": {
+   "kind": "data",
+   "name": "AB-Bind",
+   "ref": "10.1002/pro.2829",
+   "route": null,
+   "tags": [
+    "antibody",
+    "ddg_prediction",
+    "affinity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "abcpred": {
+   "kind": "method",
+   "name": "ABCpred",
+   "ref": "10.1002/prot.21078",
+   "route": "epitope_paratope",
+   "tags": [
+    "antigen",
+    "epitope_prediction",
+    "classification",
+    "web_server"
+   ],
+   "year": 2006
+  },
+  "abdb": {
+   "kind": "data",
+   "name": "AbDb, antibody structure database",
+   "ref": "10.1093/database/bay040",
+   "route": null,
+   "tags": [
+    "antibody",
+    "structure_prediction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "abdesign": {
+   "kind": "method",
+   "name": "AbDesign",
+   "ref": "10.1080/19420862.2025.2567319",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "benchmark",
+    "review",
+    "de_novo_design"
+   ],
+   "year": 2025
+  },
+  "abdiffuser": {
+   "kind": "method",
+   "name": "AbDiffuser",
+   "ref": "10.52202/075280-1774",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "denoising_diffusion",
+    "de_novo_design",
+    "no_code"
+   ],
+   "year": 2023
+  },
+  "abegdiffuser": {
+   "kind": "method",
+   "name": "AbEgDiffuser",
+   "ref": "10.1021/acs.jctc.5c00990",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "diffusion_model",
+    "equivariant_network",
+    "de_novo_design",
+    "cdr_loop_modelling"
+   ],
+   "year": 2025
+  },
+  "abepitope": {
+   "kind": "method",
+   "name": "AbEpiTope-1.0",
+   "ref": "10.1126/sciadv.adu1823",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_prediction",
+    "inverse_folding",
+    "complex_prediction",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "abicl": {
+   "kind": "method",
+   "name": "AbICL",
+   "ref": "arXiv:2607.05846",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "antigen",
+    "in_context_learning",
+    "affinity",
+    "protein_language_model",
+    "academic_only"
+   ],
+   "year": 2026
+  },
+  "ablang": {
+   "kind": "method",
+   "lineage_children": [
+    "ablang2_germline_bias"
+   ],
+   "name": "AbLang",
+   "ref": "10.1093/bioadv/vbac046",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "ablang2_germline_bias": {
+   "kind": "method",
+   "name": "AbLang2",
+   "ref": "10.1093/bioinformatics/btae618",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "ablef": {
+   "kind": "method",
+   "name": "AbLEF",
+   "ref": "10.1093/bioinformatics/btae268",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "ensemble_prediction",
+    "supervised_regression",
+    "developability",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "ablooper": {
+   "kind": "method",
+   "name": "ABlooper",
+   "ref": "10.1093/bioinformatics/btac016",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "equivariant_network",
+    "uncertainty_quantification",
+    "cdr_loop_modelling",
+    "structure_prediction",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "abmap": {
+   "kind": "method",
+   "name": "AbMAP",
+   "ref": "10.1101/2023.04.26.538476",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "transfer_learning",
+    "affinity",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "abmpnn": {
+   "kind": "method",
+   "name": "AbMPNN",
+   "ref": "arXiv:2310.19513",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "inverse_folding",
+    "graph_neural_network",
+    "de_novo_design",
+    "cdr_loop_modelling",
+    "no_code"
+   ],
+   "year": 2023
+  },
+  "abnativ": {
+   "kind": "method",
+   "name": "AbNatiV",
+   "ref": "10.1038/s42256-023-00778-3",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "humanness",
+    "humanization",
+    "developability",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "abodybuilder": {
+   "kind": "method",
+   "name": "ABodyBuilder",
+   "ref": "10.1080/19420862.2016.1205773",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "loop_modelling",
+    "structure_prediction",
+    "uncertainty_quantification",
+    "web_server"
+   ],
+   "year": 2016
+  },
+  "abodybuilder3": {
+   "kind": "method",
+   "name": "ABodyBuilder3",
+   "ref": "10.1093/bioinformatics/btae576",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "structure_prediction",
+    "cdr_loop_modelling",
+    "uncertainty_quantification",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "abrfc": {
+   "kind": "method",
+   "name": "AbRFC",
+   "ref": "10.1101/2023.06.02.543458",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "classification",
+    "affinity",
+    "affinity_maturation",
+    "high_throughput_screening"
+   ],
+   "year": 2023
+  },
+  "absci_her2_de_novo": {
+   "kind": "method",
+   "name": "Absci HER2 De Novo",
+   "ref": "10.1101/2023.01.08.523187",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "antigen",
+    "de_novo_design",
+    "high_throughput_screening",
+    "zero_shot_scoring"
+   ],
+   "year": 2023
+  },
+  "absolut": {
+   "kind": "data",
+   "name": "Absolut! synthetic antibody-antigen structures",
+   "ref": "10.1038/s43588-022-00372-4",
+   "route": null,
+   "tags": [
+    "antibody",
+    "antigen",
+    "specificity",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "abysis": {
+   "kind": "data",
+   "name": "abYsis",
+   "ref": "10.1016/j.jmb.2016.08.019",
+   "route": null,
+   "tags": [
+    "antibody",
+    "sequence_numbering",
+    "humanness",
+    "dataset"
+   ],
+   "year": null
+  },
+  "af2_msa_subsampling": {
+   "kind": "method",
+   "name": "AF2 MSA subsampling",
+   "ref": "10.7554/elife.75751",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "msa_conditioning",
+    "conformational_ensemble",
+    "structure_prediction",
+    "ensemble_prediction",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "aggrescan3d2": {
+   "kind": "method",
+   "name": "Aggrescan3D 2.0",
+   "ref": "10.1093/nar/gkz321",
+   "route": "developability",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "aggregation",
+    "solubility",
+    "developability",
+    "web_server"
+   ],
+   "year": 2019
+  },
+  "ahmed_2021_physicochemical_profile": {
+   "kind": "method",
+   "name": "Physicochemical profile of marketed biotherapeutics",
+   "ref": "10.1073/pnas.2020577118",
+   "route": "developability",
+   "tags": [
+    "antibody",
+    "developability",
+    "aggregation",
+    "viscosity",
+    "dataset",
+    "no_code"
+   ],
+   "year": 2021
+  },
+  "ai2bmd": {
+   "kind": "method",
+   "lineage_children": [
+    "visnet_pima"
+   ],
+   "name": "AI2BMD",
+   "ref": "10.1038/s41586-024-08127-z",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "machine_learning_potential",
+    "molecular_dynamics",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "aido_structuretokenizer": {
+   "kind": "method",
+   "name": "AIDO.StructureTokenizer",
+   "ref": "10.1101/2024.12.02.626366",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "structure_token",
+    "equivariant_network",
+    "academic_only",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "aimd_chig": {
+   "kind": "data",
+   "name": "AIMD-Chig",
+   "ref": "10.1038/s41597-023-02465-9",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "quantum_reference_data",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "dataset"
+   ],
+   "year": null
+  },
+  "aimnet2": {
+   "kind": "method",
+   "name": "AIMNet2",
+   "ref": "10.1039/d4sc08572h",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "machine_learning_potential",
+    "quantum_reference_data",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "airr_standards": {
+   "kind": "method",
+   "name": "AIRR Community standards",
+   "ref": "10.3389/fimmu.2018.02206",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "tcr",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "dataset"
+   ],
+   "year": 2018
+  },
+  "allegro": {
+   "kind": "method",
+   "name": "Allegro",
+   "ref": "10.1038/s41467-023-36329-y",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "equivariant_network",
+    "machine_learning_potential",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "alphaflow": {
+   "kind": "method",
+   "name": "AlphaFlow / ESMFlow",
+   "ref": "arXiv:2402.04845",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "flow_matching",
+    "conformational_ensemble",
+    "structure_prediction",
+    "msa_conditioning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "alphafold2": {
+   "kind": "method",
+   "lineage_children": [
+    "af2_msa_subsampling",
+    "alphaflow"
+   ],
+   "name": "AlphaFold2",
+   "ref": "10.1038/s41586-021-03819-2",
+   "route": "folding",
+   "tags": [
+    "general_protein",
+    "transformer",
+    "msa_conditioning",
+    "structure_prediction",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2021
+  },
+  "alphafold3": {
+   "kind": "method",
+   "name": "AlphaFold3",
+   "ref": "10.1038/s41586-024-07487-w",
+   "route": "folding",
+   "tags": [
+    "general_protein",
+    "antibody",
+    "antigen",
+    "diffusion_model",
+    "complex_prediction",
+    "structure_prediction",
+    "academic_only",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "alphafold_db": {
+   "kind": "data",
+   "name": "AlphaFold Protein Structure Database",
+   "ref": "10.1093/nar/gkad1011",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "structure_prediction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "alphafold_multimer": {
+   "kind": "method",
+   "name": "AlphaFold-Multimer",
+   "ref": "10.1101/2021.10.04.463034",
+   "route": "folding",
+   "tags": [
+    "general_protein",
+    "msa_conditioning",
+    "transformer",
+    "complex_prediction",
+    "weights_available"
+   ],
+   "year": 2021
+  },
+  "alphaproteo": {
+   "kind": "method",
+   "name": "AlphaProteo",
+   "ref": "arXiv:2409.08022",
+   "route": "generative_design",
+   "tags": [
+    "miniprotein_binder",
+    "de_novo_design",
+    "diffusion_model",
+    "high_throughput_screening"
+   ],
+   "year": 2024
+  },
+  "alphaseq": {
+   "kind": "data",
+   "name": "AlphaSeq antibody affinity dataset",
+   "ref": "10.1038/s41597-022-01779-4",
+   "route": null,
+   "tags": [
+    "antibody",
+    "affinity",
+    "high_throughput_screening",
+    "dataset"
+   ],
+   "year": null
+  },
+  "amber": {
+   "kind": "software",
+   "name": "Amber",
+   "ref": "10.1002/jcc.20290",
+   "route": [
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "force_field",
+    "free_energy_perturbation",
+    "commercial",
+    "software_tool"
+   ],
+   "year": 2005
+  },
+  "amber_ff19sb": {
+   "kind": "method",
+   "name": "ff19SB",
+   "ref": "10.1021/acs.jctc.9b00591",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "force_field",
+    "molecular_dynamics"
+   ],
+   "year": 2020
+  },
+  "ambertools": {
+   "kind": "software",
+   "name": "AmberTools",
+   "ref": "10.1021/acs.jcim.3c01153",
+   "route": [
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "force_field",
+    "mmpbsa",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2023
+  },
+  "amimeur_2020_gan_libraries": {
+   "kind": "method",
+   "name": "Humanoid antibody discovery libraries with GANs",
+   "ref": "10.1101/2020.04.12.024844",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "autoregressive_generation",
+    "library_design",
+    "de_novo_design"
+   ],
+   "year": 2020
+  },
+  "amoeba_protein": {
+   "kind": "method",
+   "name": "AMOEBA protein force field",
+   "ref": "10.1021/ct4003702",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "polarizable_force_field",
+    "molecular_dynamics",
+    "no_code"
+   ],
+   "year": 2013
+  },
+  "amplify": {
+   "kind": "method",
+   "name": "AMPLIFY",
+   "ref": "10.1101/2024.09.23.614603",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "masked_language_modelling",
+    "benchmark",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "anarci": {
+   "kind": "software",
+   "name": "ANARCI",
+   "ref": "10.1093/bioinformatics/btv552",
+   "route": [
+    "library_repertoire",
+    "humanization_immunogenicity"
+   ],
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "tcr",
+    "sequence_numbering",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2016
+  },
+  "anarcii": {
+   "kind": "method",
+   "name": "ANARCII",
+   "ref": "10.1038/s42003-026-10186-z",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "tcr",
+    "sequence_numbering",
+    "transformer",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "ani1": {
+   "kind": "method",
+   "lineage_children": [
+    "ani2x"
+   ],
+   "name": "ANI-1",
+   "ref": "10.1039/c6sc05720a",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "machine_learning_potential",
+    "quantum_reference_data",
+    "open_source"
+   ],
+   "year": 2017
+  },
+  "ani1x": {
+   "kind": "data",
+   "name": "ANI-1x and ANI-1ccx",
+   "ref": "10.1038/s41597-020-0473-z",
+   "route": null,
+   "tags": [
+    "small_molecule",
+    "quantum_reference_data",
+    "machine_learning_potential",
+    "energy_and_force_prediction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "ani2x": {
+   "kind": "method",
+   "lineage_children": [
+    "aimnet2"
+   ],
+   "name": "ANI-2x",
+   "ref": "10.1021/acs.jctc.0c00121",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "machine_learning_potential",
+    "active_learning",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "ankh": {
+   "kind": "method",
+   "name": "Ankh",
+   "ref": "10.1101/2023.01.16.524265",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transformer",
+    "transfer_learning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2023
+  },
+  "antiberta": {
+   "kind": "method",
+   "lineage_children": [
+    "antiberta2"
+   ],
+   "name": "AntiBERTa",
+   "ref": "10.1016/j.patter.2022.100513",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "paratope_prediction",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "antiberta2": {
+   "kind": "method",
+   "name": "AntiBERTa2",
+   "ref": "10.1101/2023.12.12.569610",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "masked_language_modelling",
+    "paratope_prediction",
+    "weights_available",
+    "academic_only"
+   ],
+   "year": 2024
+  },
+  "antiberty": {
+   "kind": "method",
+   "lineage_children": [
+    "igfold",
+    "walle_pp",
+    "calm"
+   ],
+   "name": "AntiBERTy",
+   "ref": "arXiv:2112.07782",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "affinity_maturation",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "antibody_ipatch": {
+   "kind": "method",
+   "name": "Antibody i-Patch",
+   "ref": "10.1093/protein/gzt043",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "statistical_potential",
+    "paratope_prediction",
+    "docking"
+   ],
+   "year": 2013
+  },
+  "antibody_modeling_assessment_2": {
+   "kind": "method",
+   "name": "Antibody Modeling Assessment II",
+   "ref": "10.1002/prot.24567",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "structure_prediction",
+    "benchmark",
+    "no_code"
+   ],
+   "year": 2014
+  },
+  "antifold": {
+   "kind": "method",
+   "name": "AntiFold",
+   "ref": "10.1093/bioadv/vbae202",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "inverse_folding",
+    "de_novo_design",
+    "cdr_loop_modelling",
+    "zero_shot_scoring",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "apbs": {
+   "kind": "method",
+   "name": "APBS",
+   "ref": "10.1002/pro.3280",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "implicit_solvent",
+    "software_tool",
+    "open_source"
+   ],
+   "year": 2018
+  },
+  "ase": {
+   "kind": "software",
+   "name": "Atomic Simulation Environment",
+   "ref": "10.1088/1361-648x/aa680e",
+   "route": [
+    "force_fields",
+    "md_simulation"
+   ],
+   "tags": [
+    "general_ml",
+    "molecular_dynamics",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2017
+  },
+  "asep_dataset": {
+   "kind": "data",
+   "name": "AsEP antibody-antigen epitope dataset",
+   "ref": "10.48550/arXiv.2407.18184",
+   "route": null,
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_prediction",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "asep_walle": {
+   "kind": "method",
+   "lineage_children": [
+    "walle_pp"
+   ],
+   "name": "AsEP and WALLE",
+   "ref": "10.52202/079017-0373",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_prediction",
+    "benchmark",
+    "dataset",
+    "graph_neural_network",
+    "protein_language_model",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "atom3d": {
+   "kind": "data",
+   "name": "ATOM3D",
+   "ref": "10.48550/arXiv.2012.04035",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "graph_neural_network",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "atomic_flexibility_abag": {
+   "kind": "method",
+   "name": "Atomic flexibility for Ab-Ag interaction",
+   "ref": "10.1371/journal.pcbi.1013576",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "antigen",
+    "conformational_ensemble",
+    "interface_scoring",
+    "graph_neural_network",
+    "molecular_dynamics"
+   ],
+   "year": 2025
+  },
+  "atomsurf": {
+   "kind": "method",
+   "name": "AtomSurf",
+   "ref": "arXiv:2309.16519",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "antibody",
+    "surface_representation",
+    "graph_neural_network",
+    "equivariant_network",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "attabseq": {
+   "kind": "method",
+   "name": "AttABseq",
+   "ref": "10.1093/bib/bbae304",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "antigen",
+    "transformer",
+    "supervised_regression",
+    "affinity",
+    "affinity_maturation"
+   ],
+   "year": 2024
+  },
+  "balm": {
+   "kind": "method",
+   "name": "BALM / BALMFold",
+   "ref": "10.1093/bib/bbae402",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "structure_prediction",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "bashour_biophysical": {
+   "kind": "method",
+   "name": "Biophysical cartography of antibody landscapes",
+   "ref": "10.1038/s42003-024-06561-3",
+   "route": "developability",
+   "tags": [
+    "antibody",
+    "developability",
+    "repertoire_mining"
+   ],
+   "year": 2024
+  },
+  "behler_parrinello": {
+   "kind": "method",
+   "lineage_children": [
+    "ani1",
+    "schnet",
+    "physnet"
+   ],
+   "name": "Behler-Parrinello neural network potential",
+   "ref": "10.1103/physrevlett.98.146401",
+   "route": "force_fields",
+   "tags": [
+    "general_ml",
+    "machine_learning_potential",
+    "no_code"
+   ],
+   "year": 2007
+  },
+  "bepipred3": {
+   "kind": "method",
+   "name": "BepiPred-3.0",
+   "ref": "10.1002/pro.4497",
+   "route": "epitope_paratope",
+   "tags": [
+    "antigen",
+    "protein_language_model",
+    "epitope_prediction",
+    "web_server"
+   ],
+   "year": 2022
+  },
+  "bfd": {
+   "kind": "data",
+   "name": "Big Fantastic Database",
+   "ref": "10.1038/s41467-018-04964-5",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "pretraining_corpus",
+    "msa_conditioning",
+    "dataset"
+   ],
+   "year": null
+  },
+  "bindcraft": {
+   "kind": "method",
+   "name": "BindCraft",
+   "ref": "10.1038/s41586-025-09429-6",
+   "route": "generative_design",
+   "tags": [
+    "miniprotein_binder",
+    "de_novo_design",
+    "hallucination",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "bioemu": {
+   "kind": "method",
+   "name": "BioEmu",
+   "ref": "10.1126/science.adv9817",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "equilibrium_distribution",
+    "conformational_ensemble",
+    "transfer_learning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2025
+  },
+  "bioluminate": {
+   "kind": "software",
+   "name": "Schrodinger BioLuminate",
+   "ref": "https://www.schrodinger.com/platform/products/bioluminate/",
+   "route": [
+    "physics_cadd",
+    "developability",
+    "affinity_maturation"
+   ],
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "free_energy_perturbation",
+    "developability",
+    "affinity",
+    "commercial",
+    "software_tool"
+   ],
+   "year": null
+  },
+  "biophi": {
+   "kind": "method",
+   "name": "BioPhi",
+   "ref": "10.1080/19420862.2021.2020203",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "humanization",
+    "humanness",
+    "open_source",
+    "web_server"
+   ],
+   "year": 2022
+  },
+  "boltz_1": {
+   "kind": "method",
+   "name": "Boltz-1",
+   "ref": "10.1101/2024.11.19.624167",
+   "route": "folding",
+   "tags": [
+    "general_protein",
+    "diffusion_model",
+    "complex_prediction",
+    "structure_prediction",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "boltzmann_generators": {
+   "kind": "method",
+   "lineage_children": [
+    "timewarp"
+   ],
+   "name": "Boltzmann Generators",
+   "ref": "10.1126/science.aaw1147",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "normalizing_flow",
+    "equilibrium_distribution",
+    "conformational_ensemble",
+    "enhanced_sampling",
+    "open_source"
+   ],
+   "year": 2019
+  },
+  "book_antibody_engineering_mimb": {
+   "kind": "reading",
+   "name": "Antibody Engineering",
+   "ref": "10.1007/978-1-0716-5041-7",
+   "route": [
+    "library_repertoire",
+    "epitope_paratope",
+    "affinity_maturation",
+    "developability",
+    "generative_design",
+    "physics_cadd",
+    "humanization_immunogenicity"
+   ],
+   "tags": [
+    "antibody",
+    "book",
+    "protocol",
+    "affinity_maturation",
+    "developability",
+    "humanization",
+    "epitope_prediction",
+    "library_design",
+    "high_throughput_screening",
+    "docking"
+   ],
+   "year": 2026
+  },
+  "book_computer_aided_antibody_design": {
+   "kind": "reading",
+   "name": "Computer-Aided Antibody Design",
+   "ref": "10.1007/978-1-0716-2609-2",
+   "route": [
+    "folding",
+    "conformational_ensembles",
+    "md_simulation",
+    "physics_cadd",
+    "epitope_paratope",
+    "developability",
+    "humanization_immunogenicity",
+    "library_repertoire"
+   ],
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "book",
+    "protocol",
+    "molecular_dynamics",
+    "cdr_loop_modelling",
+    "epitope_prediction",
+    "developability",
+    "immunogenicity",
+    "thermostability",
+    "docking"
+   ],
+   "year": 2023
+  },
+  "boughter_2020_polyreactivity": {
+   "kind": "data",
+   "name": "Boughter et al. 2020 antibody polyreactivity set",
+   "ref": "10.7554/eLife.61393",
+   "route": null,
+   "tags": [
+    "antibody",
+    "polyreactivity",
+    "specificity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "calm": {
+   "kind": "method",
+   "name": "CALM",
+   "ref": "10.64898/2026.02.25.707916",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "antigen",
+    "contrastive_learning",
+    "protein_language_model",
+    "specificity"
+   ],
+   "year": 2026
+  },
+  "camsol": {
+   "kind": "method",
+   "name": "CamSol",
+   "ref": "10.1016/j.jmb.2014.09.026",
+   "route": "developability",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "solubility",
+    "aggregation",
+    "developability",
+    "web_server"
+   ],
+   "year": 2015
+  },
+  "carp": {
+   "kind": "method",
+   "name": "CARP",
+   "ref": "10.1016/j.cels.2024.01.008",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "masked_language_modelling",
+    "transfer_learning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "casp15_capri": {
+   "kind": "method",
+   "name": "CASP15-CAPRI assembly assessment",
+   "ref": "10.1002/prot.26609",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "general_protein",
+    "complex_prediction",
+    "docking",
+    "interface_scoring",
+    "benchmark",
+    "no_code"
+   ],
+   "year": 2023
+  },
+  "cath": {
+   "kind": "data",
+   "name": "CATH / Gene3D",
+   "ref": "10.1016/j.jmb.2024.168551",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "classification",
+    "dataset"
+   ],
+   "year": null
+  },
+  "cg_mab_viscosity": {
+   "kind": "method",
+   "name": "Coarse-grained simulation of concentrated mAb viscosity",
+   "ref": "10.1021/acs.molpharmaceut.9b00960",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "coarse_grained",
+    "molecular_dynamics",
+    "viscosity",
+    "developability"
+   ],
+   "year": 2020
+  },
+  "chai_1": {
+   "kind": "method",
+   "name": "Chai-1",
+   "ref": "10.1101/2024.10.10.615955",
+   "route": "folding",
+   "tags": [
+    "general_protein",
+    "antibody",
+    "antigen",
+    "diffusion_model",
+    "complex_prediction",
+    "structure_prediction",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "changeo": {
+   "kind": "software",
+   "name": "Change-O",
+   "ref": "10.1093/bioinformatics/btv359",
+   "route": [
+    "library_repertoire"
+   ],
+   "tags": [
+    "antibody",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "sequence_numbering",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2015
+  },
+  "chapter_antibody_humanization": {
+   "kind": "reading",
+   "name": "Antibody Humanization",
+   "ref": "10.1007/978-1-0716-5041-7_17",
+   "route": [
+    "humanization_immunogenicity",
+    "developability"
+   ],
+   "tags": [
+    "antibody",
+    "protocol",
+    "humanization",
+    "humanness",
+    "immunogenicity",
+    "developability"
+   ],
+   "year": 2026
+  },
+  "chapter_computational_affinity_maturation": {
+   "kind": "reading",
+   "name": "Antibody Affinity Maturation by Computational Design",
+   "ref": "10.1007/978-1-0716-5041-7_4",
+   "route": [
+    "affinity_maturation",
+    "folding",
+    "physics_cadd",
+    "developability"
+   ],
+   "tags": [
+    "antibody",
+    "protocol",
+    "affinity_maturation",
+    "structure_prediction",
+    "complex_prediction",
+    "affinity",
+    "stability",
+    "developability"
+   ],
+   "year": 2026
+  },
+  "chapter_therapeutic_antibody_profiler": {
+   "kind": "reading",
+   "name": "The Therapeutic Antibody Profiler for Computational Developability Assessment",
+   "ref": "10.1007/978-1-0716-1450-1_5",
+   "route": [
+    "developability",
+    "folding"
+   ],
+   "tags": [
+    "antibody",
+    "protocol",
+    "developability",
+    "web_server",
+    "homology_modelling",
+    "surface_representation",
+    "solubility",
+    "specificity",
+    "aggregation"
+   ],
+   "year": 2022
+  },
+  "charmm36m": {
+   "kind": "method",
+   "name": "CHARMM36m",
+   "ref": "10.1038/nmeth.4067",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "force_field",
+    "molecular_dynamics"
+   ],
+   "year": 2017
+  },
+  "chimera_bench": {
+   "kind": "method",
+   "name": "CHIMERA-Bench",
+   "ref": "arXiv:2603.13431",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_targeted_design",
+    "cdr_loop_modelling",
+    "benchmark",
+    "dataset",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "chimera_bench_data": {
+   "kind": "data",
+   "name": "CHIMERA-Bench dataset",
+   "ref": "10.48550/arXiv.2603.13431",
+   "route": null,
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_targeted_design",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "chimerax": {
+   "kind": "software",
+   "name": "UCSF ChimeraX",
+   "ref": "10.1002/pro.3943",
+   "route": [
+    "physics_cadd",
+    "epitope_paratope"
+   ],
+   "tags": [
+    "general_protein",
+    "surface_representation",
+    "interface_scoring",
+    "academic_only",
+    "software_tool"
+   ],
+   "year": 2021
+  },
+  "chothia_canonical_structures": {
+   "kind": "method",
+   "name": "Chothia canonical structures",
+   "ref": "10.1016/0022-2836(87)90412-8",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "cdr_loop_modelling",
+    "loop_modelling",
+    "homology_modelling",
+    "sequence_numbering",
+    "no_code"
+   ],
+   "year": 1987
+  },
+  "chroma": {
+   "kind": "method",
+   "name": "Chroma",
+   "ref": "10.1038/s41586-023-06728-8",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "clark_fep_bnab": {
+   "kind": "method",
+   "name": "FEP for broadly neutralizing antibody binding",
+   "ref": "10.1016/j.jmb.2016.11.021",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "free_energy_perturbation",
+    "molecular_dynamics",
+    "affinity",
+    "ddg_prediction"
+   ],
+   "year": 2017
+  },
+  "clark_fep_charge_change": {
+   "kind": "method",
+   "name": "FEP for charge-changing interface mutations",
+   "ref": "10.1016/j.jmb.2019.02.003",
+   "route": "md_simulation",
+   "tags": [
+    "general_protein",
+    "free_energy_perturbation",
+    "molecular_dynamics",
+    "affinity",
+    "ddg_prediction"
+   ],
+   "year": 2019
+  },
+  "classifier_free_guidance": {
+   "kind": "method",
+   "lineage_children": [
+    "property_guided_diffusion",
+    "proteina"
+   ],
+   "name": "Classifier-Free Guidance",
+   "ref": "arXiv:2207.12598",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "denoising_diffusion",
+    "no_code"
+   ],
+   "year": 2022
+  },
+  "clean": {
+   "kind": "method",
+   "name": "CLEAN",
+   "ref": "10.1126/science.adf2465",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "contrastive_learning",
+    "protein_language_model",
+    "classification",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "clss": {
+   "kind": "method",
+   "name": "CLSS",
+   "ref": "10.1073/pnas.2532702123",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "contrastive_learning",
+    "protein_language_model",
+    "transfer_learning",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "cluspro": {
+   "kind": "software",
+   "name": "ClusPro",
+   "ref": "10.1038/nprot.2016.169",
+   "route": [
+    "epitope_paratope",
+    "physics_cadd"
+   ],
+   "tags": [
+    "general_protein",
+    "docking",
+    "rigid_body_sampling",
+    "registration",
+    "web_server",
+    "software_tool"
+   ],
+   "year": 2017
+  },
+  "colabfold": {
+   "kind": "software",
+   "name": "ColabFold",
+   "ref": "10.1038/s41592-022-01488-1",
+   "route": [
+    "folding"
+   ],
+   "tags": [
+    "general_protein",
+    "msa_conditioning",
+    "structure_prediction",
+    "complex_prediction",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2022
+  },
+  "confdiff": {
+   "kind": "method",
+   "name": "ConfDiff",
+   "ref": "arXiv:2403.14088",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "conformational_ensemble",
+    "force_field",
+    "equivariant_network",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "cosine": {
+   "kind": "method",
+   "name": "COSINE",
+   "ref": "arXiv:2602.18982",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "affinity",
+    "zero_shot_scoring",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "course_ebi_alphafold_practical_guide": {
+   "kind": "reading",
+   "name": "AlphaFold: A practical guide",
+   "ref": "https://www.ebi.ac.uk/training/online/courses/alphafold/",
+   "route": [
+    "folding"
+   ],
+   "tags": [
+    "general_protein",
+    "course",
+    "structure_prediction",
+    "msa_conditioning",
+    "uncertainty_quantification"
+   ],
+   "year": 2025
+  },
+  "course_stanford_cs279_biomolecules": {
+   "kind": "reading",
+   "name": "CS279: Structure and Organization of Biomolecules and Cells",
+   "ref": "https://web.stanford.edu/class/cs279/",
+   "route": [
+    "folding",
+    "md_simulation",
+    "physics_cadd",
+    "generative_design",
+    "conformational_ensembles"
+   ],
+   "tags": [
+    "general_protein",
+    "course",
+    "structure_prediction",
+    "molecular_dynamics",
+    "docking",
+    "de_novo_design",
+    "single_particle_reconstruction"
+   ],
+   "year": 2024
+  },
+  "covabdab": {
+   "kind": "data",
+   "name": "Coronavirus Antibody Database",
+   "ref": "10.1093/bioinformatics/btaa739",
+   "route": null,
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "antigen",
+    "specificity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "cryodrgn": {
+   "kind": "method",
+   "lineage_children": [
+    "opus_dsd"
+   ],
+   "name": "cryoDRGN",
+   "ref": "10.1038/s41592-020-01049-4",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "variational_autoencoder",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "map_reconstruction",
+    "conformational_ensemble",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "cryoensemble": {
+   "kind": "method",
+   "name": "cryoENsemble",
+   "ref": "10.1038/s41598-024-68468-7",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "conformational_ensemble",
+    "map_reconstruction",
+    "molecular_dynamics",
+    "ensemble_prediction",
+    "uncertainty_quantification"
+   ],
+   "year": 2024
+  },
+  "cryosparc": {
+   "kind": "software",
+   "name": "CryoSPARC",
+   "ref": "10.1038/nmeth.4169",
+   "route": [
+    "conformational_ensembles"
+   ],
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "map_reconstruction",
+    "latent_heterogeneity",
+    "academic_only",
+    "software_tool"
+   ],
+   "year": 2017
+  },
+  "cryosparc_3dflex": {
+   "kind": "method",
+   "name": "3DFlex",
+   "ref": "10.1038/s41592-023-01853-8",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "map_reconstruction",
+    "conformational_ensemble",
+    "commercial",
+    "no_code"
+   ],
+   "year": 2023
+  },
+  "cryosparc_3dva": {
+   "kind": "method",
+   "name": "3D Variability Analysis",
+   "ref": "10.1016/j.jsb.2021.107702",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "map_reconstruction",
+    "conformational_ensemble",
+    "commercial",
+    "no_code"
+   ],
+   "year": 2021
+  },
+  "csm_ab": {
+   "kind": "method",
+   "name": "CSM-AB",
+   "ref": "10.1093/bioinformatics/btab762",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "antigen",
+    "supervised_regression",
+    "affinity",
+    "interface_scoring",
+    "docking",
+    "web_server"
+   ],
+   "year": 2022
+  },
+  "cumab": {
+   "kind": "method",
+   "name": "CUMAb",
+   "ref": "10.1038/s41551-023-01079-1",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antibody",
+    "empirical_energy_function",
+    "humanization",
+    "thermostability",
+    "stability",
+    "web_server"
+   ],
+   "year": 2023
+  },
+  "d3pm": {
+   "kind": "method",
+   "lineage_children": [
+    "evodiff",
+    "multiflow"
+   ],
+   "name": "D3PM",
+   "ref": "arXiv:2107.03006",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "denoising_diffusion",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "ddgun": {
+   "kind": "method",
+   "name": "DDGun",
+   "ref": "10.1186/s12859-019-2923-1",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "ddg_prediction",
+    "stability",
+    "open_source",
+    "zero_shot_scoring"
+   ],
+   "year": 2019
+  },
+  "ddim": {
+   "kind": "method",
+   "lineage_children": [
+    "chroma",
+    "framediff"
+   ],
+   "name": "DDIM",
+   "ref": "arXiv:2010.02502",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "denoising_diffusion",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "ddpm": {
+   "kind": "method",
+   "lineage_children": [
+    "ddim",
+    "guided_diffusion",
+    "d3pm",
+    "foldingdiff",
+    "rfdiffusion",
+    "diffab",
+    "dig"
+   ],
+   "name": "DDPM",
+   "ref": "arXiv:2006.11239",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "denoising_diffusion",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "deep_sequence": {
+   "kind": "method",
+   "lineage_children": [
+    "eve"
+   ],
+   "name": "DeepSequence",
+   "ref": "10.1038/s41592-018-0138-4",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "variational_autoencoder",
+    "zero_shot_scoring",
+    "msa_conditioning",
+    "open_source"
+   ],
+   "year": 2018
+  },
+  "deepaaassembly": {
+   "kind": "method",
+   "name": "DeepAAAssembly",
+   "ref": "10.1101/2025.11.03.686275",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "antigen",
+    "complex_prediction",
+    "structure_prediction",
+    "docking",
+    "ensemble_prediction"
+   ],
+   "year": 2025
+  },
+  "deepaai": {
+   "kind": "method",
+   "name": "DeepAAI",
+   "ref": "10.1038/s42256-022-00553-w",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "antigen",
+    "graph_neural_network",
+    "classification",
+    "affinity",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "deepab": {
+   "kind": "method",
+   "lineage_children": [
+    "deepscab"
+   ],
+   "name": "DeepAb",
+   "ref": "10.1016/j.patter.2021.100406",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "transformer",
+    "interpretability",
+    "structure_prediction",
+    "cdr_loop_modelling",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "deephemnma": {
+   "kind": "method",
+   "name": "DeepHEMNMA",
+   "ref": "10.3389/fmolb.2022.965645",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "normal_mode_analysis",
+    "latent_heterogeneity",
+    "conformational_ensemble",
+    "supervised_regression"
+   ],
+   "year": 2022
+  },
+  "deepmd_kit": {
+   "kind": "software",
+   "name": "DeePMD-kit",
+   "ref": "10.1016/j.cpc.2018.03.016",
+   "route": [
+    "force_fields",
+    "md_simulation"
+   ],
+   "tags": [
+    "general_ml",
+    "machine_learning_potential",
+    "quantum_reference_data",
+    "energy_and_force_prediction",
+    "transfer_learning",
+    "weights_available",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2018
+  },
+  "deepscab": {
+   "kind": "method",
+   "name": "DeepSCAb",
+   "ref": "10.1371/journal.pone.0258173",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "side_chain_packing",
+    "structure_prediction",
+    "cdr_loop_modelling",
+    "interpretability",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "delphi": {
+   "kind": "method",
+   "name": "DelPhi",
+   "ref": "10.1186/2046-1682-5-9",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "implicit_solvent",
+    "software_tool"
+   ],
+   "year": 2012
+  },
+  "developability_index": {
+   "kind": "method",
+   "name": "Developability Index",
+   "ref": "10.1002/jps.22758",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "molecular_dynamics",
+    "aggregation",
+    "developability",
+    "solubility"
+   ],
+   "year": 2012
+  },
+  "diffab": {
+   "kind": "method",
+   "lineage_children": [
+    "property_guided_diffusion",
+    "fp_abdiff"
+   ],
+   "name": "DiffAb",
+   "ref": "10.1101/2022.07.10.499510",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "antigen",
+    "diffusion_model",
+    "de_novo_design",
+    "epitope_targeted_design",
+    "cdr_loop_modelling",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "diffusion_probabilistic_models": {
+   "kind": "method",
+   "lineage_children": [
+    "ddpm"
+   ],
+   "name": "Diffusion Probabilistic Models",
+   "ref": "arXiv:1503.03585",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "denoising_diffusion",
+    "open_source"
+   ],
+   "year": 2015
+  },
+  "dig": {
+   "kind": "method",
+   "name": "DiG (Distributional Graphormer)",
+   "ref": "10.1038/s42256-024-00837-3",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "small_molecule",
+    "denoising_diffusion",
+    "equilibrium_distribution",
+    "conformational_ensemble",
+    "transformer",
+    "graph_neural_network"
+   ],
+   "year": 2024
+  },
+  "dimenet": {
+   "kind": "method",
+   "lineage_children": [
+    "gemnet"
+   ],
+   "name": "DimeNet",
+   "ref": "arXiv:2003.03123",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "machine_learning_potential",
+    "message_passing",
+    "graph_neural_network",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "discotope3": {
+   "kind": "method",
+   "name": "DiscoTope-3.0",
+   "ref": "10.3389/fimmu.2024.1322712",
+   "route": "epitope_paratope",
+   "tags": [
+    "antigen",
+    "inverse_folding",
+    "epitope_prediction",
+    "web_server",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "discovery_studio": {
+   "kind": "software",
+   "name": "BIOVIA Discovery Studio",
+   "ref": "https://www.3ds.com/products/biovia/discovery-studio",
+   "route": [
+    "physics_cadd",
+    "developability"
+   ],
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "docking",
+    "developability",
+    "commercial",
+    "software_tool"
+   ],
+   "year": null
+  },
+  "dmasif": {
+   "kind": "method",
+   "lineage_children": [
+    "atomsurf"
+   ],
+   "name": "dMaSIF",
+   "ref": "10.1109/cvpr46437.2021.01502",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "surface_representation",
+    "equivariant_network",
+    "interface_scoring",
+    "academic_only"
+   ],
+   "year": 2021
+  },
+  "docking_benchmark_5": {
+   "kind": "method",
+   "name": "Docking Benchmark 5",
+   "ref": "10.1016/j.jmb.2015.07.016",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "general_protein",
+    "docking",
+    "affinity",
+    "benchmark",
+    "dataset",
+    "no_code"
+   ],
+   "year": 2015
+  },
+  "dockq": {
+   "kind": "method",
+   "name": "DockQ",
+   "ref": "10.1371/journal.pone.0161879",
+   "route": "benchmarks",
+   "tags": [
+    "general_protein",
+    "docking",
+    "interface_scoring",
+    "benchmark",
+    "open_source"
+   ],
+   "year": 2016
+  },
+  "drude_polarizable": {
+   "kind": "method",
+   "name": "CHARMM Drude polarizable protein force field",
+   "ref": "10.1021/ct400781b",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "polarizable_force_field",
+    "molecular_dynamics",
+    "no_code"
+   ],
+   "year": 2013
+  },
+  "dsmbind": {
+   "kind": "method",
+   "name": "DSMBind",
+   "ref": "10.52202/075280-1457",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "score_matching",
+    "equivariant_network",
+    "affinity",
+    "interface_scoring",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "dualgpt_ab": {
+   "kind": "method",
+   "name": "DualGPT-AB",
+   "ref": "10.1038/s43588-026-00976-0",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "autoregressive_generation",
+    "de_novo_design",
+    "multi_objective_optimisation"
+   ],
+   "year": 2026
+  },
+  "dyab": {
+   "kind": "method",
+   "name": "dyAb",
+   "ref": "10.1609/aaai.v39i1.32061",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "antigen",
+    "flow_matching",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "dymean": {
+   "kind": "method",
+   "lineage_children": [
+    "dyab"
+   ],
+   "name": "dyMEAN",
+   "ref": "arXiv:2302.00203",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "equivariant_network",
+    "graph_neural_network",
+    "de_novo_design",
+    "complex_prediction",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "e2gmm": {
+   "kind": "method",
+   "name": "e2gmm",
+   "ref": "10.1038/s41592-021-01220-5",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "map_reconstruction",
+    "conformational_ensemble",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "e3nn": {
+   "kind": "software",
+   "name": "e3nn",
+   "ref": "https://e3nn.org/",
+   "route": [
+    "geometric_dl"
+   ],
+   "tags": [
+    "general_ml",
+    "equivariant_network",
+    "steerable_equivariance",
+    "open_source",
+    "software_tool"
+   ],
+   "year": null
+  },
+  "efficient_evolution": {
+   "kind": "method",
+   "name": "Efficient evolution",
+   "ref": "10.1038/s41587-023-01763-2",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "zero_shot_scoring",
+    "affinity_maturation",
+    "directed_evolution",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "egnn": {
+   "kind": "method",
+   "lineage_children": [
+    "ablooper",
+    "abegdiffuser",
+    "paragraph",
+    "mean_antibody_design"
+   ],
+   "name": "EGNN",
+   "ref": "arXiv:2102.09844",
+   "route": "geometric_dl",
+   "tags": [
+    "equivariant_network",
+    "graph_neural_network",
+    "open_source",
+    "general_ml"
+   ],
+   "year": 2021
+  },
+  "ellipro": {
+   "kind": "method",
+   "name": "ElliPro",
+   "ref": "10.1186/1471-2105-9-514",
+   "route": "epitope_paratope",
+   "tags": [
+    "antigen",
+    "epitope_prediction",
+    "web_server"
+   ],
+   "year": 2008
+  },
+  "eman2": {
+   "kind": "software",
+   "name": "EMAN2",
+   "ref": "10.1016/j.jsb.2006.05.009",
+   "route": [
+    "conformational_ensembles"
+   ],
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "map_reconstruction",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2007
+  },
+  "emdb": {
+   "kind": "data",
+   "name": "Electron Microscopy Data Bank",
+   "ref": "10.1093/nar/gkad1019",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "map_reconstruction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "empiar": {
+   "kind": "data",
+   "name": "Electron Microscopy Public Image Archive",
+   "ref": "10.1093/nar/gkac1062",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "epi4ab": {
+   "kind": "method",
+   "name": "Epi4Ab",
+   "ref": "10.1080/19420862.2025.2531227",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_prediction",
+    "classification",
+    "specificity"
+   ],
+   "year": 2025
+  },
+  "epibench": {
+   "kind": "method",
+   "name": "EpiBench",
+   "ref": "arXiv:2608.06022",
+   "route": "benchmarks",
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_prediction",
+    "benchmark",
+    "dataset",
+    "in_context_learning",
+    "zero_shot_scoring"
+   ],
+   "year": 2026
+  },
+  "epipred": {
+   "kind": "method",
+   "name": "EpiPred",
+   "ref": "10.1093/bioinformatics/btu190",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "antigen",
+    "statistical_potential",
+    "epitope_prediction",
+    "docking"
+   ],
+   "year": 2014
+  },
+  "equifold": {
+   "kind": "method",
+   "name": "EquiFold",
+   "ref": "10.1101/2022.10.07.511322",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "miniprotein_binder",
+    "structure_prediction",
+    "equivariant_network",
+    "coarse_grained",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "equiformer": {
+   "kind": "method",
+   "lineage_children": [
+    "equiformer_v2"
+   ],
+   "name": "Equiformer",
+   "ref": "arXiv:2206.11990",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "equivariant_network",
+    "transformer",
+    "machine_learning_potential",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "equiformer_v2": {
+   "kind": "method",
+   "name": "EquiformerV2",
+   "ref": "arXiv:2306.12059",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "equivariant_network",
+    "transformer",
+    "machine_learning_potential",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "esm3": {
+   "kind": "method",
+   "name": "ESM3",
+   "ref": "10.1126/science.ads0018",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transformer",
+    "structure_token",
+    "autoregressive_generation",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2025
+  },
+  "esm_1b": {
+   "kind": "method",
+   "lineage_children": [
+    "esm_1v",
+    "esm_2_esmfold",
+    "msa_transformer"
+   ],
+   "name": "ESM-1b",
+   "ref": "10.1073/pnas.2016239118",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transformer",
+    "masked_language_modelling",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2021
+  },
+  "esm_1v": {
+   "kind": "method",
+   "lineage_children": [
+    "proteinnpt"
+   ],
+   "name": "ESM-1v",
+   "ref": "10.1101/2021.07.09.450648",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transformer",
+    "zero_shot_scoring",
+    "masked_language_modelling",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2021
+  },
+  "esm_2_esmfold": {
+   "kind": "method",
+   "lineage_children": [
+    "abmap",
+    "amplify",
+    "esm3",
+    "saprot"
+   ],
+   "name": "ESM-2 / ESMFold",
+   "ref": "10.1126/science.ade2574",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transformer",
+    "structure_prediction",
+    "zero_shot_scoring",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2023
+  },
+  "esm_atlas": {
+   "kind": "data",
+   "name": "ESM Metagenomic Atlas",
+   "ref": "10.1126/science.ade2574",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "structure_prediction",
+    "protein_language_model",
+    "dataset"
+   ],
+   "year": null
+  },
+  "esm_if": {
+   "kind": "method",
+   "lineage_children": [
+    "antifold"
+   ],
+   "name": "ESM-IF1",
+   "ref": "10.1101/2022.04.10.487779",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "inverse_folding",
+    "transformer",
+    "equivariant_network",
+    "zero_shot_scoring",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "espaloma": {
+   "kind": "method",
+   "name": "Espaloma",
+   "ref": "10.1039/d2sc02739a",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "force_field",
+    "graph_neural_network",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "eve": {
+   "kind": "method",
+   "name": "EVE",
+   "ref": "10.1038/s41586-021-04043-8",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "variational_autoencoder",
+    "zero_shot_scoring",
+    "msa_conditioning",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "evodiff": {
+   "kind": "method",
+   "name": "EvoDiff",
+   "ref": "10.1101/2023.09.11.556673",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "evolvepro": {
+   "kind": "method",
+   "name": "EVOLVEpro",
+   "ref": "10.1126/science.adr6006",
+   "route": "closed_loop",
+   "tags": [
+    "general_protein",
+    "active_learning",
+    "protein_language_model",
+    "supervised_regression",
+    "directed_evolution",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "fellouse_2007_minimalist_libraries": {
+   "kind": "method",
+   "name": "Minimalist synthetic antibody libraries",
+   "ref": "10.1016/j.jmb.2007.08.005",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "high_throughput_screening",
+    "library_design",
+    "no_code"
+   ],
+   "year": 2007
+  },
+  "ff14sb": {
+   "kind": "method",
+   "name": "ff14SB",
+   "ref": "10.1021/acs.jctc.5b00255",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "force_field",
+    "molecular_dynamics"
+   ],
+   "year": 2015
+  },
+  "flab": {
+   "kind": "data",
+   "name": "FLAb",
+   "ref": "10.64898/2025.12.27.696706",
+   "route": null,
+   "tags": [
+    "antibody",
+    "developability",
+    "aggregation",
+    "expression",
+    "thermostability",
+    "polyreactivity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "flex_ddg": {
+   "kind": "method",
+   "name": "Flex ddG",
+   "ref": "10.1021/acs.jpcb.7b11367",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "ensemble_prediction",
+    "ddg_prediction",
+    "affinity"
+   ],
+   "year": 2018
+  },
+  "flip": {
+   "kind": "method",
+   "name": "FLIP",
+   "ref": "10.1101/2021.11.09.467890",
+   "route": "benchmarks",
+   "tags": [
+    "general_protein",
+    "benchmark",
+    "dataset",
+    "supervised_regression",
+    "protein_language_model",
+    "transfer_learning",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "flow_matching_generative": {
+   "kind": "method",
+   "lineage_children": [
+    "frameflow",
+    "foldflow",
+    "multiflow",
+    "proteina",
+    "dyab",
+    "alphaflow"
+   ],
+   "name": "Flow Matching",
+   "ref": "arXiv:2210.02747",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "flow_matching",
+    "academic_only"
+   ],
+   "year": 2023
+  },
+  "foldbench": {
+   "kind": "method",
+   "name": "FoldBench",
+   "ref": "10.1038/s41467-025-67127-3",
+   "route": "benchmarks",
+   "tags": [
+    "general_protein",
+    "antibody",
+    "antigen",
+    "complex_prediction",
+    "benchmark",
+    "ensemble_prediction",
+    "uncertainty_quantification",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "foldbench_set": {
+   "kind": "data",
+   "name": "FoldBench benchmark set",
+   "ref": "10.1038/s41467-025-67127-3",
+   "route": null,
+   "tags": [
+    "antibody",
+    "antigen",
+    "complex_prediction",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "foldflow": {
+   "kind": "method",
+   "name": "FoldFlow",
+   "ref": "arXiv:2310.02391",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "flow_matching",
+    "equivariant_network",
+    "de_novo_design",
+    "academic_only"
+   ],
+   "year": 2024
+  },
+  "foldingdiff": {
+   "kind": "method",
+   "name": "FoldingDiff",
+   "ref": "10.1038/s41467-024-45051-2",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "foldx": {
+   "kind": "software",
+   "name": "FoldX",
+   "ref": "10.1093/nar/gki387",
+   "route": [
+    "physics_cadd",
+    "affinity_maturation",
+    "developability"
+   ],
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "ddg_prediction",
+    "stability",
+    "academic_only",
+    "software_tool"
+   ],
+   "year": 2005
+  },
+  "foldx_ddg": {
+   "kind": "method",
+   "name": "FoldX",
+   "ref": "10.1016/s0022-2836(02)00442-4",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "ddg_prediction",
+    "stability",
+    "thermostability"
+   ],
+   "year": 2002
+  },
+  "fp_abdiff": {
+   "kind": "method",
+   "name": "FP-AbDiff",
+   "ref": "arXiv:2511.03113",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "score_matching",
+    "cdr_loop_modelling",
+    "de_novo_design"
+   ],
+   "year": 2025
+  },
+  "fq_cdr_ensembles_vs_xray": {
+   "kind": "method",
+   "name": "CDR loops as solution ensembles versus canonical clusters",
+   "ref": "10.1080/19420862.2020.1744328",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "cdr_loop_modelling",
+    "structure_prediction"
+   ],
+   "year": 2020
+  },
+  "fq_cdrh3_ensembles": {
+   "kind": "method",
+   "name": "CDR-H3 conformational ensembles and binding properties",
+   "ref": "10.3389/fimmu.2018.03065",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "molecular_dynamics",
+    "enhanced_sampling",
+    "conformational_ensemble",
+    "cdr_loop_modelling"
+   ],
+   "year": 2019
+  },
+  "fq_conformational_selection": {
+   "kind": "method",
+   "name": "CDR-H3 conformational selection upon binding",
+   "ref": "10.1080/19420862.2019.1618676",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "cdr_loop_modelling",
+    "affinity"
+   ],
+   "year": 2019
+  },
+  "fq_paratope_states": {
+   "kind": "method",
+   "name": "Paratope states improve structure prediction and docking",
+   "ref": "10.1016/j.str.2021.11.001",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "docking",
+    "complex_prediction"
+   ],
+   "year": 2022
+  },
+  "fq_rigidification_maturation": {
+   "kind": "method",
+   "name": "Local and global rigidification upon affinity maturation",
+   "ref": "10.3389/fmolb.2020.00182",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "affinity_maturation",
+    "affinity"
+   ],
+   "year": 2020
+  },
+  "framediff": {
+   "kind": "method",
+   "lineage_children": [
+    "frameflow",
+    "igdiff",
+    "multiflow",
+    "confdiff"
+   ],
+   "name": "FrameDiff",
+   "ref": "arXiv:2302.02277",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "equivariant_network",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "frameflow": {
+   "kind": "method",
+   "lineage_children": [
+    "multiflow"
+   ],
+   "name": "FrameFlow",
+   "ref": "arXiv:2310.05297",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "flow_matching",
+    "equivariant_network",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "fusionprot": {
+   "kind": "method",
+   "name": "FusionProt",
+   "ref": "10.1101/2025.08.06.668973",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "message_passing",
+    "transfer_learning",
+    "stability",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "gap_soap": {
+   "kind": "method",
+   "lineage_children": [
+    "mace"
+   ],
+   "name": "GAP",
+   "ref": "10.1103/physrevlett.104.136403",
+   "route": "force_fields",
+   "tags": [
+    "general_ml",
+    "machine_learning_potential",
+    "academic_only"
+   ],
+   "year": 2010
+  },
+  "gearbind": {
+   "kind": "method",
+   "name": "GearBind",
+   "ref": "10.1038/s41467-024-51563-8",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "graph_neural_network",
+    "equivariant_network",
+    "ddg_prediction",
+    "affinity_maturation",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "gearnet": {
+   "kind": "method",
+   "lineage_children": [
+    "gearbind"
+   ],
+   "name": "GearNet",
+   "ref": "arXiv:2203.06125",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "graph_neural_network",
+    "message_passing",
+    "transfer_learning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "gemnet": {
+   "kind": "method",
+   "name": "GemNet",
+   "ref": "arXiv:2106.08903",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "machine_learning_potential",
+    "message_passing",
+    "graph_neural_network",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "gen416_bench53": {
+   "kind": "data",
+   "name": "GEN416 and BENCH53 conformational epitope sets",
+   "ref": "10.5281/zenodo.20697571",
+   "route": null,
+   "tags": [
+    "antigen",
+    "epitope_prediction",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "genie": {
+   "kind": "method",
+   "lineage_children": [
+    "genie2"
+   ],
+   "name": "Genie",
+   "ref": "arXiv:2301.12485",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "equivariant_network",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "genie2": {
+   "kind": "method",
+   "name": "Genie 2",
+   "ref": "arXiv:2405.15489",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "georgiou_2014_repertoire_review": {
+   "kind": "method",
+   "name": "Antibody repertoire sequencing landscape",
+   "ref": "10.1038/nbt.2782",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "review",
+    "no_code"
+   ],
+   "year": 2014
+  },
+  "germinal": {
+   "kind": "method",
+   "name": "Germinal",
+   "ref": "10.1038/s41587-026-03187-0",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "de_novo_design",
+    "epitope_targeted_design",
+    "hallucination",
+    "high_throughput_screening",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "gmx_mmpbsa": {
+   "kind": "software",
+   "name": "gmx_MMPBSA",
+   "ref": "10.1021/acs.jctc.1c00645",
+   "route": [
+    "md_simulation",
+    "affinity_maturation"
+   ],
+   "tags": [
+    "general_protein",
+    "mmpbsa",
+    "molecular_dynamics",
+    "affinity",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2021
+  },
+  "goose": {
+   "kind": "method",
+   "name": "GOOSE",
+   "ref": "10.1038/s41586-026-10849-1",
+   "route": "generative_design",
+   "tags": [
+    "general_protein",
+    "de_novo_design",
+    "multi_objective_optimisation",
+    "software_tool",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "gromacs": {
+   "kind": "software",
+   "name": "GROMACS",
+   "ref": "10.1016/j.softx.2015.06.001",
+   "route": [
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "enhanced_sampling",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2015
+  },
+  "guided_diffusion": {
+   "kind": "method",
+   "lineage_children": [
+    "chroma",
+    "property_guided_diffusion"
+   ],
+   "name": "Guided Diffusion",
+   "ref": "arXiv:2105.05233",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "denoising_diffusion",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "gvp": {
+   "kind": "method",
+   "lineage_children": [
+    "esm_if",
+    "lm_gvp",
+    "atomsurf"
+   ],
+   "name": "GVP",
+   "ref": "arXiv:2009.01411",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "equivariant_network",
+    "graph_neural_network",
+    "structure_prediction",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "h3_opt": {
+   "kind": "method",
+   "name": "H3-OPT",
+   "ref": "10.7554/elife.91512",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "cdr_loop_modelling",
+    "loop_modelling",
+    "transfer_learning",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "haddock": {
+   "kind": "software",
+   "name": "HADDOCK",
+   "ref": "10.1016/j.jmb.2015.09.014",
+   "route": [
+    "epitope_paratope",
+    "physics_cadd"
+   ],
+   "tags": [
+    "general_protein",
+    "docking",
+    "rigid_body_sampling",
+    "interface_scoring",
+    "registration",
+    "software_tool"
+   ],
+   "year": 2016
+  },
+  "harvey_2022_nanobody_facs": {
+   "kind": "data",
+   "name": "Harvey et al. 2022 nanobody polyreactivity FACS data",
+   "ref": "10.1038/s41467-022-35276-4",
+   "route": null,
+   "tags": [
+    "nanobody_vhh",
+    "polyreactivity",
+    "high_throughput_screening",
+    "dataset"
+   ],
+   "year": null
+  },
+  "harvey_et_al_2022": {
+   "kind": "method",
+   "name": "Harvey et al. 2022",
+   "ref": "10.1038/s41467-022-35276-4",
+   "route": "developability",
+   "tags": [
+    "nanobody_vhh",
+    "polyreactivity",
+    "developability",
+    "high_throughput_screening",
+    "next_generation_sequencing",
+    "classification",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "hetsiren": {
+   "kind": "method",
+   "name": "HetSIREN",
+   "ref": "10.1038/s41467-025-59135-0",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "map_reconstruction",
+    "conformational_ensemble",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "honegger_numbering": {
+   "kind": "method",
+   "name": "AHo numbering",
+   "ref": "10.1006/jmbi.2001.4662",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "tcr",
+    "sequence_numbering",
+    "numbering_scheme",
+    "homology_modelling",
+    "no_code"
+   ],
+   "year": 2001
+  },
+  "humab": {
+   "kind": "method",
+   "name": "Hu-mAb",
+   "ref": "10.1093/bioinformatics/btab434",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antibody",
+    "classification",
+    "humanization",
+    "humanness",
+    "web_server"
+   ],
+   "year": 2021
+  },
+  "humatch": {
+   "kind": "method",
+   "name": "Humatch",
+   "ref": "10.1080/19420862.2024.2434121",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antibody",
+    "classification",
+    "humanization",
+    "humanness",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "idpgan": {
+   "kind": "method",
+   "name": "idpGAN",
+   "ref": "10.1038/s41467-023-36443-x",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "generative_adversarial_network",
+    "conformational_ensemble",
+    "coarse_grained",
+    "molecular_dynamics",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "idptools_goose": {
+   "kind": "software",
+   "name": "GOOSE",
+   "ref": "https://goose.readthedocs.io/",
+   "route": [
+    "generative_design"
+   ],
+   "tags": [
+    "general_protein",
+    "de_novo_design",
+    "software_tool",
+    "open_source"
+   ],
+   "year": null
+  },
+  "iedb": {
+   "kind": "data",
+   "name": "Immune Epitope Database",
+   "ref": "10.1093/nar/gky1006",
+   "route": null,
+   "tags": [
+    "antigen",
+    "tcr",
+    "epitope_prediction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "igbert_igt5": {
+   "kind": "method",
+   "name": "IgBert / IgT5",
+   "ref": "10.1371/journal.pcbi.1012646",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "igblast": {
+   "kind": "software",
+   "name": "IgBLAST",
+   "ref": "10.1093/nar/gkt382",
+   "route": [
+    "library_repertoire"
+   ],
+   "tags": [
+    "antibody",
+    "tcr",
+    "sequence_numbering",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2013
+  },
+  "igdesign": {
+   "kind": "method",
+   "name": "IgDesign",
+   "ref": "10.1101/2023.12.08.570889",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "inverse_folding",
+    "de_novo_design",
+    "cdr_loop_modelling",
+    "high_throughput_screening",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "igdiff": {
+   "kind": "method",
+   "name": "IgDiff",
+   "ref": "10.1089/cmb.2024.0768",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "denoising_diffusion",
+    "de_novo_design",
+    "weights_available"
+   ],
+   "year": 2025
+  },
+  "igdiscover": {
+   "kind": "method",
+   "name": "IgDiscover",
+   "ref": "10.1038/ncomms13642",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "sequence_numbering",
+    "open_source"
+   ],
+   "year": 2016
+  },
+  "igfold": {
+   "kind": "method",
+   "name": "IgFold",
+   "ref": "10.1038/s41467-023-38063-x",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "structure_prediction",
+    "cdr_loop_modelling",
+    "protein_language_model",
+    "academic_only",
+    "weights_available"
+   ],
+   "year": 2023
+  },
+  "iggm": {
+   "kind": "method",
+   "name": "IgGM",
+   "ref": "10.1101/2024.09.19.613838",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "antigen",
+    "diffusion_model",
+    "de_novo_design",
+    "complex_prediction",
+    "epitope_targeted_design",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "iglm": {
+   "kind": "method",
+   "name": "IgLM",
+   "ref": "10.1016/j.cels.2023.10.001",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "autoregressive_generation",
+    "library_design",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "imgt": {
+   "kind": "data",
+   "name": "IMGT, the international ImMunoGeneTics information system",
+   "ref": "10.1093/nar/gku1056",
+   "route": null,
+   "tags": [
+    "antibody",
+    "tcr",
+    "sequence_numbering",
+    "dataset",
+    "registration"
+   ],
+   "year": null
+  },
+  "imgt_3dstructure_db": {
+   "kind": "data",
+   "name": "IMGT/3Dstructure-DB",
+   "ref": "10.1093/nar/gkp946",
+   "route": null,
+   "tags": [
+    "antibody",
+    "tcr",
+    "sequence_numbering",
+    "dataset"
+   ],
+   "year": null
+  },
+  "imgt_unique_numbering": {
+   "kind": "method",
+   "name": "IMGT unique numbering",
+   "ref": "10.1016/s0145-305x(02)00039-3",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "tcr",
+    "sequence_numbering",
+    "numbering_scheme",
+    "no_code"
+   ],
+   "year": 2003
+  },
+  "immunebuilder_abodybuilder2": {
+   "kind": "method",
+   "name": "ImmuneBuilder / ABodyBuilder2",
+   "ref": "10.1038/s42003-023-04927-7",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "tcr",
+    "structure_prediction",
+    "cdr_loop_modelling",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2023
+  },
+  "immunesim": {
+   "kind": "method",
+   "name": "immuneSIM",
+   "ref": "10.1093/bioinformatics/btaa158",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "tcr",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "benchmark",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "indi": {
+   "kind": "data",
+   "name": "Integrated Nanobody Database for Immunoinformatics",
+   "ref": "10.1093/nar/gkab1021",
+   "route": null,
+   "tags": [
+    "nanobody_vhh",
+    "repertoire_mining",
+    "next_generation_sequencing",
+    "dataset"
+   ],
+   "year": null
+  },
+  "isab": {
+   "kind": "method",
+   "name": "IsAb",
+   "ref": "10.1093/bib/bbab143",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "docking",
+    "molecular_dynamics",
+    "protocol"
+   ],
+   "year": 2021
+  },
+  "itsflexible": {
+   "kind": "method",
+   "name": "ITsFlexible",
+   "ref": "10.1038/s42256-025-01131-6",
+   "route": "conformational_ensembles",
+   "tags": [
+    "antibody",
+    "conformational_ensemble",
+    "graph_neural_network",
+    "classification",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "jain_2017_assays": {
+   "kind": "data",
+   "name": "Jain et al. 2017 clinical-stage antibody biophysical panel",
+   "ref": "10.1073/pnas.1616408114",
+   "route": null,
+   "tags": [
+    "antibody",
+    "developability",
+    "aggregation",
+    "polyreactivity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "jain_et_al_2017_pnas": {
+   "kind": "method",
+   "name": "Jain et al. 2017 PNAS",
+   "ref": "10.1073/pnas.1616408114",
+   "route": "developability",
+   "tags": [
+    "antibody",
+    "developability",
+    "dataset",
+    "aggregation",
+    "specificity",
+    "expression",
+    "no_code"
+   ],
+   "year": 2017
+  },
+  "jam": {
+   "kind": "method",
+   "name": "JAM",
+   "ref": "10.1101/2025.01.21.633066",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "autoregressive_generation",
+    "de_novo_design",
+    "protein_language_model"
+   ],
+   "year": 2025
+  },
+  "jax_md": {
+   "kind": "software",
+   "name": "JAX MD",
+   "ref": "10.1088/1742-5468/ac3ae9",
+   "route": [
+    "force_fields",
+    "md_simulation"
+   ],
+   "tags": [
+    "general_ml",
+    "molecular_dynamics",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2021
+  },
+  "jones_1986_cdr_grafting": {
+   "kind": "method",
+   "name": "CDR grafting",
+   "ref": "10.1038/321522a0",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antibody",
+    "humanization",
+    "immunogenicity",
+    "no_code"
+   ],
+   "year": 1986
+  },
+  "ka_search": {
+   "kind": "method",
+   "name": "KA-Search",
+   "ref": "10.1038/s41598-023-38108-7",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "repertoire_mining",
+    "software_tool",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "kabat_numbering": {
+   "kind": "method",
+   "name": "Kabat numbering",
+   "ref": "10.1084/jem.132.2.211",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "sequence_numbering",
+    "numbering_scheme",
+    "no_code"
+   ],
+   "year": 1970
+  },
+  "kotai_antibody_builder": {
+   "kind": "method",
+   "name": "Kotai Antibody Builder",
+   "ref": "10.1093/bioinformatics/btu510",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "loop_modelling",
+    "structure_prediction",
+    "web_server"
+   ],
+   "year": 2014
+  },
+  "lab_in_the_loop": {
+   "kind": "method",
+   "name": "Lab-in-the-loop",
+   "ref": "10.1101/2025.02.19.639050",
+   "route": "closed_loop",
+   "tags": [
+    "antibody",
+    "active_learning",
+    "bayesian_optimisation",
+    "multi_objective_optimisation",
+    "affinity_maturation",
+    "developability",
+    "high_throughput_screening"
+   ],
+   "year": 2025
+  },
+  "liten": {
+   "kind": "method",
+   "name": "LiTEN",
+   "ref": "10.1038/s41467-026-70377-4",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "machine_learning_potential",
+    "equivariant_network",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "lm_gvp": {
+   "kind": "method",
+   "name": "LM-GVP",
+   "ref": "10.1038/s41598-022-10775-y",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "graph_neural_network",
+    "equivariant_network",
+    "transfer_learning",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "low_n_protein_engineering": {
+   "kind": "method",
+   "name": "Low-N protein engineering",
+   "ref": "10.1038/s41592-021-01100-y",
+   "route": "closed_loop",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transfer_learning",
+    "directed_evolution",
+    "supervised_regression",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "mace": {
+   "kind": "method",
+   "lineage_children": [
+    "mace_off23"
+   ],
+   "name": "MACE",
+   "ref": "10.52202/068431-0830",
+   "route": "force_fields",
+   "tags": [
+    "general_ml",
+    "equivariant_network",
+    "machine_learning_potential",
+    "message_passing",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "mace_off23": {
+   "kind": "method",
+   "name": "MACE-OFF",
+   "ref": "10.1021/jacs.4c07099",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "machine_learning_potential",
+    "quantum_reference_data",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "mace_torch": {
+   "kind": "software",
+   "name": "MACE (mace-torch)",
+   "ref": "https://mace-docs.readthedocs.io/",
+   "route": [
+    "force_fields",
+    "md_simulation"
+   ],
+   "tags": [
+    "general_ml",
+    "machine_learning_potential",
+    "equivariant_network",
+    "message_passing",
+    "energy_and_force_prediction",
+    "weights_available",
+    "open_source",
+    "software_tool"
+   ],
+   "year": null
+  },
+  "mage": {
+   "kind": "method",
+   "name": "MAGE",
+   "ref": "10.1016/j.cell.2025.10.006",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "antigen",
+    "autoregressive_generation",
+    "de_novo_design",
+    "high_throughput_screening"
+   ],
+   "year": 2025
+  },
+  "makowski_2022_cooptimization": {
+   "kind": "method",
+   "name": "Co-optimization of affinity and specificity",
+   "ref": "10.1038/s41467-022-31457-3",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "supervised_regression",
+    "multi_objective_optimisation",
+    "affinity",
+    "specificity",
+    "polyreactivity",
+    "deep_mutational_scanning",
+    "next_generation_sequencing"
+   ],
+   "year": 2022
+  },
+  "makowski_2023_interpretable_ml": {
+   "kind": "method",
+   "name": "Interpretable ML for self-association and nonspecific binding",
+   "ref": "10.1038/s41551-023-01074-6",
+   "route": "developability",
+   "tags": [
+    "antibody",
+    "classification",
+    "interpretability",
+    "specificity",
+    "polyreactivity",
+    "viscosity"
+   ],
+   "year": 2023
+  },
+  "manifoldem": {
+   "kind": "method",
+   "name": "ManifoldEM",
+   "ref": "10.1109/tci.2022.3174801",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "conformational_ensemble",
+    "interpretability",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "martini3": {
+   "kind": "method",
+   "name": "Martini 3",
+   "ref": "10.1038/s41592-021-01098-3",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "coarse_grained_force_field",
+    "coarse_grained",
+    "molecular_dynamics",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "masif": {
+   "kind": "method",
+   "lineage_children": [
+    "dmasif"
+   ],
+   "name": "MaSIF",
+   "ref": "10.1038/s41592-019-0666-6",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "surface_representation",
+    "graph_neural_network",
+    "interface_scoring",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "mason_2021_specificity": {
+   "kind": "method",
+   "name": "Deep learning optimization of antibody specificity",
+   "ref": "10.1038/s41551-021-00699-9",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "classification",
+    "deep_mutational_scanning",
+    "high_throughput_screening",
+    "specificity",
+    "affinity"
+   ],
+   "year": 2021
+  },
+  "mcmahon_2018_nanobody_yeast_display": {
+   "kind": "method",
+   "name": "Synthetic nanobody yeast-display library",
+   "ref": "10.1038/s41594-018-0028-6",
+   "route": "library_repertoire",
+   "tags": [
+    "nanobody_vhh",
+    "high_throughput_screening",
+    "library_design",
+    "specificity"
+   ],
+   "year": 2018
+  },
+  "mcpas_tcr": {
+   "kind": "data",
+   "name": "McPAS-TCR",
+   "ref": "10.1093/bioinformatics/btx286",
+   "route": null,
+   "tags": [
+    "tcr",
+    "specificity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "mcsm_ab": {
+   "kind": "method",
+   "name": "mCSM-AB",
+   "ref": "10.1093/nar/gkw458",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "graph_neural_network",
+    "ddg_prediction",
+    "affinity",
+    "web_server"
+   ],
+   "year": 2016
+  },
+  "mcsm_ab2": {
+   "kind": "method",
+   "name": "mCSM-AB2",
+   "ref": "10.1093/bioinformatics/btz779",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "graph_neural_network",
+    "ddg_prediction",
+    "supervised_regression",
+    "affinity",
+    "web_server"
+   ],
+   "year": 2020
+  },
+  "md17_rmd17": {
+   "kind": "data",
+   "name": "MD17 and revised MD17",
+   "ref": "10.1126/sciadv.1603015",
+   "route": null,
+   "tags": [
+    "small_molecule",
+    "quantum_reference_data",
+    "machine_learning_potential",
+    "energy_and_force_prediction",
+    "dataset",
+    "benchmark"
+   ],
+   "year": null
+  },
+  "mdanalysis": {
+   "kind": "software",
+   "name": "MDAnalysis",
+   "ref": "10.25080/majora-629e541a-00e",
+   "route": [
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2016
+  },
+  "mdspace": {
+   "kind": "method",
+   "name": "MDSPACE",
+   "ref": "10.1016/j.jmb.2023.167951",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "latent_heterogeneity",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "mdtraj": {
+   "kind": "software",
+   "name": "MDTraj",
+   "ref": "10.1016/j.bpj.2015.08.015",
+   "route": [
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2015
+  },
+  "mean_antibody_design": {
+   "kind": "method",
+   "lineage_children": [
+    "dymean"
+   ],
+   "name": "MEAN",
+   "ref": "arXiv:2208.06073",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "equivariant_network",
+    "graph_neural_network",
+    "de_novo_design",
+    "cdr_loop_modelling",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "medium_sized_plms": {
+   "kind": "method",
+   "name": "Medium-sized protein language models for transfer learning",
+   "ref": "10.1038/s41598-025-05674-x",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transfer_learning",
+    "supervised_regression",
+    "benchmark",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "metadynamics": {
+   "kind": "method",
+   "name": "Metadynamics",
+   "ref": "10.1073/pnas.202427399",
+   "route": "md_simulation",
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "enhanced_sampling",
+    "conformational_ensemble",
+    "no_code"
+   ],
+   "year": 2002
+  },
+  "metl": {
+   "kind": "method",
+   "name": "METL",
+   "ref": "10.1038/s41592-025-02776-2",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transfer_learning",
+    "supervised_regression",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2025
+  },
+  "mgnify": {
+   "kind": "data",
+   "name": "MGnify",
+   "ref": "10.1093/nar/gkac1080",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "pretraining_corpus",
+    "dataset"
+   ],
+   "year": null
+  },
+  "mint": {
+   "kind": "method",
+   "name": "MINT",
+   "ref": "10.1038/s41467-025-67971-3",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "general_protein",
+    "protein_language_model",
+    "affinity",
+    "supervised_regression",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "mixcr": {
+   "kind": "software",
+   "name": "MiXCR",
+   "ref": "10.1038/nmeth.3364",
+   "route": [
+    "library_repertoire"
+   ],
+   "tags": [
+    "antibody",
+    "tcr",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "academic_only",
+    "software_tool"
+   ],
+   "year": 2015
+  },
+  "ml_guided_directed_evolution": {
+   "kind": "method",
+   "name": "Machine-learning-guided directed evolution",
+   "ref": "10.1038/s41592-019-0496-6",
+   "route": "closed_loop",
+   "tags": [
+    "general_protein",
+    "directed_evolution",
+    "active_learning",
+    "supervised_regression",
+    "review",
+    "no_code"
+   ],
+   "year": 2019
+  },
+  "mmcsm_ab": {
+   "kind": "method",
+   "name": "mmCSM-AB",
+   "ref": "10.1093/nar/gkaa389",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "antigen",
+    "ddg_prediction",
+    "affinity",
+    "affinity_maturation",
+    "web_server"
+   ],
+   "year": 2020
+  },
+  "mmpbsa_mmgbsa_review": {
+   "kind": "method",
+   "name": "MM/PBSA and MM/GBSA end-state methods",
+   "ref": "10.1517/17460441.2015.1032936",
+   "route": "md_simulation",
+   "tags": [
+    "general_protein",
+    "mmpbsa",
+    "molecular_dynamics",
+    "affinity",
+    "review",
+    "no_code"
+   ],
+   "year": 2015
+  },
+  "mmpbsa_protein_protein": {
+   "kind": "method",
+   "name": "MM/PBSA and MM/GBSA for protein-protein complexes",
+   "ref": "10.1039/c6cp03670h",
+   "route": "md_simulation",
+   "tags": [
+    "general_protein",
+    "mmpbsa",
+    "molecular_dynamics",
+    "implicit_solvent",
+    "interface_scoring",
+    "affinity",
+    "no_code"
+   ],
+   "year": 2016
+  },
+  "mmpbsa_py": {
+   "kind": "software",
+   "name": "MMPBSA.py",
+   "ref": "10.1021/ct300418h",
+   "route": [
+    "md_simulation",
+    "affinity_maturation"
+   ],
+   "tags": [
+    "general_protein",
+    "mmpbsa",
+    "molecular_dynamics",
+    "affinity",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2012
+  },
+  "modeller": {
+   "kind": "software",
+   "name": "MODELLER",
+   "ref": "10.1006/jmbi.1993.1626",
+   "route": [
+    "physics_cadd",
+    "folding"
+   ],
+   "tags": [
+    "general_protein",
+    "homology_modelling",
+    "loop_modelling",
+    "structure_prediction",
+    "academic_only",
+    "software_tool"
+   ],
+   "year": 1993
+  },
+  "moe": {
+   "kind": "software",
+   "name": "Molecular Operating Environment",
+   "ref": "https://www.chemcomp.com/en/Products.htm",
+   "route": [
+    "physics_cadd",
+    "developability",
+    "humanization_immunogenicity"
+   ],
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "empirical_energy_function",
+    "developability",
+    "humanization",
+    "commercial",
+    "software_tool"
+   ],
+   "year": null
+  },
+  "mpnn_quantum_chemistry": {
+   "kind": "method",
+   "lineage_children": [
+    "egnn",
+    "gearnet",
+    "physnet"
+   ],
+   "name": "MPNN",
+   "ref": "arXiv:1704.01212",
+   "route": "geometric_dl",
+   "tags": [
+    "general_ml",
+    "message_passing",
+    "graph_neural_network",
+    "energy_and_force_prediction",
+    "open_source"
+   ],
+   "year": 2017
+  },
+  "msa_transformer": {
+   "kind": "method",
+   "lineage_children": [
+    "proteinnpt"
+   ],
+   "name": "MSA Transformer",
+   "ref": "10.1101/2021.02.12.430858",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transformer",
+    "msa_conditioning",
+    "masked_language_modelling",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2021
+  },
+  "multi_cryogan": {
+   "kind": "method",
+   "name": "Multi-CryoGAN",
+   "ref": "10.1007/978-3-030-66415-2_28",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "generative_adversarial_network",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "map_reconstruction",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "multiflow": {
+   "kind": "method",
+   "name": "MultiFlow",
+   "ref": "arXiv:2402.04997",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "flow_matching",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "mutabind2": {
+   "kind": "method",
+   "name": "MutaBind2",
+   "ref": "10.1016/j.isci.2020.100939",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "supervised_regression",
+    "ddg_prediction",
+    "affinity",
+    "web_server"
+   ],
+   "year": 2020
+  },
+  "namd": {
+   "kind": "software",
+   "name": "NAMD",
+   "ref": "10.1063/5.0014475",
+   "route": [
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "enhanced_sampling",
+    "academic_only",
+    "software_tool"
+   ],
+   "year": 2020
+  },
+  "nanobert": {
+   "kind": "method",
+   "name": "nanoBERT",
+   "ref": "10.1093/bioadv/vbae033",
+   "route": "plm",
+   "tags": [
+    "nanobody_vhh",
+    "protein_language_model",
+    "transformer",
+    "masked_language_modelling",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "nbbench": {
+   "kind": "method",
+   "name": "NbBench",
+   "ref": "10.1088/2632-2153/ae20ec",
+   "route": "benchmarks",
+   "tags": [
+    "nanobody_vhh",
+    "benchmark",
+    "protein_language_model",
+    "developability",
+    "affinity",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "nbbench_data": {
+   "kind": "data",
+   "name": "NbBench datasets",
+   "ref": "10.1088/2632-2153/ae20ec",
+   "route": null,
+   "tags": [
+    "nanobody_vhh",
+    "polyreactivity",
+    "developability",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "ncsn": {
+   "kind": "method",
+   "lineage_children": [
+    "score_sde"
+   ],
+   "name": "NCSN",
+   "ref": "arXiv:1907.05600",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "score_matching",
+    "open_source"
+   ],
+   "year": 2019
+  },
+  "nequip": {
+   "kind": "method",
+   "lineage_children": [
+    "allegro"
+   ],
+   "name": "NequIP",
+   "ref": "10.1038/s41467-022-29939-5",
+   "route": "force_fields",
+   "tags": [
+    "general_ml",
+    "equivariant_network",
+    "machine_learning_potential",
+    "steerable_equivariance",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "netmhciipan4": {
+   "kind": "method",
+   "name": "NetMHCIIpan-4.0",
+   "ref": "10.1021/acs.jproteome.9b00874",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antigen",
+    "classification",
+    "immunogenicity",
+    "web_server"
+   ],
+   "year": 2020
+  },
+  "nnp_mm": {
+   "kind": "method",
+   "name": "NNP/MM",
+   "ref": "10.1021/acs.jcim.3c00773",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "machine_learning_potential",
+    "molecular_dynamics",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "north_cdr_clusters": {
+   "kind": "method",
+   "name": "North CDR loop clustering",
+   "ref": "10.1016/j.jmb.2010.10.030",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "loop_modelling",
+    "cdr_loop_modelling",
+    "sequence_numbering",
+    "dataset",
+    "no_code"
+   ],
+   "year": 2011
+  },
+  "nos_lambo_2": {
+   "kind": "method",
+   "name": "NOS/LaMBO-2",
+   "ref": "10.52202/075280-0547",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "diffusion_model",
+    "bayesian_optimisation",
+    "multi_objective_optimisation",
+    "active_learning",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "notes_deep_learning_molecules_materials": {
+   "kind": "reading",
+   "name": "Deep Learning for Molecules and Materials",
+   "ref": "10.33011/livecoms.3.1.1499",
+   "route": [
+    "geometric_dl",
+    "force_fields"
+   ],
+   "tags": [
+    "general_ml",
+    "small_molecule",
+    "book",
+    "graph_neural_network",
+    "equivariant_network",
+    "variational_autoencoder",
+    "normalizing_flow",
+    "interpretability",
+    "energy_and_force_prediction"
+   ],
+   "year": 2022
+  },
+  "oas": {
+   "kind": "data",
+   "name": "Observed Antibody Space",
+   "ref": "10.1002/pro.4205",
+   "route": null,
+   "tags": [
+    "antibody",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "dataset"
+   ],
+   "year": null
+  },
+  "odesign": {
+   "kind": "method",
+   "name": "ODesign",
+   "ref": "arXiv:2510.22304",
+   "route": "generative_design",
+   "tags": [
+    "general_protein",
+    "small_molecule",
+    "de_novo_design",
+    "epitope_targeted_design",
+    "web_server"
+   ],
+   "year": 2025
+  },
+  "opc_water": {
+   "kind": "method",
+   "name": "OPC water model",
+   "ref": "10.1021/jz501780a",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "force_field",
+    "molecular_dynamics",
+    "no_code"
+   ],
+   "year": 2014
+  },
+  "openff_toolkit": {
+   "kind": "software",
+   "name": "Open Force Field Toolkit",
+   "ref": "10.1021/acs.jctc.8b00640",
+   "route": [
+    "force_fields",
+    "md_simulation"
+   ],
+   "tags": [
+    "small_molecule",
+    "force_field",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2018
+  },
+  "openfold": {
+   "kind": "method",
+   "name": "OpenFold",
+   "ref": "10.1038/s41592-024-02272-z",
+   "route": "folding",
+   "tags": [
+    "general_protein",
+    "msa_conditioning",
+    "transformer",
+    "structure_prediction",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "openmm": {
+   "kind": "software",
+   "name": "OpenMM",
+   "ref": "10.1371/journal.pcbi.1005659",
+   "route": [
+    "force_fields",
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "force_field",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2017
+  },
+  "openqdc": {
+   "kind": "data",
+   "name": "OpenQDC",
+   "ref": "10.48550/arXiv.2411.19629",
+   "route": null,
+   "tags": [
+    "small_molecule",
+    "quantum_reference_data",
+    "machine_learning_potential",
+    "dataset",
+    "benchmark"
+   ],
+   "year": null
+  },
+  "opls_aa_m": {
+   "kind": "method",
+   "name": "OPLS-AA/M",
+   "ref": "10.1021/acs.jctc.5b00356",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "force_field",
+    "molecular_dynamics",
+    "no_code"
+   ],
+   "year": 2015
+  },
+  "optmaven2": {
+   "kind": "method",
+   "name": "OptMAVEn-2.0",
+   "ref": "10.3390/antib7030023",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "empirical_energy_function",
+    "side_chain_packing",
+    "de_novo_design",
+    "epitope_targeted_design"
+   ],
+   "year": 2018
+  },
+  "opus_dsd": {
+   "kind": "method",
+   "name": "OPUS-DSD",
+   "ref": "10.1038/s41592-023-02031-6",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "variational_autoencoder",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "map_reconstruction",
+    "interpretability",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "ori": {
+   "kind": "method",
+   "name": "ORI",
+   "ref": "10.1038/s41467-026-69855-6",
+   "route": "closed_loop",
+   "tags": [
+    "general_protein",
+    "active_learning",
+    "multi_objective_optimisation",
+    "thermostability",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "osprey3": {
+   "kind": "method",
+   "name": "OSPREY 3.0",
+   "ref": "10.1002/jcc.25522",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "side_chain_packing",
+    "de_novo_design",
+    "affinity"
+   ],
+   "year": 2018
+  },
+  "p_iggen": {
+   "kind": "method",
+   "name": "p-IgGen",
+   "ref": "10.1093/bioinformatics/btae659",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "autoregressive_language_model",
+    "autoregressive_generation",
+    "developability",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "painn": {
+   "kind": "method",
+   "lineage_children": [
+    "visnet",
+    "so3lr"
+   ],
+   "name": "PaiNN",
+   "ref": "arXiv:2102.03150",
+   "route": "force_fields",
+   "tags": [
+    "general_ml",
+    "equivariant_network",
+    "machine_learning_potential",
+    "message_passing",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "palm_h3": {
+   "kind": "method",
+   "name": "PALM-H3",
+   "ref": "10.1038/s41467-024-50903-y",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "antigen",
+    "autoregressive_generation",
+    "de_novo_design",
+    "transformer",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "paragraph": {
+   "kind": "method",
+   "name": "Paragraph",
+   "ref": "10.1093/bioinformatics/btac732",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "graph_neural_network",
+    "paratope_prediction",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "parapred": {
+   "kind": "method",
+   "name": "Parapred",
+   "ref": "10.1093/bioinformatics/bty305",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "transformer",
+    "paratope_prediction",
+    "open_source"
+   ],
+   "year": 2018
+  },
+  "park_izadi_surface": {
+   "kind": "method",
+   "name": "Molecular surface descriptors for developability",
+   "ref": "10.1080/19420862.2024.2362788",
+   "route": "developability",
+   "tags": [
+    "antibody",
+    "developability",
+    "surface_representation",
+    "homology_modelling"
+   ],
+   "year": 2024
+  },
+  "pdb": {
+   "kind": "data",
+   "name": "RCSB Protein Data Bank",
+   "ref": "10.1093/nar/28.1.235",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "structure_prediction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "pdb2pqr": {
+   "kind": "method",
+   "name": "PDB2PQR",
+   "ref": "10.1093/nar/gkm276",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "implicit_solvent",
+    "software_tool",
+    "web_server",
+    "open_source"
+   ],
+   "year": 2007
+  },
+  "pecan": {
+   "kind": "method",
+   "name": "PECAN",
+   "ref": "10.1093/bioinformatics/btaa263",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "antigen",
+    "graph_neural_network",
+    "paratope_prediction",
+    "epitope_prediction",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "peer": {
+   "kind": "method",
+   "name": "PEER",
+   "ref": "10.52202/068431-2548",
+   "route": "benchmarks",
+   "tags": [
+    "general_protein",
+    "benchmark",
+    "dataset",
+    "supervised_regression",
+    "protein_language_model",
+    "transfer_learning",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "pepnet": {
+   "kind": "method",
+   "name": "PEPNet",
+   "ref": "10.1093/bib/bbag067",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_prediction",
+    "surface_representation",
+    "graph_neural_network",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "pg_abd": {
+   "kind": "method",
+   "name": "PG-AbD",
+   "ref": "10.1609/aaai.v39i21.34370",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "de_novo_design",
+    "cdr_loop_modelling",
+    "multi_objective_optimisation"
+   ],
+   "year": 2025
+  },
+  "physnet": {
+   "kind": "method",
+   "name": "PhysNet",
+   "ref": "10.1021/acs.jctc.9b00181",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "machine_learning_potential",
+    "message_passing",
+    "open_source"
+   ],
+   "year": 2019
+  },
+  "pifold": {
+   "kind": "method",
+   "name": "PiFold",
+   "ref": "arXiv:2209.12643",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "inverse_folding",
+    "graph_neural_network",
+    "message_passing",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "pigs": {
+   "kind": "method",
+   "name": "PIGS",
+   "ref": "10.1093/bioinformatics/btn341",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "structure_prediction",
+    "web_server"
+   ],
+   "year": 2008
+  },
+  "plabdab": {
+   "kind": "data",
+   "name": "Patent and Literature Antibody Database",
+   "ref": "10.1093/nar/gkad1056",
+   "route": null,
+   "tags": [
+    "antibody",
+    "repertoire_mining",
+    "dataset"
+   ],
+   "year": null
+  },
+  "plumed": {
+   "kind": "software",
+   "name": "PLUMED",
+   "ref": "10.1016/j.cpc.2013.09.018",
+   "route": [
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "enhanced_sampling",
+    "conformational_ensemble",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2014
+  },
+  "poet": {
+   "kind": "method",
+   "name": "PoET",
+   "ref": "10.52202/075280-3384",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "msa_conditioning",
+    "zero_shot_scoring",
+    "transformer",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "poet_2": {
+   "kind": "method",
+   "name": "PoET-2",
+   "ref": "10.52202/085713-1772",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "msa_conditioning",
+    "zero_shot_scoring",
+    "structure_token",
+    "open_source",
+    "academic_only"
+   ],
+   "year": 2025
+  },
+  "ppi_affinity": {
+   "kind": "method",
+   "name": "PPI-Affinity",
+   "ref": "10.1021/acs.jproteome.2c00020",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "supervised_regression",
+    "affinity",
+    "web_server"
+   ],
+   "year": 2022
+  },
+  "presto": {
+   "kind": "software",
+   "name": "pRESTO",
+   "ref": "10.1093/bioinformatics/btu138",
+   "route": [
+    "library_repertoire"
+   ],
+   "tags": [
+    "antibody",
+    "tcr",
+    "next_generation_sequencing",
+    "repertoire_mining",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2014
+  },
+  "proabc2": {
+   "kind": "method",
+   "name": "proABC-2",
+   "ref": "10.1093/bioinformatics/btaa644",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "classification",
+    "paratope_prediction",
+    "docking",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "prody": {
+   "kind": "software",
+   "name": "ProDy",
+   "ref": "10.1093/bioinformatics/btr168",
+   "route": [
+    "md_simulation",
+    "physics_cadd"
+   ],
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "software_tool",
+    "open_source"
+   ],
+   "year": 2011
+  },
+  "progen": {
+   "kind": "method",
+   "lineage_children": [
+    "progen2"
+   ],
+   "name": "ProGen",
+   "ref": "10.1038/s41587-022-01618-2",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "autoregressive_language_model",
+    "autoregressive_generation",
+    "de_novo_design",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2023
+  },
+  "progen2": {
+   "kind": "method",
+   "name": "ProGen2",
+   "ref": "10.1016/j.cels.2023.10.002",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "autoregressive_language_model",
+    "zero_shot_scoring",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2023
+  },
+  "property_guided_diffusion": {
+   "kind": "method",
+   "name": "Property-Guided Antibody Diffusion",
+   "ref": "10.1103/prxlife.2.033012",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "diffusion_model",
+    "developability",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "propka3": {
+   "kind": "method",
+   "name": "PROPKA3",
+   "ref": "10.1021/ct100578z",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "software_tool",
+    "open_source"
+   ],
+   "year": 2011
+  },
+  "pross": {
+   "kind": "method",
+   "name": "PROSS",
+   "ref": "10.1016/j.molcel.2016.06.012",
+   "route": "developability",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "msa_conditioning",
+    "expression",
+    "stability",
+    "web_server"
+   ],
+   "year": 2016
+  },
+  "prosst": {
+   "kind": "method",
+   "name": "ProSST",
+   "ref": "10.1101/2024.04.15.589672",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "structure_token",
+    "zero_shot_scoring",
+    "academic_only",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "prostt5": {
+   "kind": "method",
+   "name": "ProstT5",
+   "ref": "10.1093/nargab/lqae150",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "structure_token",
+    "transformer",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "prot_on": {
+   "kind": "method",
+   "name": "PROT-ON",
+   "ref": "10.3389/fmolb.2023.1063971",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "ddg_prediction",
+    "empirical_energy_function",
+    "affinity",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "protdiff_smcdiff": {
+   "kind": "method",
+   "lineage_children": [
+    "rfdiffusion",
+    "genie"
+   ],
+   "name": "ProtDiff / SMCDiff",
+   "ref": "arXiv:2206.04119",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "proteina": {
+   "kind": "method",
+   "name": "Proteina",
+   "ref": "arXiv:2503.00710",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "flow_matching",
+    "de_novo_design",
+    "academic_only"
+   ],
+   "year": 2025
+  },
+  "proteinbert": {
+   "kind": "method",
+   "name": "ProteinBERT",
+   "ref": "10.1093/bioinformatics/btac020",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transformer",
+    "masked_language_modelling",
+    "transfer_learning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "proteingym": {
+   "kind": "data",
+   "name": "ProteinGym",
+   "ref": "10.1101/2023.12.07.570727",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "deep_mutational_scanning",
+    "zero_shot_scoring",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "proteingym_benchmark": {
+   "kind": "method",
+   "name": "ProteinGym benchmarks",
+   "ref": "10.1101/2023.12.07.570727",
+   "route": "benchmarks",
+   "tags": [
+    "general_protein",
+    "benchmark",
+    "dataset",
+    "deep_mutational_scanning",
+    "zero_shot_scoring",
+    "supervised_regression",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "proteinmpnn": {
+   "kind": "method",
+   "lineage_children": [
+    "abmpnn",
+    "rfantibody",
+    "bindcraft",
+    "rfdiffusion"
+   ],
+   "name": "ProteinMPNN",
+   "ref": "10.1126/science.add2187",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "inverse_folding",
+    "message_passing",
+    "graph_neural_network",
+    "de_novo_design",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "proteinnpt": {
+   "kind": "method",
+   "name": "ProteinNPT",
+   "ref": "10.1101/2023.12.06.570473",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "supervised_regression",
+    "uncertainty_quantification",
+    "bayesian_optimisation",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "proteinopd": {
+   "kind": "method",
+   "name": "ProteinOPD",
+   "ref": "arXiv:2605.10189",
+   "route": "generative_design",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "multi_objective_optimisation",
+    "de_novo_design",
+    "transfer_learning"
+   ],
+   "year": 2026
+  },
+  "proteinsgm": {
+   "kind": "method",
+   "name": "ProteinSGM",
+   "ref": "10.1038/s43588-023-00440-3",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "score_matching",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "protgpt2": {
+   "kind": "method",
+   "name": "ProtGPT2",
+   "ref": "10.1038/s41467-022-32007-7",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "autoregressive_language_model",
+    "autoregressive_generation",
+    "de_novo_design",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "protpardelle": {
+   "kind": "method",
+   "name": "Protpardelle",
+   "ref": "10.1073/pnas.2311500121",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "denoising_diffusion",
+    "side_chain_packing",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "protst": {
+   "kind": "method",
+   "name": "ProtST",
+   "ref": "arXiv:2301.12040",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "contrastive_learning",
+    "protein_language_model",
+    "transfer_learning",
+    "zero_shot_scoring",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "prottrans": {
+   "kind": "method",
+   "lineage_children": [
+    "abmap",
+    "igbert_igt5",
+    "prostt5",
+    "lm_gvp"
+   ],
+   "name": "ProtTrans (ProtBert, ProtT5)",
+   "ref": "10.1109/tpami.2021.3095381",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transformer",
+    "transfer_learning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "proximate": {
+   "kind": "data",
+   "name": "PROXiMATE",
+   "ref": "10.1093/bioinformatics/btx312",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "ddg_prediction",
+    "affinity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "pyigclassify": {
+   "kind": "method",
+   "name": "PyIgClassify",
+   "ref": "10.1093/nar/gku1106",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "cdr_loop_modelling",
+    "dataset"
+   ],
+   "year": 2015
+  },
+  "pyrosetta": {
+   "kind": "method",
+   "name": "PyRosetta",
+   "ref": "10.1093/bioinformatics/btq007",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "side_chain_packing",
+    "software_tool"
+   ],
+   "year": 2010
+  },
+  "pytorch_geometric": {
+   "kind": "software",
+   "name": "PyTorch Geometric",
+   "ref": "https://pytorch-geometric.readthedocs.io/",
+   "route": [
+    "geometric_dl"
+   ],
+   "tags": [
+    "general_ml",
+    "graph_neural_network",
+    "message_passing",
+    "open_source",
+    "software_tool"
+   ],
+   "year": null
+  },
+  "qm9": {
+   "kind": "data",
+   "name": "QM9",
+   "ref": "10.1038/sdata.2014.22",
+   "route": null,
+   "tags": [
+    "small_molecule",
+    "quantum_reference_data",
+    "machine_learning_potential",
+    "energy_and_force_prediction",
+    "dataset",
+    "benchmark"
+   ],
+   "year": null
+  },
+  "queen_1989_framework_choice": {
+   "kind": "method",
+   "name": "Structure-guided framework selection",
+   "ref": "10.1073/pnas.86.24.10029",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "humanization",
+    "immunogenicity",
+    "no_code"
+   ],
+   "year": 1989
+  },
+  "ravn_2010_ngs_display": {
+   "kind": "method",
+   "name": "NGS-guided selection from display libraries",
+   "ref": "10.1093/nar/gkq789",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "next_generation_sequencing",
+    "high_throughput_screening",
+    "repertoire_mining",
+    "library_design"
+   ],
+   "year": 2010
+  },
+  "rde_network": {
+   "kind": "method",
+   "name": "Rotamer Density Estimator",
+   "ref": "10.1101/2023.02.28.530137",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "equivariant_network",
+    "zero_shot_scoring",
+    "ddg_prediction",
+    "affinity",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "recovar": {
+   "kind": "method",
+   "name": "RECOVAR",
+   "ref": "10.1073/pnas.2419140122",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "map_reconstruction",
+    "conformational_ensemble",
+    "uncertainty_quantification",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "rectified_flow": {
+   "kind": "method",
+   "lineage_children": [
+    "foldflow",
+    "proteina"
+   ],
+   "name": "Rectified Flow",
+   "ref": "arXiv:2209.03003",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "flow_matching",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "refinegnn": {
+   "kind": "method",
+   "lineage_children": [
+    "mean_antibody_design"
+   ],
+   "name": "RefineGNN",
+   "ref": "arXiv:2110.04624",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "graph_neural_network",
+    "de_novo_design",
+    "cdr_loop_modelling",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "regression_models_for_protein_engineering": {
+   "kind": "method",
+   "name": "Systematic analysis of regression models for protein engineering",
+   "ref": "10.1371/journal.pcbi.1012061",
+   "route": "benchmarks",
+   "tags": [
+    "general_protein",
+    "supervised_regression",
+    "uncertainty_quantification",
+    "benchmark",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "relion": {
+   "kind": "software",
+   "name": "RELION",
+   "ref": "10.1016/j.jsb.2012.09.006",
+   "route": [
+    "conformational_ensembles"
+   ],
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "map_reconstruction",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2012
+  },
+  "replica_exchange_md": {
+   "kind": "method",
+   "name": "Replica-exchange molecular dynamics",
+   "ref": "10.1016/s0009-2614(99)01123-9",
+   "route": "md_simulation",
+   "tags": [
+    "general_protein",
+    "molecular_dynamics",
+    "enhanced_sampling",
+    "conformational_ensemble",
+    "no_code"
+   ],
+   "year": 1999
+  },
+  "resp_ai": {
+   "kind": "method",
+   "name": "RESP AI",
+   "ref": "10.1038/s41467-023-36028-8",
+   "route": "library_repertoire",
+   "tags": [
+    "antibody",
+    "uncertainty_quantification",
+    "active_learning",
+    "library_design",
+    "affinity",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "review_ammar_2026_monoclonal_ai_tools": {
+   "kind": "reading",
+   "name": "Artificial intelligence advancements in monoclonal antibody development technology",
+   "ref": "10.3389/fimmu.2026.1802038",
+   "route": [
+    "generative_design",
+    "epitope_paratope",
+    "affinity_maturation",
+    "folding",
+    "developability"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "de_novo_design",
+    "epitope_prediction",
+    "paratope_prediction",
+    "affinity",
+    "structure_prediction",
+    "developability"
+   ],
+   "year": 2026
+  },
+  "review_bai_2023_ai_antibody_discovery": {
+   "kind": "reading",
+   "name": "Accelerating antibody discovery and design with artificial intelligence: Recent advances and prospects",
+   "ref": "10.1016/j.semcancer.2023.06.005",
+   "route": [
+    "folding",
+    "epitope_paratope",
+    "developability",
+    "generative_design"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "structure_prediction",
+    "interface_scoring",
+    "developability",
+    "de_novo_design"
+   ],
+   "year": 2023
+  },
+  "review_bielska_2025_protein_design_discovery": {
+   "kind": "reading",
+   "name": "Applying computational protein design to therapeutic antibody discovery - current state and perspectives",
+   "ref": "10.3389/fimmu.2025.1571371",
+   "route": [
+    "generative_design",
+    "epitope_paratope",
+    "folding",
+    "closed_loop"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "de_novo_design",
+    "epitope_targeted_design",
+    "structure_prediction",
+    "diffusion_model",
+    "protein_language_model"
+   ],
+   "year": 2025
+  },
+  "review_buchanan_2025_smart_antibodies_genai": {
+   "kind": "reading",
+   "name": "How to think about designing smart antibodies in the age of genAI: integrating biology, technology, and experience",
+   "ref": "10.1080/19420862.2025.2490790",
+   "route": [
+    "generative_design",
+    "developability",
+    "closed_loop"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "de_novo_design",
+    "developability",
+    "multi_objective_optimisation",
+    "specificity"
+   ],
+   "year": 2025
+  },
+  "review_casp15_assessment_2023": {
+   "kind": "reading",
+   "name": "Critical assessment of methods of protein structure prediction (CASP)-Round XV",
+   "ref": "10.1002/prot.26617",
+   "route": [
+    "folding",
+    "benchmarks",
+    "conformational_ensembles"
+   ],
+   "tags": [
+    "general_protein",
+    "review",
+    "benchmark",
+    "structure_prediction",
+    "complex_prediction",
+    "msa_conditioning",
+    "ensemble_prediction"
+   ],
+   "year": 2023
+  },
+  "review_cia_2023_bcell_epitope_assessment": {
+   "kind": "reading",
+   "name": "Critical review of conformational B-cell epitope prediction methods",
+   "ref": "10.1093/bib/bbac567",
+   "route": [
+    "epitope_paratope",
+    "benchmarks"
+   ],
+   "tags": [
+    "antibody",
+    "antigen",
+    "review",
+    "benchmark",
+    "epitope_prediction",
+    "web_server"
+   ],
+   "year": 2023
+  },
+  "review_foundation_models_atomistic_2026": {
+   "kind": "reading",
+   "name": "Foundation models for atomistic simulation of chemistry and materials",
+   "ref": "10.1038/s41570-025-00793-5",
+   "route": [
+    "force_fields",
+    "md_simulation",
+    "geometric_dl"
+   ],
+   "tags": [
+    "general_ml",
+    "review",
+    "machine_learning_potential",
+    "transfer_learning",
+    "transformer",
+    "energy_and_force_prediction",
+    "force_field"
+   ],
+   "year": 2026
+  },
+  "review_guarra_2023_immunology_vaccinology": {
+   "kind": "reading",
+   "name": "Computational Methods in Immunology and Vaccinology: Design and Development of Antibodies and Immunogens",
+   "ref": "10.1021/acs.jctc.3c00513",
+   "route": [
+    "physics_cadd",
+    "md_simulation",
+    "epitope_paratope",
+    "generative_design"
+   ],
+   "tags": [
+    "antibody",
+    "antigen",
+    "review",
+    "epitope_prediction",
+    "molecular_dynamics",
+    "de_novo_design",
+    "immunogenicity"
+   ],
+   "year": 2023
+  },
+  "review_hie_2022_adaptive_machine_learning": {
+   "kind": "reading",
+   "name": "Adaptive machine learning for protein engineering",
+   "ref": "10.1016/j.sbi.2021.11.002",
+   "route": [
+    "closed_loop",
+    "plm",
+    "affinity_maturation"
+   ],
+   "tags": [
+    "general_protein",
+    "review",
+    "active_learning",
+    "bayesian_optimisation",
+    "uncertainty_quantification",
+    "supervised_regression",
+    "directed_evolution",
+    "zero_shot_scoring"
+   ],
+   "year": 2022
+  },
+  "review_hummer_2022_structure_based_design": {
+   "kind": "reading",
+   "name": "Advances in computational structure-based antibody design",
+   "ref": "10.1016/j.sbi.2022.102379",
+   "route": [
+    "folding",
+    "epitope_paratope",
+    "generative_design",
+    "affinity_maturation"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "structure_prediction",
+    "complex_prediction",
+    "epitope_prediction",
+    "de_novo_design",
+    "docking"
+   ],
+   "year": 2022
+  },
+  "review_joubbi_2024_deep_learning_antibody": {
+   "kind": "reading",
+   "name": "Antibody design using deep learning: from sequence and structure design to affinity maturation",
+   "ref": "10.1093/bib/bbae307",
+   "route": [
+    "folding",
+    "generative_design",
+    "affinity_maturation",
+    "epitope_paratope",
+    "plm"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "structure_prediction",
+    "complex_prediction",
+    "docking",
+    "affinity_maturation",
+    "de_novo_design"
+   ],
+   "year": 2024
+  },
+  "review_kim_2023_ai_antibody_development": {
+   "kind": "reading",
+   "name": "Computational and artificial intelligence-based methods for antibody development",
+   "ref": "10.1016/j.tips.2022.12.005",
+   "route": [
+    "folding",
+    "generative_design",
+    "developability",
+    "affinity_maturation",
+    "library_repertoire"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "cdr_loop_modelling",
+    "structure_prediction",
+    "developability",
+    "dataset",
+    "de_novo_design"
+   ],
+   "year": 2023
+  },
+  "review_kim_2024_antibody_antigen_interactions": {
+   "kind": "reading",
+   "name": "Leveraging Artificial Intelligence to Expedite Antibody Design and Enhance Antibody-Antigen Interactions",
+   "ref": "10.3390/bioengineering11020185",
+   "route": [
+    "epitope_paratope",
+    "generative_design",
+    "plm",
+    "diffusion_flow",
+    "benchmarks"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "protein_language_model",
+    "diffusion_model",
+    "interface_scoring",
+    "benchmark",
+    "complex_prediction"
+   ],
+   "year": 2024
+  },
+  "review_kuroda_2020_stability_viscosity_immunogenicity": {
+   "kind": "reading",
+   "name": "Engineering Stability, Viscosity, and Immunogenicity of Antibodies by Computational Design",
+   "ref": "10.1016/j.xphs.2020.01.011",
+   "route": [
+    "developability",
+    "humanization_immunogenicity",
+    "physics_cadd"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "stability",
+    "viscosity",
+    "immunogenicity",
+    "developability",
+    "empirical_energy_function"
+   ],
+   "year": 2020
+  },
+  "review_luo_2026_generative_protein_design": {
+   "kind": "reading",
+   "name": "Generative Protein Design: From Deep Learning Algorithms to Translational Applications",
+   "ref": "10.3390/ijms27093917",
+   "route": [
+    "generative_design",
+    "geometric_dl",
+    "diffusion_flow",
+    "benchmarks"
+   ],
+   "tags": [
+    "general_protein",
+    "review",
+    "de_novo_design",
+    "hallucination",
+    "inverse_folding",
+    "equivariant_network",
+    "diffusion_model",
+    "benchmark"
+   ],
+   "year": 2026
+  },
+  "review_matsunaga_2025_high_throughput_ml": {
+   "kind": "reading",
+   "name": "Accelerating antibody discovery and optimization with high-throughput experimentation and machine learning",
+   "ref": "10.1186/s12929-025-01141-x",
+   "route": [
+    "closed_loop",
+    "affinity_maturation",
+    "developability",
+    "plm",
+    "library_repertoire"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "high_throughput_screening",
+    "protein_language_model",
+    "affinity",
+    "specificity",
+    "viscosity",
+    "developability",
+    "supervised_regression"
+   ],
+   "year": 2025
+  },
+  "review_miho_2018_immune_repertoires": {
+   "kind": "reading",
+   "name": "Computational Strategies for Dissecting the High-Dimensional Complexity of Adaptive Immune Repertoires",
+   "ref": "10.3389/fimmu.2018.00224",
+   "route": [
+    "library_repertoire",
+    "plm"
+   ],
+   "tags": [
+    "antibody",
+    "tcr",
+    "review",
+    "repertoire_mining",
+    "next_generation_sequencing",
+    "classification",
+    "dataset"
+   ],
+   "year": 2018
+  },
+  "review_mlff_drug_design_2024": {
+   "kind": "reading",
+   "name": "The emergence of machine learning force fields in drug design",
+   "ref": "10.1002/med.22008",
+   "route": [
+    "force_fields",
+    "physics_cadd",
+    "md_simulation"
+   ],
+   "tags": [
+    "general_ml",
+    "small_molecule",
+    "review",
+    "force_field",
+    "machine_learning_potential",
+    "equivariant_network",
+    "energy_and_force_prediction"
+   ],
+   "year": 2024
+  },
+  "review_mlip_biomolecular_modeling_2025": {
+   "kind": "reading",
+   "name": "Machine learning interatomic potentials in biomolecular modeling: principles, architectures, and applications",
+   "ref": "10.1007/s12551-025-01351-5",
+   "route": [
+    "force_fields",
+    "md_simulation",
+    "conformational_ensembles",
+    "geometric_dl"
+   ],
+   "tags": [
+    "general_ml",
+    "review",
+    "machine_learning_potential",
+    "force_field",
+    "equivariant_network",
+    "graph_neural_network",
+    "molecular_dynamics",
+    "energy_and_force_prediction",
+    "quantum_reference_data"
+   ],
+   "year": 2025
+  },
+  "review_mlip_practical_guide_2025": {
+   "kind": "reading",
+   "name": "A practical guide to machine learning interatomic potentials - Status and future",
+   "ref": "10.1016/j.cossms.2025.101214",
+   "route": [
+    "force_fields",
+    "md_simulation",
+    "benchmarks"
+   ],
+   "tags": [
+    "general_ml",
+    "review",
+    "machine_learning_potential",
+    "force_field",
+    "energy_and_force_prediction",
+    "transfer_learning",
+    "benchmark"
+   ],
+   "year": 2025
+  },
+  "review_norman_2020_antibody_design": {
+   "kind": "reading",
+   "name": "Computational approaches to therapeutic antibody design: established methods and emerging trends",
+   "ref": "10.1093/bib/bbz095",
+   "route": [
+    "folding",
+    "epitope_paratope",
+    "affinity_maturation",
+    "developability",
+    "humanization_immunogenicity",
+    "library_repertoire",
+    "generative_design"
+   ],
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "review",
+    "structure_prediction",
+    "cdr_loop_modelling",
+    "epitope_prediction",
+    "developability",
+    "next_generation_sequencing",
+    "affinity_maturation"
+   ],
+   "year": 2020
+  },
+  "review_phage_display_libraries_2023": {
+   "kind": "reading",
+   "name": "Evolution of phage display libraries for therapeutic antibody discovery",
+   "ref": "10.1080/19420862.2023.2213793",
+   "route": [
+    "library_repertoire",
+    "developability"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "library_design",
+    "high_throughput_screening",
+    "directed_evolution",
+    "developability"
+   ],
+   "year": 2023
+  },
+  "review_protein_language_model_explainability_2026": {
+   "kind": "reading",
+   "name": "Towards the explainability of protein language models",
+   "ref": "10.1038/s42256-026-01232-w",
+   "route": [
+    "plm",
+    "benchmarks"
+   ],
+   "tags": [
+    "general_protein",
+    "review",
+    "protein_language_model",
+    "interpretability",
+    "transformer",
+    "benchmark"
+   ],
+   "year": 2026
+  },
+  "review_safdari_2013_humanization_methods": {
+   "kind": "reading",
+   "name": "Antibody humanization methods - a review and update",
+   "ref": "10.1080/02648725.2013.801235",
+   "route": [
+    "humanization_immunogenicity"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "humanization",
+    "humanness",
+    "immunogenicity"
+   ],
+   "year": 2013
+  },
+  "review_santuari_2024_practical_insights": {
+   "kind": "reading",
+   "name": "AI-accelerated therapeutic antibody development: practical insights",
+   "ref": "10.3389/fddsv.2024.1447867",
+   "route": [
+    "library_repertoire",
+    "folding",
+    "developability",
+    "generative_design",
+    "plm"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "structure_prediction",
+    "developability",
+    "repertoire_mining",
+    "next_generation_sequencing",
+    "protein_language_model"
+   ],
+   "year": 2024
+  },
+  "review_soleymani_2024_egnn_diffusion": {
+   "kind": "reading",
+   "name": "Structure-based protein and small molecule generation using EGNN and diffusion models: A comprehensive review",
+   "ref": "10.1016/j.csbj.2024.06.021",
+   "route": [
+    "geometric_dl",
+    "diffusion_flow",
+    "generative_design"
+   ],
+   "tags": [
+    "general_protein",
+    "small_molecule",
+    "review",
+    "equivariant_network",
+    "graph_neural_network",
+    "diffusion_model",
+    "score_matching",
+    "de_novo_design"
+   ],
+   "year": 2024
+  },
+  "review_tang_2023_cryoem_heterogeneity": {
+   "kind": "reading",
+   "name": "Conformational heterogeneity and probability distributions from single-particle cryo-electron microscopy",
+   "ref": "10.1016/j.sbi.2023.102626",
+   "route": [
+    "conformational_ensembles",
+    "md_simulation"
+   ],
+   "tags": [
+    "general_protein",
+    "review",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "conformational_ensemble",
+    "equilibrium_distribution",
+    "map_reconstruction"
+   ],
+   "year": 2023
+  },
+  "review_vecchietti_2025_ai_antibody_design": {
+   "kind": "reading",
+   "name": "Artificial intelligence-driven computational methods for antibody design and optimization",
+   "ref": "10.1080/19420862.2025.2528902",
+   "route": [
+    "generative_design",
+    "epitope_paratope",
+    "folding",
+    "diffusion_flow"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "de_novo_design",
+    "epitope_targeted_design",
+    "diffusion_model",
+    "hallucination",
+    "miniprotein_binder"
+   ],
+   "year": 2025
+  },
+  "review_wang_2025_sequence_structure_cogeneration": {
+   "kind": "reading",
+   "name": "Toward deep learning sequence-structure co-generation for protein design",
+   "ref": "10.1016/j.sbi.2025.103018",
+   "route": [
+    "generative_design",
+    "diffusion_flow",
+    "plm"
+   ],
+   "tags": [
+    "general_protein",
+    "review",
+    "de_novo_design",
+    "diffusion_model",
+    "inverse_folding",
+    "protein_language_model"
+   ],
+   "year": 2025
+  },
+  "review_willis_2024_biophysical_developability": {
+   "kind": "reading",
+   "name": "Biophysical Analysis of Therapeutic Antibodies in the Early Development Pipeline",
+   "ref": "10.2147/btt.s486345",
+   "route": [
+    "developability"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "developability",
+    "aggregation",
+    "solubility",
+    "viscosity",
+    "stability"
+   ],
+   "year": 2024
+  },
+  "review_winnifrith_2024_generative_de_novo": {
+   "kind": "reading",
+   "name": "Generative artificial intelligence for de novo protein design",
+   "ref": "10.1016/j.sbi.2024.102794",
+   "route": [
+    "generative_design",
+    "diffusion_flow",
+    "plm",
+    "benchmarks"
+   ],
+   "tags": [
+    "general_protein",
+    "miniprotein_binder",
+    "review",
+    "de_novo_design",
+    "diffusion_model",
+    "protein_language_model",
+    "benchmark"
+   ],
+   "year": 2024
+  },
+  "review_yim_2024_diffusion_structure_docking": {
+   "kind": "reading",
+   "name": "Diffusion models in protein structure and docking",
+   "ref": "10.1002/wcms.1711",
+   "route": [
+    "diffusion_flow",
+    "folding",
+    "physics_cadd",
+    "benchmarks"
+   ],
+   "tags": [
+    "general_protein",
+    "small_molecule",
+    "review",
+    "diffusion_model",
+    "denoising_diffusion",
+    "docking",
+    "structure_prediction",
+    "benchmark"
+   ],
+   "year": 2024
+  },
+  "review_zheng_2024_ml_antibody_optimisation": {
+   "kind": "reading",
+   "name": "The Application of Machine Learning on Antibody Discovery and Optimization",
+   "ref": "10.3390/molecules29245923",
+   "route": [
+    "generative_design",
+    "affinity_maturation",
+    "developability"
+   ],
+   "tags": [
+    "antibody",
+    "review",
+    "de_novo_design",
+    "affinity_maturation",
+    "developability",
+    "dataset"
+   ],
+   "year": 2024
+  },
+  "rfantibody": {
+   "kind": "method",
+   "name": "RFantibody",
+   "ref": "10.1038/s41586-025-09721-5",
+   "route": "generative_design",
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "diffusion_model",
+    "de_novo_design",
+    "epitope_targeted_design",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2026
+  },
+  "rfdiffusion": {
+   "kind": "method",
+   "lineage_children": [
+    "rfantibody",
+    "germinal"
+   ],
+   "name": "RFdiffusion",
+   "ref": "10.1038/s41586-023-06415-8",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_protein",
+    "miniprotein_binder",
+    "denoising_diffusion",
+    "de_novo_design",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "riemannian_flow_matching": {
+   "kind": "method",
+   "lineage_children": [
+    "foldflow",
+    "frameflow"
+   ],
+   "name": "Riemannian Flow Matching",
+   "ref": "arXiv:2302.03660",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "flow_matching",
+    "academic_only"
+   ],
+   "year": 2024
+  },
+  "rosetta_antibody_design": {
+   "kind": "method",
+   "name": "RosettaAntibodyDesign",
+   "ref": "10.1371/journal.pcbi.1006112",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "empirical_energy_function",
+    "side_chain_packing",
+    "de_novo_design",
+    "cdr_loop_modelling"
+   ],
+   "year": 2018
+  },
+  "rosetta_antibody_homology": {
+   "kind": "method",
+   "name": "RosettaAntibody",
+   "ref": "10.1002/prot.22309",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "loop_modelling",
+    "docking",
+    "structure_prediction"
+   ],
+   "year": 2009
+  },
+  "rosetta_antibody_protocol": {
+   "kind": "method",
+   "name": "RosettaAntibody protocol",
+   "ref": "10.1038/nprot.2016.180",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "docking",
+    "loop_modelling",
+    "structure_prediction"
+   ],
+   "year": 2017
+  },
+  "rosetta_commons": {
+   "kind": "software",
+   "name": "Rosetta",
+   "ref": "10.1038/s41592-020-0848-2",
+   "route": [
+    "physics_cadd",
+    "generative_design",
+    "affinity_maturation"
+   ],
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "side_chain_packing",
+    "de_novo_design",
+    "academic_only",
+    "software_tool"
+   ],
+   "year": 2020
+  },
+  "rosetta_ddg_monomer": {
+   "kind": "method",
+   "name": "Rosetta ddg_monomer",
+   "ref": "10.1002/prot.22921",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "ddg_prediction",
+    "empirical_energy_function",
+    "side_chain_packing",
+    "stability"
+   ],
+   "year": 2011
+  },
+  "rosetta_ref15": {
+   "kind": "method",
+   "name": "Rosetta REF15 energy function",
+   "ref": "10.1021/acs.jctc.7b00125",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "empirical_energy_function",
+    "statistical_potential",
+    "side_chain_packing",
+    "stability"
+   ],
+   "year": 2017
+  },
+  "rosettadock4": {
+   "kind": "method",
+   "name": "RosettaDock 4.0",
+   "ref": "10.1093/bioinformatics/bty355",
+   "route": "physics_cadd",
+   "tags": [
+    "general_protein",
+    "docking",
+    "rigid_body_sampling",
+    "side_chain_packing",
+    "complex_prediction"
+   ],
+   "year": 2018
+  },
+  "rosettafold": {
+   "kind": "method",
+   "lineage_children": [
+    "rfdiffusion"
+   ],
+   "name": "RoseTTAFold",
+   "ref": "10.1126/science.abj8754",
+   "route": "folding",
+   "tags": [
+    "general_protein",
+    "structure_prediction",
+    "complex_prediction",
+    "equivariant_network",
+    "msa_conditioning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2021
+  },
+  "s2alm": {
+   "kind": "method",
+   "name": "S2ALM",
+   "ref": "10.34133/research.0721",
+   "route": "plm",
+   "tags": [
+    "antibody",
+    "protein_language_model",
+    "structure_token",
+    "masked_language_modelling",
+    "pretraining_corpus",
+    "affinity"
+   ],
+   "year": 2025
+  },
+  "saambe_3d": {
+   "kind": "method",
+   "name": "SAAMBE-3D",
+   "ref": "10.3390/ijms21072563",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "ddg_prediction",
+    "supervised_regression",
+    "affinity",
+    "web_server"
+   ],
+   "year": 2020
+  },
+  "sabdab": {
+   "kind": "data",
+   "name": "Structural Antibody Database",
+   "ref": "10.1093/nar/gkt1043",
+   "route": null,
+   "tags": [
+    "antibody",
+    "nanobody_vhh",
+    "dataset",
+    "benchmark"
+   ],
+   "year": null
+  },
+  "sabdab_nano": {
+   "kind": "data",
+   "name": "SAbDab-nano",
+   "ref": "10.1093/nar/gkab1050",
+   "route": null,
+   "tags": [
+    "nanobody_vhh",
+    "structure_prediction",
+    "dataset",
+    "open_source"
+   ],
+   "year": null
+  },
+  "sabpred": {
+   "kind": "method",
+   "name": "SAbPred",
+   "ref": "10.1093/nar/gkw361",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "epitope_prediction",
+    "paratope_prediction",
+    "web_server"
+   ],
+   "year": 2016
+  },
+  "sakhnini_et_al_2025": {
+   "kind": "method",
+   "name": "Sakhnini et al. 2025",
+   "ref": "10.1080/19420862.2026.2678000",
+   "route": "developability",
+   "tags": [
+    "antibody",
+    "developability",
+    "polyreactivity",
+    "protein_language_model",
+    "classification",
+    "transfer_learning"
+   ],
+   "year": 2026
+  },
+  "saprot": {
+   "kind": "method",
+   "name": "SaProt",
+   "ref": "10.1101/2023.10.01.560349",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "structure_token",
+    "zero_shot_scoring",
+    "transfer_learning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2024
+  },
+  "sc_air_bert": {
+   "kind": "method",
+   "name": "SC-AIR-BERT",
+   "ref": "10.1093/bib/bbad191",
+   "route": "plm",
+   "tags": [
+    "tcr",
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "specificity",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "scalop": {
+   "kind": "method",
+   "name": "SCALOP",
+   "ref": "10.1093/bioinformatics/bty877",
+   "route": "folding",
+   "tags": [
+    "antibody",
+    "cdr_loop_modelling",
+    "next_generation_sequencing",
+    "open_source"
+   ],
+   "year": 2019
+  },
+  "scannet": {
+   "kind": "method",
+   "name": "ScanNet",
+   "ref": "10.1038/s41592-022-01490-7",
+   "route": "geometric_dl",
+   "tags": [
+    "general_protein",
+    "graph_neural_network",
+    "interpretability",
+    "epitope_prediction",
+    "interface_scoring",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "schnet": {
+   "kind": "method",
+   "lineage_children": [
+    "painn",
+    "torchmd_et"
+   ],
+   "name": "SchNet",
+   "ref": "10.1063/1.5019779",
+   "route": "force_fields",
+   "tags": [
+    "general_ml",
+    "machine_learning_potential",
+    "message_passing",
+    "open_source"
+   ],
+   "year": 2018
+  },
+  "scipion": {
+   "kind": "software",
+   "name": "Scipion",
+   "ref": "10.1016/j.jsb.2016.04.010",
+   "route": [
+    "conformational_ensembles"
+   ],
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "map_reconstruction",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2016
+  },
+  "score_sde": {
+   "kind": "method",
+   "lineage_children": [
+    "framediff",
+    "protdiff_smcdiff",
+    "proteinsgm",
+    "str2str"
+   ],
+   "name": "Score SDE",
+   "ref": "arXiv:2011.13456",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "score_matching",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "se3_transformer": {
+   "kind": "method",
+   "lineage_children": [
+    "rosettafold",
+    "equiformer"
+   ],
+   "name": "SE(3)-Transformer",
+   "ref": "arXiv:2006.10503",
+   "route": "geometric_dl",
+   "tags": [
+    "general_ml",
+    "equivariant_network",
+    "transformer",
+    "steerable_equivariance",
+    "open_source"
+   ],
+   "year": 2020
+  },
+  "sema": {
+   "kind": "method",
+   "name": "SEMA",
+   "ref": "10.3389/fimmu.2022.960985",
+   "route": "epitope_paratope",
+   "tags": [
+    "antigen",
+    "protein_language_model",
+    "transfer_learning",
+    "epitope_prediction",
+    "web_server"
+   ],
+   "year": 2022
+  },
+  "seqvec": {
+   "kind": "method",
+   "name": "SeqVec",
+   "ref": "10.1186/s12859-019-3220-8",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transfer_learning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2019
+  },
+  "shan_2022_sars_cov_2": {
+   "kind": "method",
+   "name": "Deep learning guided antibody optimization for SARS-CoV-2",
+   "ref": "10.1073/pnas.2122954119",
+   "route": "affinity_maturation",
+   "tags": [
+    "antibody",
+    "supervised_regression",
+    "high_throughput_screening",
+    "affinity_maturation",
+    "cross_reactivity"
+   ],
+   "year": 2022
+  },
+  "shehata_2019_specificity": {
+   "kind": "data",
+   "name": "Shehata et al. 2019 affinity maturation and specificity set",
+   "ref": "10.1016/j.celrep.2019.08.056",
+   "route": null,
+   "tags": [
+    "antibody",
+    "polyreactivity",
+    "specificity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "skempi2": {
+   "kind": "data",
+   "name": "SKEMPI 2.0",
+   "ref": "10.1093/bioinformatics/bty635",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "ddg_prediction",
+    "affinity",
+    "dataset"
+   ],
+   "year": null
+  },
+  "snugdock": {
+   "kind": "method",
+   "name": "SnugDock",
+   "ref": "10.1371/journal.pcbi.1000644",
+   "route": "physics_cadd",
+   "tags": [
+    "antibody",
+    "docking",
+    "rigid_body_sampling",
+    "loop_modelling",
+    "complex_prediction"
+   ],
+   "year": 2010
+  },
+  "so3lr": {
+   "kind": "method",
+   "name": "SO3LR",
+   "ref": "10.1021/jacs.5c09558",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "machine_learning_potential",
+    "equivariant_network",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "space2": {
+   "kind": "method",
+   "name": "SPACE2",
+   "ref": "10.3389/fmolb.2023.1237621",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "epitope_prediction",
+    "specificity",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "spatial_aggregation_propensity": {
+   "kind": "method",
+   "name": "Spatial Aggregation Propensity",
+   "ref": "10.1073/pnas.0904191106",
+   "route": "md_simulation",
+   "tags": [
+    "antibody",
+    "molecular_dynamics",
+    "aggregation",
+    "developability",
+    "thermostability"
+   ],
+   "year": 2009
+  },
+  "spice": {
+   "kind": "data",
+   "name": "SPICE",
+   "ref": "10.1038/s41597-022-01882-6",
+   "route": null,
+   "tags": [
+    "small_molecule",
+    "general_protein",
+    "quantum_reference_data",
+    "machine_learning_potential",
+    "energy_and_force_prediction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "spindr": {
+   "kind": "data",
+   "name": "SPINDR",
+   "ref": "10.1038/s43588-026-00998-8",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "benchmark",
+    "dataset"
+   ],
+   "year": null
+  },
+  "spookynet": {
+   "kind": "method",
+   "name": "SpookyNet",
+   "ref": "10.1038/s41467-021-27504-0",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "machine_learning_potential",
+    "transformer",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "stochastic_interpolants": {
+   "kind": "method",
+   "lineage_children": [
+    "foldflow"
+   ],
+   "name": "Stochastic Interpolants",
+   "ref": "arXiv:2303.08797",
+   "route": "diffusion_flow",
+   "tags": [
+    "general_ml",
+    "stochastic_interpolant",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "str2str": {
+   "kind": "method",
+   "name": "Str2Str",
+   "ref": "arXiv:2306.03117",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "score_matching",
+    "denoising_diffusion",
+    "conformational_ensemble",
+    "zero_shot_scoring",
+    "equivariant_network",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "string": {
+   "kind": "data",
+   "name": "STRING",
+   "ref": "10.1093/nar/gkac1000",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "dataset"
+   ],
+   "year": null
+  },
+  "t20_humanness_score": {
+   "kind": "method",
+   "name": "T20 humanness score",
+   "ref": "10.1186/1472-6750-13-55",
+   "route": "humanization_immunogenicity",
+   "tags": [
+    "antibody",
+    "humanness",
+    "immunogenicity",
+    "web_server"
+   ],
+   "year": 2013
+  },
+  "tape": {
+   "kind": "method",
+   "name": "TAPE",
+   "ref": "10.1101/676825",
+   "route": "benchmarks",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transfer_learning",
+    "benchmark",
+    "open_source"
+   ],
+   "year": 2019
+  },
+  "tcr_bert": {
+   "kind": "method",
+   "name": "TCR-BERT",
+   "ref": "10.1101/2021.11.18.469186",
+   "route": "plm",
+   "tags": [
+    "tcr",
+    "protein_language_model",
+    "transformer",
+    "masked_language_modelling",
+    "specificity",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2021
+  },
+  "tensor_field_networks": {
+   "kind": "method",
+   "lineage_children": [
+    "se3_transformer",
+    "nequip",
+    "mace"
+   ],
+   "name": "Tensor Field Networks",
+   "ref": "arXiv:1802.08219",
+   "route": "geometric_dl",
+   "tags": [
+    "general_ml",
+    "equivariant_network",
+    "steerable_equivariance",
+    "message_passing",
+    "open_source"
+   ],
+   "year": 2018
+  },
+  "therapeutic_antibody_profiler": {
+   "kind": "method",
+   "name": "Therapeutic Antibody Profiler",
+   "ref": "10.1073/pnas.1810576116",
+   "route": "developability",
+   "tags": [
+    "antibody",
+    "homology_modelling",
+    "developability",
+    "aggregation",
+    "benchmark",
+    "web_server"
+   ],
+   "year": 2019
+  },
+  "therapeutic_nanobody_profiler": {
+   "kind": "method",
+   "name": "Therapeutic Nanobody Profiler",
+   "ref": "10.1038/s42003-026-09594-y",
+   "route": "developability",
+   "tags": [
+    "nanobody_vhh",
+    "developability",
+    "homology_modelling",
+    "aggregation",
+    "web_server",
+    "open_source"
+   ],
+   "year": 2026
+  },
+  "therasabdab": {
+   "kind": "data",
+   "name": "Therapeutic Structural Antibody Database",
+   "ref": "10.1093/nar/gkz827",
+   "route": null,
+   "tags": [
+    "antibody",
+    "developability",
+    "dataset"
+   ],
+   "year": null
+  },
+  "thermompnn": {
+   "kind": "method",
+   "name": "ThermoMPNN",
+   "ref": "10.1073/pnas.2314853121",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "ddg_prediction",
+    "transfer_learning",
+    "message_passing",
+    "stability",
+    "thermostability",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "timewarp": {
+   "kind": "method",
+   "name": "Timewarp",
+   "ref": "10.52202/075280-2300",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "normalizing_flow",
+    "molecular_dynamics",
+    "conformational_ensemble",
+    "enhanced_sampling",
+    "transformer",
+    "open_source"
+   ],
+   "year": 2023
+  },
+  "tip3p": {
+   "kind": "method",
+   "name": "TIP3P",
+   "ref": "10.1063/1.445869",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "force_field",
+    "molecular_dynamics",
+    "no_code"
+   ],
+   "year": 1983
+  },
+  "topnettree": {
+   "kind": "method",
+   "name": "TopNetTree",
+   "ref": "10.1038/s42256-020-0149-6",
+   "route": "affinity_maturation",
+   "tags": [
+    "general_protein",
+    "supervised_regression",
+    "ddg_prediction",
+    "affinity"
+   ],
+   "year": 2020
+  },
+  "torchmd_et": {
+   "kind": "method",
+   "lineage_children": [
+    "nnp_mm"
+   ],
+   "name": "TorchMD-NET equivariant transformer",
+   "ref": "arXiv:2202.02541",
+   "route": "force_fields",
+   "tags": [
+    "small_molecule",
+    "transformer",
+    "equivariant_network",
+    "machine_learning_potential",
+    "open_source"
+   ],
+   "year": 2022
+  },
+  "torchmd_net": {
+   "kind": "software",
+   "name": "TorchMD-Net",
+   "ref": "10.1021/acs.jctc.4c00253",
+   "route": [
+    "force_fields",
+    "md_simulation"
+   ],
+   "tags": [
+    "general_ml",
+    "machine_learning_potential",
+    "equivariant_network",
+    "energy_and_force_prediction",
+    "weights_available",
+    "open_source",
+    "software_tool"
+   ],
+   "year": 2024
+  },
+  "toucan": {
+   "kind": "method",
+   "name": "TouCAN",
+   "ref": "10.1093/bib/bbae375",
+   "route": "library_repertoire",
+   "tags": [
+    "tcr",
+    "contrastive_learning",
+    "specificity",
+    "repertoire_mining",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "tranception": {
+   "kind": "method",
+   "lineage_children": [
+    "proteinnpt"
+   ],
+   "name": "Tranception",
+   "ref": "arXiv:2205.13760",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "autoregressive_language_model",
+    "zero_shot_scoring",
+    "msa_conditioning",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2022
+  },
+  "uniprot": {
+   "kind": "data",
+   "name": "UniProt / UniRef",
+   "ref": "10.1093/nar/gkw1099",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "dataset"
+   ],
+   "year": null
+  },
+  "uniref": {
+   "kind": "data",
+   "name": "UniRef",
+   "ref": "10.1093/bioinformatics/btu739",
+   "route": null,
+   "tags": [
+    "general_protein",
+    "pretraining_corpus",
+    "dataset"
+   ],
+   "year": null
+  },
+  "unirep": {
+   "kind": "method",
+   "lineage_children": [
+    "low_n_protein_engineering"
+   ],
+   "name": "UniRep",
+   "ref": "10.1038/s41592-019-0598-1",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "protein_language_model",
+    "transfer_learning",
+    "supervised_regression",
+    "open_source",
+    "weights_available"
+   ],
+   "year": 2019
+  },
+  "vdjdb": {
+   "kind": "data",
+   "name": "VDJdb",
+   "ref": "10.1093/nar/gkz874",
+   "route": null,
+   "tags": [
+    "tcr",
+    "specificity",
+    "epitope_prediction",
+    "dataset"
+   ],
+   "year": null
+  },
+  "viral_escape_lm": {
+   "kind": "method",
+   "name": "Constrained semantic change search",
+   "ref": "10.1126/science.abd7331",
+   "route": "plm",
+   "tags": [
+    "antigen",
+    "protein_language_model",
+    "zero_shot_scoring",
+    "cross_reactivity",
+    "open_source"
+   ],
+   "year": 2021
+  },
+  "visnet": {
+   "kind": "method",
+   "lineage_children": [
+    "ai2bmd",
+    "visnet_pima"
+   ],
+   "name": "ViSNet",
+   "ref": "10.1038/s41467-023-43720-2",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "small_molecule",
+    "equivariant_network",
+    "machine_learning_potential",
+    "open_source"
+   ],
+   "year": 2024
+  },
+  "visnet_pima": {
+   "kind": "method",
+   "name": "ViSNet-PIMA",
+   "ref": "10.64898/2026.03.18.712561",
+   "route": "force_fields",
+   "tags": [
+    "general_protein",
+    "machine_learning_potential",
+    "no_code"
+   ],
+   "year": 2026
+  },
+  "walle_pp": {
+   "kind": "method",
+   "name": "WALLE++",
+   "ref": "10.1101/2025.02.12.637989",
+   "route": "epitope_paratope",
+   "tags": [
+    "antibody",
+    "antigen",
+    "epitope_prediction",
+    "graph_neural_network",
+    "protein_language_model",
+    "benchmark",
+    "open_source"
+   ],
+   "year": 2025
+  },
+  "xtrimopglm": {
+   "kind": "method",
+   "name": "xTrimoPGLM",
+   "ref": "10.1038/s41592-025-02636-z",
+   "route": "plm",
+   "tags": [
+    "general_protein",
+    "antibody",
+    "protein_language_model",
+    "transformer",
+    "masked_language_modelling",
+    "autoregressive_generation",
+    "weights_available",
+    "academic_only"
+   ],
+   "year": 2025
+  },
+  "yu_et_al_2024": {
+   "kind": "method",
+   "name": "Yu et al. 2024",
+   "ref": "10.1093/abt/tbae012",
+   "route": "developability",
+   "tags": [
+    "nanobody_vhh",
+    "antibody",
+    "developability",
+    "supervised_regression",
+    "protein_language_model",
+    "no_code"
+   ],
+   "year": 2024
+  },
+  "zdock": {
+   "kind": "software",
+   "name": "ZDOCK",
+   "ref": "10.1093/bioinformatics/btu097",
+   "route": [
+    "epitope_paratope",
+    "physics_cadd"
+   ],
+   "tags": [
+    "general_protein",
+    "docking",
+    "rigid_body_sampling",
+    "interface_scoring",
+    "academic_only",
+    "software_tool"
+   ],
+   "year": 2014
+  },
+  "zernike3d_landscapes": {
+   "kind": "method",
+   "lineage_children": [
+    "hetsiren"
+   ],
+   "name": "Zernike3Deep",
+   "ref": "10.1038/s41467-023-35791-y",
+   "route": "conformational_ensembles",
+   "tags": [
+    "general_protein",
+    "single_particle_reconstruction",
+    "latent_heterogeneity",
+    "conformational_ensemble",
+    "map_reconstruction",
+    "open_source"
+   ],
+   "year": 2023
+  }
+ },
+ "routes": {
+  "affinity_maturation": {
+   "count": 26,
+   "file": "data/methods/affinity_maturation.yaml",
+   "reading": 10
+  },
+  "benchmarks": {
+   "count": 20,
+   "file": "data/methods/benchmarks.yaml",
+   "reading": 8
+  },
+  "closed_loop": {
+   "count": 5,
+   "file": "data/methods/closed_loop.yaml",
+   "reading": 4
+  },
+  "conformational_ensembles": {
+   "count": 23,
+   "file": "data/methods/conformational_ensembles.yaml",
+   "reading": 5
+  },
+  "developability": {
+   "count": 13,
+   "file": "data/methods/developability.yaml",
+   "reading": 16
+  },
+  "diffusion_flow": {
+   "count": 26,
+   "file": "data/methods/diffusion_flow.yaml",
+   "reading": 7
+  },
+  "epitope_paratope": {
+   "count": 19,
+   "file": "data/methods/epitope_paratope.yaml",
+   "reading": 12
+  },
+  "folding": {
+   "count": 20,
+   "file": "data/methods/folding.yaml",
+   "reading": 16
+  },
+  "force_fields": {
+   "count": 35,
+   "file": "data/methods/force_fields.yaml",
+   "reading": 5
+  },
+  "generative_design": {
+   "count": 30,
+   "file": "data/methods/generative_design.yaml",
+   "reading": 19
+  },
+  "geometric_dl": {
+   "count": 14,
+   "file": "data/methods/geometric_dl.yaml",
+   "reading": 5
+  },
+  "humanization_immunogenicity": {
+   "count": 9,
+   "file": "data/methods/humanization_immunogenicity.yaml",
+   "reading": 6
+  },
+  "library_repertoire": {
+   "count": 15,
+   "file": "data/methods/library_repertoire.yaml",
+   "reading": 8
+  },
+  "md_simulation": {
+   "count": 14,
+   "file": "data/methods/md_simulation.yaml",
+   "reading": 8
+  },
+  "physics_cadd": {
+   "count": 20,
+   "file": "data/methods/physics_cadd.yaml",
+   "reading": 8
+  },
+  "plm": {
+   "count": 47,
+   "file": "data/methods/plm.yaml",
+   "reading": 9
+  }
+ },
+ "schema_version": 3
+}

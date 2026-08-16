@@ -1,0 +1,271 @@
+# Humanization and immunogenicity - 9 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abnativ
+  name: AbNatiV
+  route: humanization_immunogenicity
+  year: 2024
+  venue: Nature Machine Intelligence
+  venue_type: journal
+  paper:
+    title: Assessing antibody and nanobody nativeness for hit selection and humanization with
+      AbNatiV
+    doi: 10.1038/s42256-023-00778-3
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - nanobody_vhh
+  - humanness
+  - humanization
+  - developability
+  - open_source
+  keywords:
+  - abnativ
+  - vector-quantized variational autoencoder
+  - nativeness score
+  - vhh humanisation
+  - dual-control humanisation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: biophi
+  name: BioPhi
+  route: humanization_immunogenicity
+  year: 2022
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: 'BioPhi: A platform for antibody design, humanization, and humanness evaluation based
+      on natural antibody repertoires and deep learning'
+    doi: 10.1080/19420862.2021.2020203
+  code:
+    status: open
+    url: https://github.com/Merck/BioPhi
+    license: MIT
+    license_url: https://github.com/Merck/BioPhi/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - protein_language_model
+  - humanization
+  - humanness
+  - open_source
+  - web_server
+  keywords:
+  - biophi
+  - oasis humanness score
+  - sapiens humanising language model
+  - observed antibody space subject prevalence
+  - back-mutation table
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: cumab
+  name: CUMAb
+  route: humanization_immunogenicity
+  year: 2023
+  venue: Nature Biomedical Engineering
+  venue_type: journal
+  paper:
+    title: Computational optimization of antibody humanness and stability by systematic energy-based
+      ranking
+    doi: 10.1038/s41551-023-01079-1
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - empirical_energy_function
+  - humanization
+  - thermostability
+  - stability
+  - web_server
+  keywords:
+  - cumab
+  - rosetta energy ranking of humanised designs
+  - germline framework combinations
+  - vh-vl pairing
+  - thermal stability improvement
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: humab
+  name: Hu-mAb
+  route: humanization_immunogenicity
+  year: 2021
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: Humanization of antibodies using a machine learning approach on large-scale repertoire
+      data
+    doi: 10.1093/bioinformatics/btab434
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - classification
+  - humanization
+  - humanness
+  - web_server
+  keywords:
+  - hu-mab
+  - random forest humanness classifier
+  - germline-specific models
+  - oas repertoire training
+  - guided back-mutation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: humatch
+  name: Humatch
+  route: humanization_immunogenicity
+  year: 2024
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: Humatch - fast, gene-specific joint humanisation of antibody heavy and light chains
+    doi: 10.1080/19420862.2024.2434121
+  code:
+    status: open
+    url: https://github.com/oxpig/Humatch
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/Humatch/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - classification
+  - humanization
+  - humanness
+  - open_source
+  keywords:
+  - humatch
+  - gene-specific humanness models
+  - joint heavy and light chain humanisation
+  - germline v gene targeting
+  - convolutional classifier
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: jones_1986_cdr_grafting
+  name: CDR grafting
+  route: humanization_immunogenicity
+  year: 1986
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: Replacing the complementarity-determining regions in a human antibody with those from
+      a mouse
+    doi: 10.1038/321522a0
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - humanization
+  - immunogenicity
+  - no_code
+  keywords:
+  - cdr grafting
+  - first humanised antibody
+  - murine cdr transfer
+  - human framework acceptor
+  - lysozyme binding
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: netmhciipan4
+  name: NetMHCIIpan-4.0
+  route: humanization_immunogenicity
+  year: 2020
+  venue: Journal of Proteome Research
+  venue_type: journal
+  paper:
+    title: Improved Prediction of MHC II Antigen Presentation through Integration and Motif Deconvolution
+      of Mass Spectrometry MHC Eluted Ligand Data
+    doi: 10.1021/acs.jproteome.9b00874
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antigen
+  - classification
+  - immunogenicity
+  - web_server
+  keywords:
+  - netmhciipan-4.0
+  - mhc class ii binding prediction
+  - eluted ligand mass spectrometry
+  - motif deconvolution
+  - t-cell epitope risk
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: queen_1989_framework_choice
+  name: Structure-guided framework selection
+  route: humanization_immunogenicity
+  year: 1989
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: A humanized antibody that binds to the interleukin 2 receptor.
+    doi: 10.1073/pnas.86.24.10029
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - humanization
+  - immunogenicity
+  - no_code
+  keywords:
+  - framework homology selection
+  - molecular modelling guided humanisation
+  - interleukin 2 receptor
+  - back-mutation of contacting residues
+  - daclizumab lineage
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: t20_humanness_score
+  name: T20 humanness score
+  route: humanization_immunogenicity
+  year: 2013
+  venue: BMC Biotechnology
+  venue_type: journal
+  paper:
+    title: Monoclonal antibody humanness score and its applications
+    doi: 10.1186/1472-6750-13-55
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - humanness
+  - immunogenicity
+  - web_server
+  keywords:
+  - t20 score
+  - humanness analysis
+  - top 20 percent identity
+  - human antibody database
+  - immunogenicity correlation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified

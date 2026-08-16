@@ -1,0 +1,109 @@
+name: Suggest an entry
+description: Propose a method, a software package, a data resource or a reading item for the catalogue
+title: "entry: <name>"
+labels: [new-entry]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        State facts only. The catalogue records what exists and what its terms are; it does
+        not rank, score or recommend, so advocacy wording cannot be used as it stands.
+
+        If you can run `python3 tools/add_entry.py --json new_entries.json` yourself, a pull
+        request is faster than an issue. See AGENTS.md.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Method / paper
+        - Software / suite / engine / library
+        - Data resource / database / benchmark set
+        - Reading / book / chapter / review / course
+    validations:
+      required: true
+
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+
+  - type: input
+    id: identifier
+    attributes:
+      label: Public identifier
+      description: DOI, arXiv id or bioRxiv id. For a data resource, also give the landing page URL.
+      placeholder: 10.1038/s41586-025-09721-5
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: Official repository or product URL
+      description: The authors' or vendor's own URL. Third-party reproductions do not count.
+
+  - type: dropdown
+    id: route
+    attributes:
+      label: Route
+      options:
+        - geometric_dl - geometric and equivariant deep learning
+        - plm - protein and antibody language models
+        - diffusion_flow - denoising diffusion and flow matching
+        - folding - structure and complex prediction
+        - conformational_ensembles - conformational distributions and cryo-EM heterogeneity
+        - force_fields - classical force fields and machine-learned potentials
+        - physics_cadd - energy functions, docking, structure-based design
+        - md_simulation - molecular dynamics and free-energy methods
+        - epitope_paratope - epitope and paratope prediction, docking pose selection
+        - generative_design - generative and de novo design
+        - affinity_maturation - affinity prediction and in silico maturation
+        - developability - aggregation, viscosity, solubility, expression, stability
+        - humanization_immunogenicity - humanization, humanness, immunogenicity
+        - library_repertoire - library design, repertoire mining, numbering
+        - closed_loop - iterative design-build-test-learn campaigns
+        - not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: antibody_evidence
+    attributes:
+      label: Antibody, nanobody or TCR evidence
+      description: >-
+        Which antibody, nanobody or TCR data is it trained or evaluated on? If none, name the
+        entry ids in this catalogue that inherit the technique from it, or the antibody
+        workflow that uses it. This is the inclusion rule in docs/scope.md.
+    validations:
+      required: true
+
+  - type: input
+    id: license
+    attributes:
+      label: Licence, exactly as stated at the source
+      description: >-
+        Copy what the licence file or terms page says. If nothing is stated, write
+        "not stated". Do not guess, and do not copy from a sibling project.
+      placeholder: not stated
+    validations:
+      required: true
+
+  - type: input
+    id: license_url
+    attributes:
+      label: URL where that licence can be re-checked
+    validations:
+      required: true
+
+  - type: textarea
+    id: tags
+    attributes:
+      label: Suggested tags
+      description: >-
+        From schemas/keywords.yaml only (run `python3 tools/add_entry.py --list-tags`).
+        Two to fourteen, across the modality, technique, objective and availability facets.
+      placeholder: antibody, graph_neural_network, ddg_prediction, affinity, open_source

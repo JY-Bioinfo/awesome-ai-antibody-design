@@ -1,0 +1,1597 @@
+# Protein and antibody language models - 47 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: ablang
+  name: AbLang
+  route: plm
+  year: 2022
+  venue: Bioinformatics Advances
+  venue_type: journal
+  paper:
+    title: 'AbLang: an antibody language model for completing antibody sequences'
+    doi: 10.1093/bioadv/vbac046
+    biorxiv: 2022.01.20.477061
+  code:
+    status: open
+    url: https://github.com/oxpig/AbLang
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/AbLang/blob/HEAD/LICENSE
+  lineage_children:
+  - ablang2_germline_bias
+  tags:
+  - antibody
+  - protein_language_model
+  - transformer
+  - open_source
+  - weights_available
+  keywords:
+  - ablang
+  - ablang-h
+  - ablang-l
+  - residue restoration
+  - observed antibody space
+  - missing residue imputation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: ablang2_germline_bias
+  name: AbLang2
+  route: plm
+  year: 2024
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: Addressing the antibody germline bias and its effect on language models for improved
+      antibody design
+    doi: 10.1093/bioinformatics/btae618
+  code:
+    status: open
+    url: https://github.com/oxpig/AbLang2
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/AbLang2/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - protein_language_model
+  - transformer
+  - de_novo_design
+  - open_source
+  keywords:
+  - ablang2
+  - germline bias
+  - paired heavy and light chain model
+  - non-germline residue prediction
+  - antibody-specific language model
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: ablef
+  name: AbLEF
+  route: plm
+  year: 2024
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'AbLEF: antibody language ensemble fusion for thermodynamically empowered property
+      predictions'
+    doi: 10.1093/bioinformatics/btae268
+  code:
+    status: open
+    url: https://github.com/merck/AbLEF
+    license: null
+  tags:
+  - antibody
+  - protein_language_model
+  - ensemble_prediction
+  - supervised_regression
+  - developability
+  - open_source
+  keywords:
+  - ablef
+  - antibody language ensemble fusion
+  - conformational ensemble features
+  - graph and language fusion
+  - thermodynamic property prediction
+  - low data regime
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: abmap
+  name: AbMAP
+  route: plm
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Learning the Language of Antibody Hypervariability
+    doi: 10.1101/2023.04.26.538476
+  code:
+    status: open
+    url: https://github.com/rs239/ablm
+    license: MIT
+    license_url: https://github.com/rs239/ablm/blob/HEAD/LICENSE.txt
+  tags:
+  - antibody
+  - protein_language_model
+  - transfer_learning
+  - affinity
+  - open_source
+  keywords:
+  - abmap
+  - hypervariable region embedding
+  - foundational model transfer
+  - paratope prediction
+  - sars-cov-2 antibody repertoires
+  - structure and function embedding
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: aido_structuretokenizer
+  name: AIDO.StructureTokenizer
+  route: plm
+  year: 2024
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Balancing Locality and Reconstruction in Protein Structure Tokenizer
+    doi: 10.1101/2024.12.02.626366
+    biorxiv: 2024.12.02.626366
+  code:
+    status: open
+    url: https://github.com/genbio-ai/AIDO
+    license: Custom-Academic-NonCommercial
+    license_url: https://github.com/genbio-ai/AIDO/blob/HEAD/LICENSE.txt
+    noncommercial_restriction: true
+  tags:
+  - general_protein
+  - protein_language_model
+  - structure_token
+  - equivariant_network
+  - academic_only
+  - weights_available
+  keywords:
+  - aido structuretokenizer
+  - vector quantised codebook
+  - equiformer local attention encoder
+  - esmfold trunk decoder
+  - reconstruction versus language model alignment
+  - structure token vocabulary
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: amplify
+  name: AMPLIFY
+  route: plm
+  year: 2024
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'Protein Language Models: Is Scaling Necessary?'
+    doi: 10.1101/2024.09.23.614603
+    biorxiv: 2024.09.23.614603
+  code:
+    status: open
+    url: https://github.com/chandar-lab/AMPLIFY
+    license: MIT
+    license_url: https://github.com/chandar-lab/AMPLIFY/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - masked_language_modelling
+  - benchmark
+  - open_source
+  - weights_available
+  keywords:
+  - amplify
+  - data quality over parameter count
+  - 120 million and 350 million parameters
+  - uniref and oas pretraining
+  - reproducible pretraining recipe
+  - scaling ablation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: ankh
+  name: Ankh
+  route: plm
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: "Ankh \u2625: Optimized Protein Language Model Unlocks General-Purpose Modelling"
+    doi: 10.1101/2023.01.16.524265
+    arxiv: '2301.06568'
+  code:
+    status: open
+    url: https://github.com/agemagician/Ankh
+    license: CC-BY-NC-SA-4.0
+    license_url: https://github.com/agemagician/Ankh/blob/HEAD/LICENSE.md
+    noncommercial_restriction: true
+  tags:
+  - general_protein
+  - protein_language_model
+  - transformer
+  - transfer_learning
+  - open_source
+  - weights_available
+  keywords:
+  - ankh
+  - encoder decoder
+  - masked span reconstruction
+  - compute efficient pretraining
+  - uniref50
+  - protein generation and embedding
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: antiberta
+  name: AntiBERTa
+  route: plm
+  year: 2022
+  venue: Patterns
+  venue_type: journal
+  paper:
+    title: Deciphering the language of antibodies using self-supervised learning
+    doi: 10.1016/j.patter.2022.100513
+    biorxiv: 2021.11.10.468064
+  code:
+    status: open
+    url: https://github.com/alchemab/antiberta
+    license: Apache-2.0
+    license_url: https://github.com/alchemab/antiberta/blob/HEAD/LICENSE
+  lineage_children:
+  - antiberta2
+  tags:
+  - antibody
+  - protein_language_model
+  - transformer
+  - paratope_prediction
+  - open_source
+  - weights_available
+  keywords:
+  - antiberta
+  - observed antibody space
+  - roberta
+  - paratope residue prediction
+  - bcr language model
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: antiberta2
+  name: AntiBERTa2
+  route: plm
+  year: 2024
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Enhancing Antibody Language Models with Structural Information
+    doi: 10.1101/2023.12.12.569610
+  code:
+    status: unknown
+    license: null
+  weights:
+    status: open
+    url: https://huggingface.co/alchemab/antiberta2
+    license: Custom-Academic-NonCommercial
+    license_url: https://huggingface.co/alchemab/antiberta2
+  tags:
+  - antibody
+  - protein_language_model
+  - transformer
+  - masked_language_modelling
+  - paratope_prediction
+  - weights_available
+  - academic_only
+  keywords:
+  - antiberta2
+  - structure aware antibody language model
+  - roformer encoder
+  - paratope prediction
+  - cdr infilling
+  - oas pretraining
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: antiberty
+  name: AntiBERTy
+  route: plm
+  year: 2021
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Deciphering antibody affinity maturation with language models and weakly supervised
+      learning
+    arxiv: '2112.07782'
+  code:
+    status: open
+    url: https://github.com/jeffreyruffolo/AntiBERTy
+    license: null
+  lineage_children:
+  - igfold
+  - walle_pp
+  - calm
+  tags:
+  - antibody
+  - protein_language_model
+  - transformer
+  - affinity_maturation
+  - open_source
+  keywords:
+  - antiberty
+  - 558 million antibody sequences
+  - weakly supervised learning
+  - affinity maturation trajectories
+  - attention to binding residues
+  verified:
+    'on': '2026-08-13'
+    doi_source: arxiv
+    license_source: none_found
+- id: balm
+  name: BALM / BALMFold
+  route: plm
+  year: 2024
+  venue: Briefings in Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'Correction to: Accurate prediction of antibody function and structure using bio-inspired
+      antibody language model'
+    doi: 10.1093/bib/bbae402
+  code:
+    status: open
+    url: https://github.com/BEAM-Labs/BALM
+    license: MIT
+    license_url: https://github.com/BEAM-Labs/BALM/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - protein_language_model
+  - transformer
+  - structure_prediction
+  - open_source
+  keywords:
+  - balm
+  - balmfold
+  - bio inspired pretraining
+  - observed antibody space
+  - antibody structure prediction
+  - cdr specific evaluation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: carp
+  name: CARP
+  route: plm
+  year: 2024
+  venue: Cell Systems
+  venue_type: journal
+  paper:
+    title: Convolutions are competitive with transformers for protein sequence pretraining
+    doi: 10.1016/j.cels.2024.01.008
+  code:
+    status: open
+    url: https://github.com/microsoft/protein-sequence-models
+    license: BSD-2-Clause
+    license_url: https://github.com/microsoft/protein-sequence-models/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - masked_language_modelling
+  - transfer_learning
+  - open_source
+  - weights_available
+  keywords:
+  - carp
+  - bytenet dilated convolution
+  - linear scaling with length
+  - masked pretraining
+  - uniref50
+  - attention free architecture
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: clean
+  name: CLEAN
+  route: plm
+  year: 2023
+  venue: Science
+  venue_type: journal
+  paper:
+    title: Enzyme function prediction using contrastive learning
+    doi: 10.1126/science.adf2465
+  code:
+    status: open
+    url: https://github.com/tttianhao/CLEAN
+    license: null
+  tags:
+  - general_protein
+  - contrastive_learning
+  - protein_language_model
+  - classification
+  - open_source
+  keywords:
+  - enzyme commission number prediction
+  - esm-1b precomputed embeddings
+  - triplet margin loss
+  - supcon-hard loss
+  - swissprot training sequences
+  - sequence identity split weights
+  - hierarchical function annotation
+  - web server deployment
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: clss
+  name: CLSS
+  route: plm
+  year: 2026
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Contrastive learning unites sequence and structure in a global representation of protein
+      space
+    doi: 10.1073/pnas.2532702123
+    biorxiv: 2025.09.05.674454
+  code:
+    status: open
+    url: https://github.com/guyyanai/CLSS
+    license: Apache-2.0
+    license_url: https://github.com/guyyanai/CLSS/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - contrastive_learning
+  - protein_language_model
+  - transfer_learning
+  - open_source
+  keywords:
+  - sequence and structure coembedding
+  - frozen esm3 structure encoder
+  - esm2 35m sequence tower
+  - trained adapter projections
+  - 32-dimensional normalised embeddings
+  - one million ecod af2 domains
+  - domain subsequence embedding
+  - ecod x-group evaluation
+  - cath rogen benchmark set
+  - global protein space viewer
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: deep_sequence
+  name: DeepSequence
+  route: plm
+  year: 2018
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: Deep generative models of genetic variation capture the effects of mutations
+    doi: 10.1038/s41592-018-0138-4
+  code:
+    status: open
+    url: https://github.com/debbiemarkslab/DeepSequence
+    license: MIT
+    license_url: https://github.com/debbiemarkslab/DeepSequence/blob/HEAD/LICENSE
+  lineage_children:
+  - eve
+  tags:
+  - general_protein
+  - variational_autoencoder
+  - zero_shot_scoring
+  - msa_conditioning
+  - open_source
+  keywords:
+  - deepsequence
+  - latent variable model
+  - evolutionary sequence families
+  - mutation effect prediction
+  - elbo scoring
+  - higher order epistasis
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: esm3
+  name: ESM3
+  route: plm
+  year: 2025
+  venue: Science
+  venue_type: journal
+  paper:
+    title: Simulating 500 million years of evolution with a language model
+    doi: 10.1126/science.ads0018
+    biorxiv: 2024.07.01.600583
+  code:
+    status: open
+    url: https://github.com/evolutionaryscale/esm
+    license: MIT
+    license_url: https://github.com/evolutionaryscale/esm/blob/HEAD/LICENSE.md
+  tags:
+  - general_protein
+  - protein_language_model
+  - transformer
+  - structure_token
+  - autoregressive_generation
+  - open_source
+  - weights_available
+  keywords:
+  - esm3
+  - multimodal generative
+  - sequence structure function tokens
+  - esm3-open
+  - evolutionaryscale
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: esm_1b
+  name: ESM-1b
+  route: plm
+  year: 2021
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Biological structure and function emerge from scaling unsupervised learning to 250
+      million protein sequences
+    doi: 10.1073/pnas.2016239118
+  code:
+    status: open
+    url: https://github.com/facebookresearch/esm
+    license: MIT
+    license_url: https://github.com/facebookresearch/esm/blob/HEAD/LICENSE
+  lineage_children:
+  - esm_1v
+  - esm_2_esmfold
+  - msa_transformer
+  tags:
+  - general_protein
+  - protein_language_model
+  - transformer
+  - masked_language_modelling
+  - open_source
+  - weights_available
+  keywords:
+  - esm-1b
+  - 650 million parameters
+  - uniref50
+  - contact map from attention
+  - unsupervised representation learning
+  - residue level embeddings
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: esm_1v
+  name: ESM-1v
+  route: plm
+  year: 2021
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Language models enable zero-shot prediction of the effects of mutations on protein
+      function
+    doi: 10.1101/2021.07.09.450648
+    biorxiv: 2021.07.09.450648
+  code:
+    status: open
+    url: https://github.com/facebookresearch/esm
+    license: MIT
+    license_url: https://github.com/facebookresearch/esm/blob/HEAD/LICENSE
+  lineage_children:
+  - proteinnpt
+  tags:
+  - general_protein
+  - protein_language_model
+  - transformer
+  - zero_shot_scoring
+  - masked_language_modelling
+  - open_source
+  - weights_available
+  keywords:
+  - esm-1v
+  - zero shot variant effect
+  - masked marginal scoring
+  - uniref90
+  - deep mutational scanning evaluation
+  - ensemble of five models
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: esm_2_esmfold
+  name: ESM-2 / ESMFold
+  route: plm
+  year: 2023
+  venue: Science
+  venue_type: journal
+  paper:
+    title: Evolutionary-scale prediction of atomic-level protein structure with a language model
+    doi: 10.1126/science.ade2574
+    biorxiv: 2022.07.20.500902
+  code:
+    status: open
+    url: https://github.com/facebookresearch/esm
+    license: MIT
+    license_url: https://github.com/facebookresearch/esm/blob/HEAD/LICENSE
+  lineage_children:
+  - abmap
+  - amplify
+  - esm3
+  - saprot
+  tags:
+  - general_protein
+  - protein_language_model
+  - transformer
+  - structure_prediction
+  - zero_shot_scoring
+  - open_source
+  - weights_available
+  keywords:
+  - esm-2
+  - esmfold
+  - uniref50
+  - single sequence structure prediction
+  - masked language modelling
+  - esm metagenomic atlas
+  - 8 million to 15 billion parameter scaling
+  - attention maps recover residue contacts
+  - folding trunk without msa input
+  - backbone reused by antibody language models
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: eve
+  name: EVE
+  route: plm
+  year: 2021
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: Disease variant prediction with deep generative models of evolutionary data
+    doi: 10.1038/s41586-021-04043-8
+  code:
+    status: open
+    url: https://github.com/OATML-Markslab/EVE
+    license: MIT
+    license_url: https://github.com/OATML-Markslab/EVE/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - variational_autoencoder
+  - zero_shot_scoring
+  - msa_conditioning
+  - open_source
+  keywords:
+  - eve
+  - evolutionary model of variant effect
+  - unsupervised pathogenicity
+  - global-local alignment
+  - bayesian vae
+  - clinical variant classification
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: fusionprot
+  name: FusionProt
+  route: plm
+  year: 2025
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'FusionProt: Fusing Sequence and Structural Information for Unified Protein Representation
+      Learning'
+    doi: 10.1101/2025.08.06.668973
+    biorxiv: 2025.08.06.668973
+  code:
+    status: open
+    url: https://github.com/kalifadan/FusionProt
+    license: MIT
+    license_url: https://github.com/kalifadan/FusionProt/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - message_passing
+  - transfer_learning
+  - stability
+  - open_source
+  keywords:
+  - sequence and structure fusion
+  - iterative bidirectional fusion
+  - learnable carrier token
+  - sequence attention and spatial message passing
+  - enzyme commission and gene ontology tasks
+  - mutation stability prediction
+  - unified protein representation learning
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: igbert_igt5
+  name: IgBert / IgT5
+  route: plm
+  year: 2024
+  venue: PLOS Computational Biology
+  venue_type: journal
+  paper:
+    title: Large scale paired antibody language models
+    doi: 10.1371/journal.pcbi.1012646
+    arxiv: '2403.17889'
+  code:
+    status: partial
+    license: null
+  weights:
+    status: open
+    url: https://huggingface.co/Exscientia/IgBert
+  tags:
+  - antibody
+  - protein_language_model
+  - transformer
+  - open_source
+  - weights_available
+  keywords:
+  - igbert
+  - igt5
+  - paired heavy light training
+  - observed antibody space
+  - exscientia
+  - sequence recovery
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: medium_sized_plms
+  name: Medium-sized protein language models for transfer learning
+  route: plm
+  year: 2025
+  venue: Scientific Reports
+  venue_type: journal
+  paper:
+    title: Medium-sized protein language models perform well at transfer learning on realistic
+      datasets
+    doi: 10.1038/s41598-025-05674-x
+    biorxiv: 2024.11.22.624936
+  code:
+    status: open
+    url: https://github.com/ziul-bio/SWAT
+    license: MIT
+    license_url: https://github.com/ziul-bio/SWAT/blob/HEAD/LICENSE.txt
+  tags:
+  - general_protein
+  - protein_language_model
+  - transfer_learning
+  - supervised_regression
+  - benchmark
+  - open_source
+  keywords:
+  - medium sized protein language models
+  - parameter count versus downstream accuracy
+  - transfer learning benchmark
+  - realistic held out splits
+  - embedding quality comparison
+  - esm2 and prott5 baselines
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: metl
+  name: METL
+  route: plm
+  year: 2025
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: Biophysics-based protein language models for protein engineering
+    doi: 10.1038/s41592-025-02776-2
+  code:
+    status: open
+    url: https://github.com/gitter-lab/metl
+    license: MIT
+    license_url: https://github.com/gitter-lab/metl/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - transfer_learning
+  - supervised_regression
+  - open_source
+  - weights_available
+  keywords:
+  - metl
+  - mutational effect transfer learning
+  - rosetta biophysical pretraining
+  - low n protein engineering
+  - extrapolation to unseen positions
+  - simulated energy terms
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: msa_transformer
+  name: MSA Transformer
+  route: plm
+  year: 2021
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: MSA Transformer
+    doi: 10.1101/2021.02.12.430858
+    biorxiv: 2021.02.12.430858
+  code:
+    status: open
+    url: https://github.com/facebookresearch/esm
+    license: MIT
+    license_url: https://github.com/facebookresearch/esm/blob/HEAD/LICENSE
+  lineage_children:
+  - proteinnpt
+  tags:
+  - general_protein
+  - protein_language_model
+  - transformer
+  - msa_conditioning
+  - masked_language_modelling
+  - open_source
+  - weights_available
+  keywords:
+  - msa transformer
+  - tied row attention
+  - column attention
+  - unsupervised contact prediction
+  - multiple sequence alignment input
+  - axial attention
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: nanobert
+  name: nanoBERT
+  route: plm
+  year: 2024
+  venue: Bioinformatics Advances
+  venue_type: journal
+  paper:
+    title: 'nanoBERT: a deep learning model for gene agnostic navigation of the nanobody mutational
+      space'
+    doi: 10.1093/bioadv/vbae033
+  code:
+    status: open
+    url: https://huggingface.co/NaturalAntibody/nanoBERT
+    license: null
+  tags:
+  - nanobody_vhh
+  - protein_language_model
+  - transformer
+  - masked_language_modelling
+  - weights_available
+  keywords:
+  - nanobert
+  - vhh mutational space
+  - gene agnostic residue prediction
+  - integrated nanobody database
+  - humanness of nanobodies
+  - position specific likelihood
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: p_iggen
+  name: p-IgGen
+  route: plm
+  year: 2024
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'p-IgGen: a paired antibody generative language model'
+    doi: 10.1093/bioinformatics/btae659
+  code:
+    status: open
+    url: https://github.com/oxpig/p-IgGen
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/p-IgGen/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - protein_language_model
+  - autoregressive_language_model
+  - autoregressive_generation
+  - developability
+  - open_source
+  - weights_available
+  keywords:
+  - p-iggen
+  - paired heavy and light chain generation
+  - biophysical property steering
+  - observed antibody space
+  - therapeutic antibody fine tuning
+  - sequence likelihood filtering
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: poet
+  name: PoET
+  route: plm
+  year: 2023
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: 'PoET: A generative model of protein families as sequences-of-sequences'
+    doi: 10.52202/075280-3384
+    arxiv: '2306.06156'
+  code:
+    status: open
+    url: https://github.com/OpenProteinAI/PoET
+    license: MIT
+    license_url: https://github.com/OpenProteinAI/PoET/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - msa_conditioning
+  - zero_shot_scoring
+  - transformer
+  - open_source
+  keywords:
+  - poet
+  - retrieval conditioned
+  - family of related sequences
+  - tiered attention
+  - proteingym
+  - openprotein
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: poet_2
+  name: PoET-2
+  route: plm
+  year: 2025
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: Understanding protein function with a multimodal retrieval-augmented foundation model
+    doi: 10.52202/085713-1772
+    arxiv: '2508.04724'
+  code:
+    status: open
+    url: https://github.com/OpenProteinAI/PoET-2
+    license: Apache-2.0
+    license_url: https://github.com/OpenProteinAI/PoET-2/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - msa_conditioning
+  - zero_shot_scoring
+  - structure_token
+  - open_source
+  - academic_only
+  keywords:
+  - poet-2
+  - prompt conditioning
+  - supervised and zero-shot
+  - proteingym
+  - openprotein
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: progen
+  name: ProGen
+  route: plm
+  year: 2023
+  venue: Nature Biotechnology
+  venue_type: journal
+  paper:
+    title: Large language models generate functional protein sequences across diverse families
+    doi: 10.1038/s41587-022-01618-2
+  code:
+    status: open
+    url: https://github.com/salesforce/progen
+    license: BSD-3-Clause
+    license_url: https://github.com/salesforce/progen/blob/HEAD/LICENSE.txt
+  lineage_children:
+  - progen2
+  tags:
+  - general_protein
+  - protein_language_model
+  - autoregressive_language_model
+  - autoregressive_generation
+  - de_novo_design
+  - open_source
+  - weights_available
+  keywords:
+  - progen
+  - conditional tag control
+  - lysozyme generation
+  - measured enzymatic activity
+  - 1.2 billion parameters
+  - family conditioned generation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: progen2
+  name: ProGen2
+  route: plm
+  year: 2023
+  venue: Cell Systems
+  venue_type: journal
+  paper:
+    title: 'ProGen2: Exploring the boundaries of protein language models'
+    doi: 10.1016/j.cels.2023.10.002
+  code:
+    status: open
+    url: https://github.com/enijkamp/progen2
+    license: BSD-3-Clause
+    license_url: https://github.com/enijkamp/progen2/blob/HEAD/LICENSE.txt
+  tags:
+  - general_protein
+  - protein_language_model
+  - autoregressive_language_model
+  - zero_shot_scoring
+  - open_source
+  - weights_available
+  keywords:
+  - progen2
+  - 6.4 billion parameters
+  - scaling study
+  - fitness prediction without alignments
+  - observed antibody space training
+  - bidirectional decoding
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: prosst
+  name: ProSST
+  route: plm
+  year: 2024
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'ProSST: Protein Language Modeling with Quantized Structure and Disentangled Attention'
+    doi: 10.1101/2024.04.15.589672
+    biorxiv: 2024.04.15.589672
+  code:
+    status: open
+    url: https://github.com/ai4protein/ProSST
+    license: CC-BY-NC-ND-4.0
+    license_url: https://github.com/ai4protein/ProSST/blob/HEAD/LICENSE.txt
+    noncommercial_restriction: true
+  tags:
+  - general_protein
+  - protein_language_model
+  - structure_token
+  - zero_shot_scoring
+  - academic_only
+  - weights_available
+  keywords:
+  - prosst
+  - quantised structure vocabulary
+  - disentangled attention
+  - proteingym
+  - mutation effect prediction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: prostt5
+  name: ProstT5
+  route: plm
+  year: 2024
+  venue: NAR Genomics and Bioinformatics
+  venue_type: journal
+  paper:
+    title: Bilingual language model for protein sequence and structure
+    doi: 10.1093/nargab/lqae150
+  code:
+    status: open
+    url: https://github.com/mheinzinger/ProstT5
+    license: MIT
+    license_url: https://github.com/mheinzinger/ProstT5/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - structure_token
+  - transformer
+  - open_source
+  - weights_available
+  keywords:
+  - prostt5
+  - 3di alphabet
+  - foldseek tokens
+  - sequence to structure translation
+  - inverse folding by translation
+  - remote homology search
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: proteinbert
+  name: ProteinBERT
+  route: plm
+  year: 2022
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'ProteinBERT: a universal deep-learning model of protein sequence and function'
+    doi: 10.1093/bioinformatics/btac020
+  code:
+    status: open
+    url: https://github.com/nadavbra/protein_bert
+    license: null
+  tags:
+  - general_protein
+  - protein_language_model
+  - transformer
+  - masked_language_modelling
+  - transfer_learning
+  - open_source
+  - weights_available
+  keywords:
+  - proteinbert
+  - go annotation pretraining
+  - global attention
+  - denoising autoencoding
+  - uniref90
+  - variable length input
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: proteinnpt
+  name: ProteinNPT
+  route: plm
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'ProteinNPT: Improving Protein Property Prediction and Design with Non-Parametric Transformers'
+    doi: 10.1101/2023.12.06.570473
+    biorxiv: 2023.12.06.570473
+  code:
+    status: open
+    url: https://github.com/OATML-Markslab/ProteinNPT
+    license: MIT
+    license_url: https://github.com/OATML-Markslab/ProteinNPT/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - supervised_regression
+  - uncertainty_quantification
+  - bayesian_optimisation
+  - open_source
+  keywords:
+  - proteinnpt
+  - non parametric transformer
+  - semi supervised fitness prediction
+  - proteingym
+  - iterative redesign
+  - label attention
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: protgpt2
+  name: ProtGPT2
+  route: plm
+  year: 2022
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: ProtGPT2 is a deep unsupervised language model for protein design
+    doi: 10.1038/s41467-022-32007-7
+  code:
+    status: open
+    url: https://huggingface.co/nferruz/ProtGPT2
+    license: null
+  tags:
+  - general_protein
+  - protein_language_model
+  - autoregressive_language_model
+  - autoregressive_generation
+  - de_novo_design
+  - weights_available
+  keywords:
+  - protgpt2
+  - gpt2 architecture
+  - uniref50 training
+  - unconditional sequence generation
+  - disordered region statistics
+  - perplexity based filtering
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: protst
+  name: ProtST
+  route: plm
+  year: 2023
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'ProtST: Multi-Modality Learning of Protein Sequences and Biomedical Texts'
+    arxiv: '2301.12040'
+  code:
+    status: open
+    url: https://github.com/DeepGraphLearning/ProtST
+    license: Apache-2.0
+    license_url: https://github.com/DeepGraphLearning/ProtST/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - contrastive_learning
+  - protein_language_model
+  - transfer_learning
+  - zero_shot_scoring
+  - open_source
+  keywords:
+  - protdescribe sequence text dataset
+  - biomedical text supervision
+  - pubmedbert abstract text encoder
+  - multimodal representation alignment
+  - multimodal mask prediction
+  - unimodal mask prediction
+  - zero-shot protein classification
+  - text to protein retrieval
+  - esm-1b and esm-2 backbones
+  - protbert variant
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: prottrans
+  name: ProtTrans (ProtBert, ProtT5)
+  route: plm
+  year: 2022
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  venue_type: journal
+  paper:
+    title: 'ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning'
+    doi: 10.1109/tpami.2021.3095381
+  code:
+    status: open
+    url: https://github.com/agemagician/ProtTrans
+    license: MIT
+    license_url: https://github.com/agemagician/ProtTrans/blob/HEAD/LICENSE
+  lineage_children:
+  - abmap
+  - igbert_igt5
+  - prostt5
+  - lm_gvp
+  tags:
+  - general_protein
+  - protein_language_model
+  - transformer
+  - transfer_learning
+  - open_source
+  - weights_available
+  keywords:
+  - protbert
+  - prott5
+  - protalbert
+  - protxlnet
+  - bfd100
+  - uniref100 pretraining
+  - supercomputer scale pretraining
+  - protbert and prott5 checkpoints
+  - further trained on antibody repertoires
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: s2alm
+  name: S2ALM
+  route: plm
+  year: 2025
+  venue: Research
+  venue_type: journal
+  paper:
+    title: 'S2ALM: Sequence-Structure Pre-trained Large Language Model for Comprehensive Antibody
+      Representation Learning'
+    doi: 10.34133/research.0721
+    arxiv: '2411.15215'
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - protein_language_model
+  - structure_token
+  - masked_language_modelling
+  - pretraining_corpus
+  - affinity
+  keywords:
+  - s2alm
+  - sequence structure multi-level pretraining
+  - 75 million antibody sequences
+  - 11.7 million antibody structures
+  - hierarchical pretraining paradigm
+  - antigen-antibody binding affinity prediction
+  - b cell maturation stage classification
+  - binding position identification
+  - coronavirus-binding antibody design
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: saprot
+  name: SaProt
+  route: plm
+  year: 2024
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: 'SaProt: Protein Language Modeling with Structure-aware Vocabulary'
+    doi: 10.1101/2023.10.01.560349
+    biorxiv: 2023.10.01.560349
+  code:
+    status: open
+    url: https://github.com/westlake-repl/SaProt
+    license: MIT
+    license_url: https://github.com/westlake-repl/SaProt/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - structure_token
+  - zero_shot_scoring
+  - transfer_learning
+  - open_source
+  - weights_available
+  keywords:
+  - saprot
+  - structure-aware vocabulary
+  - foldseek 3di
+  - proteingym
+  - alphafold db pretraining
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: sc_air_bert
+  name: SC-AIR-BERT
+  route: plm
+  year: 2023
+  venue: Briefings in Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'SC-AIR-BERT: a pre-trained single-cell model for predicting the antigen-binding specificity
+      of the adaptive immune receptor'
+    doi: 10.1093/bib/bbad191
+  code:
+    status: open
+    url: https://github.com/TencentAILabHealthcare/SC-AIR-BERT
+    license: null
+    license_url: https://github.com/TencentAILabHealthcare/SC-AIR-BERT/blob/HEAD/LICENSE
+  tags:
+  - tcr
+  - antibody
+  - protein_language_model
+  - transformer
+  - specificity
+  - open_source
+  keywords:
+  - sc-air-bert
+  - paired chain cdr3
+  - single cell immune profiling
+  - antigen binding specificity
+  - bcr and tcr joint pretraining
+  - k-mer tokenisation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: seqvec
+  name: SeqVec
+  route: plm
+  year: 2019
+  venue: BMC Bioinformatics
+  venue_type: journal
+  paper:
+    title: Modeling aspects of the language of life through transfer-learning protein sequences
+    doi: 10.1186/s12859-019-3220-8
+  code:
+    status: open
+    url: https://github.com/rostlab/SeqVec
+    license: MIT
+    license_url: https://github.com/rostlab/SeqVec/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - transfer_learning
+  - open_source
+  - weights_available
+  keywords:
+  - seqvec
+  - elmo
+  - bidirectional lstm
+  - per residue embeddings
+  - secondary structure transfer
+  - uniref50 pretraining
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: tcr_bert
+  name: TCR-BERT
+  route: plm
+  year: 2021
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'TCR-BERT: learning the grammar of T-cell receptors for flexible antigen-xbinding analyses'
+    doi: 10.1101/2021.11.18.469186
+    biorxiv: 2021.11.18.469186
+  code:
+    status: open
+    url: https://github.com/wukevin/tcr-bert
+    license: Apache-2.0
+    license_url: https://github.com/wukevin/tcr-bert/blob/HEAD/LICENSE
+  tags:
+  - tcr
+  - protein_language_model
+  - transformer
+  - masked_language_modelling
+  - specificity
+  - open_source
+  - weights_available
+  keywords:
+  - tcr-bert
+  - trb cdr3 pretraining
+  - antigen specificity classification
+  - transfer to tcr engineering
+  - vdjdb and pird training
+  - embedding clustering
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: tranception
+  name: Tranception
+  route: plm
+  year: 2022
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'Tranception: protein fitness prediction with autoregressive transformers and inference-time
+      retrieval'
+    arxiv: '2205.13760'
+  code:
+    status: open
+    url: https://github.com/OATML-Markslab/Tranception
+    license: MIT
+    license_url: https://github.com/OATML-Markslab/Tranception/blob/HEAD/LICENSE
+  lineage_children:
+  - proteinnpt
+  tags:
+  - general_protein
+  - protein_language_model
+  - autoregressive_language_model
+  - zero_shot_scoring
+  - msa_conditioning
+  - open_source
+  - weights_available
+  keywords:
+  - tranception
+  - grouped attention
+  - retrieval inference
+  - proteingym benchmark
+  - deep mutational scanning
+  - indel scoring
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: unirep
+  name: UniRep
+  route: plm
+  year: 2019
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: Unified rational protein engineering with sequence-based deep representation learning
+    doi: 10.1038/s41592-019-0598-1
+  code:
+    status: open
+    url: https://github.com/churchlab/UniRep
+    license: null
+  lineage_children:
+  - low_n_protein_engineering
+  tags:
+  - general_protein
+  - protein_language_model
+  - transfer_learning
+  - supervised_regression
+  - open_source
+  - weights_available
+  keywords:
+  - unirep
+  - mlstm
+  - 1900 dimensional embedding
+  - stability prediction
+  - uniref50 pretraining
+  - protein fitness landscapes
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: viral_escape_lm
+  name: Constrained semantic change search
+  route: plm
+  year: 2021
+  venue: Science
+  venue_type: journal
+  paper:
+    title: Learning the language of viral evolution and escape
+    doi: 10.1126/science.abd7331
+  code:
+    status: open
+    url: https://github.com/brianhie/viral-mutation
+    license: MIT
+    license_url: https://github.com/brianhie/viral-mutation/blob/HEAD/LICENSE
+  tags:
+  - antigen
+  - protein_language_model
+  - zero_shot_scoring
+  - cross_reactivity
+  - open_source
+  keywords:
+  - viral escape prediction
+  - constrained semantic change search
+  - grammaticality and semantic change
+  - influenza ha hiv env and spike
+  - antibody escape mutation ranking
+  - bi-lstm sequence language model
+  - deep mutational escape data evaluation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: xtrimopglm
+  name: xTrimoPGLM
+  route: plm
+  year: 2025
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: 'xTrimoPGLM: unified 100-billion-parameter pretrained transformer for deciphering the
+      language of proteins'
+    doi: 10.1038/s41592-025-02636-z
+  code:
+    status: open
+    url: https://github.com/biomap-research/xTrimoPGLM
+    license: CC-BY-NC-4.0
+    license_url: https://github.com/biomap-research/xTrimoPGLM/blob/HEAD/LICENSE
+    noncommercial_restriction: true
+  tags:
+  - general_protein
+  - antibody
+  - protein_language_model
+  - transformer
+  - masked_language_modelling
+  - autoregressive_generation
+  - weights_available
+  - academic_only
+  keywords:
+  - xtrimopglm
+  - 100 billion parameters
+  - unified understanding and generation
+  - general language model objective
+  - uniref90 and colabfolddb pretraining
+  - xtrimopglm-ab antibody variant
+  - oas paired heavy and light chains
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file

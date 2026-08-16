@@ -1,0 +1,415 @@
+# Developability and specificity - 13 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: aggrescan3d2
+  name: Aggrescan3D 2.0
+  route: developability
+  year: 2019
+  venue: Nucleic Acids Research
+  venue_type: journal
+  paper:
+    title: 'Aggrescan3D (A3D) 2.0: prediction and engineering of protein solubility'
+    doi: 10.1093/nar/gkz321
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - aggregation
+  - solubility
+  - developability
+  - web_server
+  keywords:
+  - aggrescan3d
+  - structure-based aggregation propensity
+  - solubility engineering mode
+  - dynamic mode with flexibility
+  - aggregation-prone surface
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: ahmed_2021_physicochemical_profile
+  name: Physicochemical profile of marketed biotherapeutics
+  route: developability
+  year: 2021
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Intrinsic physicochemical profile of marketed antibody-based biotherapeutics
+    doi: 10.1073/pnas.2020577118
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - developability
+  - aggregation
+  - viscosity
+  - dataset
+  - no_code
+  keywords:
+  - marketed biotherapeutics
+  - physicochemical property distributions
+  - clinical stage reference set
+  - charge and hydrophobicity descriptors
+  - developability boundaries
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: bashour_biophysical
+  name: Biophysical cartography of antibody landscapes
+  route: developability
+  year: 2024
+  venue: Communications Biology
+  venue_type: journal
+  paper:
+    title: Biophysical cartography of the native and human-engineered antibody landscapes quantifies
+      the plasticity of antibody developability
+    doi: 10.1038/s42003-024-06561-3
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - developability
+  - repertoire_mining
+  keywords:
+  - developability parameter plasticity
+  - native versus engineered antibodies
+  - parameter redundancy and predictability
+  - biophysical cartography
+  - multi-parameter developability optimisation
+  - therapeutic mab landscape
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: camsol
+  name: CamSol
+  route: developability
+  year: 2015
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: The CamSol Method of Rational Design of Protein Mutants with Enhanced Solubility
+    doi: 10.1016/j.jmb.2014.09.026
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - solubility
+  - aggregation
+  - developability
+  - web_server
+  keywords:
+  - camsol
+  - intrinsic solubility profile
+  - rational solubility mutations
+  - sequence-based scoring
+  - structurally corrected score
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: harvey_et_al_2022
+  name: Harvey et al. 2022
+  route: developability
+  year: 2022
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: An in silico method to assess antibody fragment polyreactivity
+    doi: 10.1038/s41467-022-35276-4
+    biorxiv: 2022.01.12.476085
+  code:
+    status: partial
+    url: https://github.com/debbiemarkslab/nanobody-polyreactivity
+    license: MIT
+    license_url: https://github.com/debbiemarkslab/nanobody-polyreactivity/blob/HEAD/LICENSE.md
+  tags:
+  - nanobody_vhh
+  - polyreactivity
+  - developability
+  - high_throughput_screening
+  - next_generation_sequencing
+  - classification
+  - open_source
+  keywords:
+  - nanobody polyreactivity
+  - facs sorting
+  - sequence based classifier
+  - marks lab
+  - synthetic library
+  - one-hot and lstm models
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: jain_et_al_2017_pnas
+  name: Jain et al. 2017 PNAS
+  route: developability
+  year: 2017
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Biophysical properties of the clinical-stage antibody landscape
+    doi: 10.1073/pnas.1616408114
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - developability
+  - dataset
+  - aggregation
+  - specificity
+  - expression
+  - no_code
+  keywords:
+  - jain 2017
+  - clinical-stage antibody panel
+  - 137 antibodies
+  - twelve biophysical assays
+  - ac-sins
+  - psr
+  - bvp elisa
+  - hic
+  - adimab
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: makowski_2023_interpretable_ml
+  name: Interpretable ML for self-association and nonspecific binding
+  route: developability
+  year: 2023
+  venue: Nature Biomedical Engineering
+  venue_type: journal
+  paper:
+    title: Optimization of therapeutic antibodies for reduced self-association and non-specific
+      binding via interpretable machine learning
+    doi: 10.1038/s41551-023-01074-6
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - classification
+  - interpretability
+  - specificity
+  - polyreactivity
+  - viscosity
+  keywords:
+  - interpretable machine-learning classifiers
+  - reduced self-association
+  - reduced non-specific binding
+  - affinity retained during optimisation
+  - three interaction types balanced
+  - concentrated formulation stability
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: park_izadi_surface
+  name: Molecular surface descriptors for developability
+  route: developability
+  year: 2024
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: 'Molecular surface descriptors to predict antibody developability: sensitivity to parameters,
+      structure models, and conformational sampling'
+    doi: 10.1080/19420862.2024.2362788
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - developability
+  - surface_representation
+  - homology_modelling
+  keywords:
+  - molecular surface descriptors
+  - sensitivity to model parameters
+  - predicted structure model quality
+  - conformational sampling effect
+  - in silico developability screening
+  - material-free early screening
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: pross
+  name: PROSS
+  route: developability
+  year: 2016
+  venue: Molecular Cell
+  venue_type: journal
+  paper:
+    title: Automated Structure- and Sequence-Based Design of Proteins for High Bacterial Expression
+      and Stability
+    doi: 10.1016/j.molcel.2016.06.012
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - msa_conditioning
+  - expression
+  - stability
+  - web_server
+  keywords:
+  - phylogenetic sequence profile filtering
+  - rosetta design of surface mutations
+  - core packing and backbone rigidity
+  - acetylcholinesterase variant with 51 mutations
+  - 2000-fold expression improvement
+  - heterologous overexpression rescue
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: sakhnini_et_al_2025
+  name: Sakhnini et al. 2025
+  route: developability
+  year: 2026
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: Prediction of antibody non-specificity using protein language models and biophysical
+      parameters
+    doi: 10.1080/19420862.2026.2678000
+    biorxiv: 2025.04.28.650927
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - developability
+  - polyreactivity
+  - protein_language_model
+  - classification
+  - transfer_learning
+  keywords:
+  - polyreactivity prediction
+  - esm-1v embeddings
+  - logistic regression
+  - isoelectric point
+  - h-cdr3 contribution
+  - ten-fold cross validation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: therapeutic_antibody_profiler
+  name: Therapeutic Antibody Profiler
+  route: developability
+  year: 2019
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Five computational developability guidelines for therapeutic antibody profiling
+    doi: 10.1073/pnas.1810576116
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - developability
+  - aggregation
+  - benchmark
+  - web_server
+  keywords:
+  - therapeutic antibody profiler
+  - tap
+  - cdr length and patch metrics
+  - clinical stage antibody reference ranges
+  - surface hydrophobic patch
+  - five developability guidelines
+  - clinical-stage reference distributions
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: therapeutic_nanobody_profiler
+  name: Therapeutic Nanobody Profiler
+  route: developability
+  year: 2026
+  venue: Communications Biology
+  venue_type: journal
+  paper:
+    title: Characterising nanobody developability to improve therapeutic design using the Therapeutic
+      Nanobody Profiler
+    doi: 10.1038/s42003-026-09594-y
+    biorxiv: 2025.08.11.669635
+  code:
+    status: open
+    url: https://github.com/oxpig/TNP
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/TNP/blob/HEAD/LICENCE
+  tags:
+  - nanobody_vhh
+  - developability
+  - homology_modelling
+  - aggregation
+  - web_server
+  - open_source
+  keywords:
+  - therapeutic nanobody profiler
+  - nanobody developability guidelines
+  - total cdr length
+  - cdr3 length and compactness
+  - patches of surface hydrophobicity
+  - patches of positive and negative charge
+  - nanobodybuilder2 structural models
+  - clinical-stage nanobody reference set
+  - amber and red flag thresholds
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: yu_et_al_2024
+  name: Yu et al. 2024
+  route: developability
+  year: 2024
+  venue: Antibody Therapeutics
+  venue_type: journal
+  paper:
+    title: Protein language models enable prediction of polyreactivity of monospecific, bispecific,
+      and heavy-chain-only antibodies
+    doi: 10.1093/abt/tbae012
+    biorxiv: 2023.11.06.565888
+  code:
+    status: none
+    license: null
+  tags:
+  - nanobody_vhh
+  - antibody
+  - developability
+  - supervised_regression
+  - protein_language_model
+  - no_code
+  keywords:
+  - single domain antibody developability
+  - esm2 embeddings
+  - g4s linker representation
+  - location matrix
+  - abbvie
+  - auc comparison
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found

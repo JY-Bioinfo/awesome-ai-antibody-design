@@ -1,0 +1,653 @@
+# Structure prediction and complex modelling - 20 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abangle
+  name: ABangle
+  route: folding
+  year: 2013
+  venue: Protein Engineering Design and Selection
+  venue_type: journal
+  paper:
+    title: 'ABangle: characterising the VH-VL orientation in antibodies'
+    doi: 10.1093/protein/gzt020
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - software_tool
+  - web_server
+  - dataset
+  keywords:
+  - vh vl orientation characterisation
+  - five interdomain angles and one distance
+  - hl hc1 lc1 hc2 lc2 angles
+  - absolute rather than relative measures
+  - comparison against known antibody structures
+  - binding site geometry analysis
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: ablooper
+  name: ABlooper
+  route: folding
+  year: 2022
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'ABlooper: fast accurate antibody CDR loop structure prediction with accuracy estimation'
+    doi: 10.1093/bioinformatics/btac016
+  code:
+    status: open
+    url: https://github.com/oxpig/ABlooper
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/ABlooper/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - equivariant_network
+  - uncertainty_quantification
+  - cdr_loop_modelling
+  - structure_prediction
+  - open_source
+  keywords:
+  - ablooper
+  - equivariant graph network
+  - cdr loop ensemble
+  - accuracy estimation from disagreement
+  - fast loop prediction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: abodybuilder3
+  name: ABodyBuilder3
+  route: folding
+  year: 2024
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'ABodyBuilder3: improved and scalable antibody structure predictions'
+    doi: 10.1093/bioinformatics/btae576
+  code:
+    status: open
+    url: https://github.com/Exscientia/abodybuilder3
+    license: Apache-2.0
+    license_url: https://github.com/Exscientia/abodybuilder3/blob/HEAD/LICENSE.txt
+  tags:
+  - antibody
+  - nanobody_vhh
+  - structure_prediction
+  - cdr_loop_modelling
+  - uncertainty_quantification
+  - open_source
+  - weights_available
+  keywords:
+  - abodybuilder3
+  - structure module retraining
+  - openmm refinement of predictions
+  - predicted local distance error
+  - cdr h3 accuracy
+  - language model embeddings as input
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: alphafold2
+  name: AlphaFold2
+  route: folding
+  year: 2021
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: Highly accurate protein structure prediction with AlphaFold
+    doi: 10.1038/s41586-021-03819-2
+  code:
+    status: open
+    url: https://github.com/google-deepmind/alphafold
+    license: Apache-2.0
+    license_url: https://github.com/google-deepmind/alphafold/blob/HEAD/LICENSE
+  lineage_children:
+  - af2_msa_subsampling
+  - alphaflow
+  tags:
+  - general_protein
+  - transformer
+  - msa_conditioning
+  - structure_prediction
+  - open_source
+  - weights_available
+  keywords:
+  - alphafold2
+  - evoformer
+  - invariant point attention
+  - casp14
+  - plddt
+  - recycling
+  - template features
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: alphafold3
+  name: AlphaFold3
+  route: folding
+  year: 2024
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: Accurate structure prediction of biomolecular interactions with AlphaFold 3
+    doi: 10.1038/s41586-024-07487-w
+  code:
+    status: open
+    url: https://github.com/google-deepmind/alphafold3
+    license: Apache-2.0
+    license_url: https://github.com/google-deepmind/alphafold3/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - antibody
+  - antigen
+  - diffusion_model
+  - complex_prediction
+  - structure_prediction
+  - academic_only
+  - weights_available
+  keywords:
+  - alphafold3
+  - diffusion module
+  - pairformer
+  - protein ligand nucleic acid complexes
+  - antibody antigen accuracy
+  - ptm iptm
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: alphafold_multimer
+  name: AlphaFold-Multimer
+  route: folding
+  year: 2021
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Protein complex prediction with AlphaFold-Multimer
+    doi: 10.1101/2021.10.04.463034
+    biorxiv: 2021.10.04.463034
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - msa_conditioning
+  - transformer
+  - complex_prediction
+  - weights_available
+  keywords:
+  - alphafold-multimer
+  - multi-chain input
+  - interface pae and iptm
+  - complex prediction accuracy
+  - heteromer benchmark
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: boltz_1
+  name: Boltz-1
+  route: folding
+  year: 2024
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Boltz-1 Democratizing Biomolecular Interaction Modeling
+    doi: 10.1101/2024.11.19.624167
+    biorxiv: 2024.11.19.624167
+  code:
+    status: open
+    url: https://github.com/jwohlwend/boltz
+    license: MIT
+    license_url: https://github.com/jwohlwend/boltz/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - diffusion_model
+  - complex_prediction
+  - structure_prediction
+  - open_source
+  - weights_available
+  keywords:
+  - boltz-1
+  - open alphafold3 reproduction
+  - mit licensed weights
+  - confidence prediction
+  - msa pairing
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: chai_1
+  name: Chai-1
+  route: folding
+  year: 2024
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'Chai-1: Decoding the molecular interactions of life'
+    doi: 10.1101/2024.10.10.615955
+    biorxiv: 2024.10.10.615955
+  code:
+    status: partial
+    url: https://github.com/chaidiscovery/chai-lab
+    license: Apache-2.0
+    license_url: https://github.com/chaidiscovery/chai-lab/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - antibody
+  - antigen
+  - diffusion_model
+  - complex_prediction
+  - structure_prediction
+  - weights_available
+  keywords:
+  - chai-1
+  - restraint conditioning
+  - epitope constraints
+  - dockq
+  - torchscript release
+  - single sequence mode
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: chothia_canonical_structures
+  name: Chothia canonical structures
+  route: folding
+  year: 1987
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: Canonical structures for the hypervariable regions of immunoglobulins
+    doi: 10.1016/0022-2836(87)90412-8
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - cdr_loop_modelling
+  - loop_modelling
+  - homology_modelling
+  - sequence_numbering
+  - no_code
+  keywords:
+  - canonical hypervariable loop structures
+  - key residues fixing main-chain conformation
+  - hypervariable region conformations
+  - immunoglobulin loop classification
+  - fab and vl fragment structures
+  - packing and hydrogen bonding constraints
+  - sequence to conformation relationship
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: deepaaassembly
+  name: DeepAAAssembly
+  route: folding
+  year: 2025
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: High-accuracy structure modeling for antibody-antigen complexes
+    doi: 10.1101/2025.11.03.686275
+    biorxiv: 2025.11.03.686275
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - complex_prediction
+  - structure_prediction
+  - docking
+  - ensemble_prediction
+  keywords:
+  - antibody antigen complex modelling
+  - epitope conditioned assembly
+  - recycled sampling of poses
+  - interface accuracy dockq
+  - structure prediction pipeline
+  - blind complex modelling
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: deepab
+  name: DeepAb
+  route: folding
+  year: 2022
+  venue: Patterns
+  venue_type: journal
+  paper:
+    title: Antibody structure prediction using interpretable deep learning
+    doi: 10.1016/j.patter.2021.100406
+  code:
+    status: open
+    url: https://github.com/RosettaCommons/DeepAb
+    license: null
+    license_url: https://github.com/RosettaCommons/DeepAb/blob/HEAD/LICENSE.md
+  lineage_children:
+  - deepscab
+  tags:
+  - antibody
+  - transformer
+  - interpretability
+  - structure_prediction
+  - cdr_loop_modelling
+  - open_source
+  keywords:
+  - deepab
+  - interpretable deep learning
+  - inter-residue geometry prediction
+  - rosetta realisation
+  - cdr h3 loop accuracy
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: deepscab
+  name: DeepSCAb
+  route: folding
+  year: 2022
+  venue: PLOS ONE
+  venue_type: journal
+  paper:
+    title: Simultaneous prediction of antibody backbone and side-chain conformations with deep
+      learning
+    doi: 10.1371/journal.pone.0258173
+  code:
+    status: open
+    url: https://github.com/Graylab/DeepSCAb
+    license: null
+  tags:
+  - antibody
+  - side_chain_packing
+  - structure_prediction
+  - cdr_loop_modelling
+  - interpretability
+  - open_source
+  keywords:
+  - deepscab
+  - interresidue geometry prediction
+  - backbone and side chain together
+  - chi angle prediction
+  - attention over sequence
+  - rosetta realisation of constraints
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: equifold
+  name: EquiFold
+  route: folding
+  year: 2022
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'EquiFold: Protein Structure Prediction with a Novel Coarse-Grained Structure Representation'
+    doi: 10.1101/2022.10.07.511322
+    biorxiv: 2022.10.07.511322
+  code:
+    status: open
+    url: https://github.com/Genentech/equifold
+    license: Apache-2.0
+    license_url: https://github.com/Genentech/equifold/blob/HEAD/LICENSE.md
+  tags:
+  - antibody
+  - miniprotein_binder
+  - structure_prediction
+  - equivariant_network
+  - coarse_grained
+  - open_source
+  keywords:
+  - coarse grained rigid group representation
+  - se(3) equivariant iterative refinement
+  - antibody fv structure prediction
+  - de novo designed miniprotein set
+  - no multiple sequence alignment input
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: h3_opt
+  name: H3-OPT
+  route: folding
+  year: 2024
+  venue: eLife
+  venue_type: journal
+  paper:
+    title: Accurate prediction of CDR-H3 loop structures of antibodies with deep learning
+    doi: 10.7554/elife.91512
+  code:
+    status: open
+    url: https://github.com/chdcg/H3-OPT
+    license: MIT
+    license_url: https://github.com/chdcg/H3-OPT/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - nanobody_vhh
+  - cdr_loop_modelling
+  - loop_modelling
+  - transfer_learning
+  - open_source
+  keywords:
+  - h3-opt
+  - cdr h3 refinement
+  - alphafold2 initial model
+  - esm-2 embeddings
+  - abrsa
+  - loop grafting
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: igfold
+  name: IgFold
+  route: folding
+  year: 2023
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Fast, accurate antibody structure prediction from deep learning on massive set of natural
+      antibodies
+    doi: 10.1038/s41467-023-38063-x
+  code:
+    status: open
+    url: https://github.com/Graylab/IgFold
+    license: Custom-Academic-NonCommercial
+    license_url: https://github.com/Graylab/IgFold/blob/HEAD/LICENSE.md
+    noncommercial_restriction: true
+  tags:
+  - antibody
+  - nanobody_vhh
+  - structure_prediction
+  - cdr_loop_modelling
+  - protein_language_model
+  - academic_only
+  - weights_available
+  keywords:
+  - igfold
+  - antiberty embeddings
+  - invariant point attention
+  - cdr h3 rmsd
+  - pyrosetta refinement
+  - graylab
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: immunebuilder_abodybuilder2
+  name: ImmuneBuilder / ABodyBuilder2
+  route: folding
+  year: 2023
+  venue: Communications Biology
+  venue_type: journal
+  paper:
+    title: 'ImmuneBuilder: Deep-Learning models for predicting the structures of immune proteins'
+    doi: 10.1038/s42003-023-04927-7
+    biorxiv: 2022.11.04.514231
+  code:
+    status: open
+    url: https://github.com/oxpig/ImmuneBuilder
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/ImmuneBuilder/blob/HEAD/LICENSE
+  weights:
+    status: open
+    url: https://doi.org/10.5281/zenodo.7258553
+  tags:
+  - antibody
+  - nanobody_vhh
+  - tcr
+  - structure_prediction
+  - cdr_loop_modelling
+  - open_source
+  - weights_available
+  keywords:
+  - immunebuilder
+  - abodybuilder2
+  - nanobodybuilder2
+  - tcrbuilder2
+  - openmm refinement
+  - cdr h3 rmsd
+  - ensemble of five models
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: openfold
+  name: OpenFold
+  route: folding
+  year: 2024
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: 'OpenFold: retraining AlphaFold2 yields new insights into its learning mechanisms and
+      capacity for generalization'
+    doi: 10.1038/s41592-024-02272-z
+  code:
+    status: open
+    url: https://github.com/aqlaboratory/openfold
+    license: Apache-2.0
+    license_url: https://github.com/aqlaboratory/openfold/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - msa_conditioning
+  - transformer
+  - structure_prediction
+  - open_source
+  - weights_available
+  keywords:
+  - openfold
+  - alphafold2 retraining
+  - trainable reimplementation
+  - elision of msa
+  - generalisation experiments
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: pyigclassify
+  name: PyIgClassify
+  route: folding
+  year: 2015
+  venue: Nucleic Acids Research
+  venue_type: journal
+  paper:
+    title: 'PyIgClassify: a database of antibody CDR structural classifications'
+    doi: 10.1093/nar/gku1106
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - cdr_loop_modelling
+  - dataset
+  keywords:
+  - cdr conformational clustering
+  - systematic cluster nomenclature
+  - cluster labels such as l1-11-1
+  - pdb-derived antibody structures
+  - support for structure prediction and design
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: rosettafold
+  name: RoseTTAFold
+  route: folding
+  year: 2021
+  venue: Science
+  venue_type: journal
+  paper:
+    title: Accurate prediction of protein structures and interactions using a three-track neural
+      network
+    doi: 10.1126/science.abj8754
+  code:
+    status: open
+    url: https://github.com/RosettaCommons/RoseTTAFold
+    license: MIT
+    license_url: https://github.com/RosettaCommons/RoseTTAFold/blob/HEAD/LICENSE
+  lineage_children:
+  - rfdiffusion
+  tags:
+  - general_protein
+  - structure_prediction
+  - complex_prediction
+  - equivariant_network
+  - msa_conditioning
+  - open_source
+  - weights_available
+  keywords:
+  - three track network
+  - sequence pair and coordinate tracks
+  - se(3) equivariant coordinate track
+  - end to end coordinate prediction
+  - protein complex modelling from paired msas
+  - network fine tuned into a denoiser
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: scalop
+  name: SCALOP
+  route: folding
+  year: 2019
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'SCALOP: sequence-based antibody canonical loop structure annotation'
+    doi: 10.1093/bioinformatics/bty877
+  code:
+    status: open
+    url: https://github.com/oxpig/SCALOP
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/SCALOP/blob/HEAD/LICENCE
+  tags:
+  - antibody
+  - cdr_loop_modelling
+  - next_generation_sequencing
+  - open_source
+  keywords:
+  - sequence-based canonical form prediction
+  - cdr canonical class annotation
+  - repertoire scale annotation
+  - rapid predictor for sequencing data
+  - binding site shape approximation
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file

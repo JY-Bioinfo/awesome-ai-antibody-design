@@ -1,0 +1,175 @@
+# Data resources: developability - 5 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: boughter_2020_polyreactivity
+  name: Boughter et al. 2020 antibody polyreactivity set
+  url: https://github.com/ctboughter/AIMS
+  content_type:
+  - specificity
+  - sequence
+  scale: over 1,000 polyreactive and non-polyreactive antibody sequences compiled from the authors'
+    own and previously published studies
+  paired: true
+  access: open
+  license: CC-BY-4.0
+  license_url: http://creativecommons.org/licenses/by/4.0/
+  license_quote: Crossref metadata for 10.7554/eLife.61393 states license URL http://creativecommons.org/licenses/by/4.0/.
+  license_verified_on: '2026-08-13'
+  bulk_download: true
+  key_papers:
+  - 10.7554/eLife.61393
+  related_methods:
+  - sakhnini_et_al_2025
+  tags:
+  - antibody
+  - polyreactivity
+  - specificity
+  - dataset
+  keywords:
+  - boughter 2020
+  - polyreactive antibody sequences
+  - elisa flags
+  - aims analysis
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: publisher_page
+- id: flab
+  name: FLAb
+  aliases:
+  - Fitness Landscapes for Antibodies
+  url: https://github.com/Graylab/FLAb
+  content_type:
+  - developability
+  - affinity
+  - expression
+  - specificity
+  scale: '241 datasets and over 3 million assay measurements in six property categories: aggregation,
+    binding, expression, immunogenicity, pharmacokinetics, polyreactivity, thermostability'
+  paired: true
+  access: open
+  license: null
+  bulk_download: true
+  key_papers:
+  - 10.64898/2025.12.27.696706
+  related_methods:
+  - mint
+  tags:
+  - antibody
+  - developability
+  - aggregation
+  - expression
+  - thermostability
+  - polyreactivity
+  - dataset
+  keywords:
+  - flab
+  - fitness landscapes for antibodies
+  - aggregated assay datasets
+  - six property categories
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: harvey_2022_nanobody_facs
+  name: Harvey et al. 2022 nanobody polyreactivity FACS data
+  url: https://github.com/debbiemarkslab/nanobody-polyreactivity
+  content_type:
+  - specificity
+  - sequence
+  scale: over 140,000 nanobody clones assayed by poly-specificity reagent (PSR) sorting
+  paired: false
+  access: open
+  license: MIT
+  license_url: https://github.com/debbiemarkslab/nanobody-polyreactivity/blob/main/LICENSE.md
+  license_quote: MIT License Copyright (c) 2022 Debora Marks Lab Permission is hereby granted,
+    free of charge, to any person obtaining a copy of this software and associated documentation
+    files (the "Software"), to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or s
+  license_verified_on: '2026-08-13'
+  bulk_download: true
+  key_papers:
+  - 10.1038/s41467-022-35276-4
+  related_methods:
+  - harvey_et_al_2022
+  - sakhnini_et_al_2025
+  tags:
+  - nanobody_vhh
+  - polyreactivity
+  - high_throughput_screening
+  - dataset
+  keywords:
+  - harvey 2022
+  - nanobody polyreactivity
+  - psr sorting
+  - facs readout
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: jain_2017_assays
+  name: Jain et al. 2017 clinical-stage antibody biophysical panel
+  url: https://www.pnas.org/doi/10.1073/pnas.1616408114
+  content_type:
+  - developability
+  - sequence
+  - clinical
+  scale: 137 clinical-stage antibodies (48 approved at time of publication) measured across 12
+    biophysical assays
+  paired: true
+  access: open
+  license: null
+  bulk_download: true
+  key_papers:
+  - 10.1073/pnas.1616408114
+  related_methods:
+  - jain_et_al_2017_pnas
+  - sakhnini_et_al_2025
+  - yu_et_al_2024
+  tags:
+  - antibody
+  - developability
+  - aggregation
+  - polyreactivity
+  - dataset
+  keywords:
+  - jain 2017
+  - clinical-stage antibody panel
+  - twelve biophysical assays
+  - developability flags
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: shehata_2019_specificity
+  name: Shehata et al. 2019 affinity maturation and specificity set
+  url: https://doi.org/10.1016/j.celrep.2019.08.056
+  content_type:
+  - specificity
+  - sequence
+  paired: true
+  access: open
+  license: null
+  key_papers:
+  - 10.1016/j.celrep.2019.08.056
+  related_methods:
+  - sakhnini_et_al_2025
+  tags:
+  - antibody
+  - polyreactivity
+  - specificity
+  - dataset
+  keywords:
+  - shehata 2019
+  - polyreactivity test set
+  - affinity maturation panel
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found

@@ -1,0 +1,257 @@
+# Technical routes for antibody engineering.
+#
+# A route answers "which technical lineage does this work belong to", not
+# "how good is it". Routes are mutually exclusive: every entry has exactly one.
+# Cross-cutting attributes (nanobody/VHH, benchmark, review, closed-loop data)
+# are expressed as tags in schemas/keywords.yaml, not as routes.
+#
+# kind:
+#   algorithm - the representation/architecture layer other routes build on
+#   physics   - force-field, sampling and classical structure-based methods
+#   application - a design or assessment task in an antibody programme
+#
+# Route ids are stable. Renaming a route is a breaking change: it renames a
+# data file, every entry's `route` value, and every published site anchor.
+#
+# A route holds a technical lineage, so it also holds the originating work that
+# lineage descends from. An entry whose subject matter is not protein at all is
+# admitted only under rule 2 of docs/scope.md and must name its descendants in
+# `lineage_children`.
+
+# Roadmap stages group the routes into the order a project meets them. A stage is a
+# property of the route, never of the individual entry, so a new entry inherits its
+# stage from its route and site/roadmap.json needs no hand editing.
+stages:
+  - id: foundational_representations
+    title: Foundational representations
+    order: 1
+  - id: sequence_pretraining
+    title: Sequence pretraining
+    order: 2
+  - id: structure_and_ensembles
+    title: Structure and ensembles
+    order: 3
+  - id: physics_and_sampling
+    title: Physics and sampling
+    order: 4
+  - id: design_and_interface
+    title: Design and interface
+    order: 5
+  - id: developability_and_translation
+    title: Developability and translation
+    order: 6
+  - id: evaluation
+    title: Evaluation
+    order: 7
+
+# Data resources are filed by group, one group per data/databases/<id>.yaml file. A group
+# answers "what kind of measurement or corpus is this", never "how good is it". The list is
+# closed: tools/build.py fails when a data file has no declared group, or a declared group has
+# no file, so adding a group is a deliberate edit here rather than a side effect of a new file.
+database_groups:
+  - id: affinity_ddg
+    title: Affinity and ddG measurements
+  - id: antibody_sequence
+    title: Antibody and nanobody sequences
+  - id: antibody_structure
+    title: Antibody structures
+  - id: benchmark_splits
+    title: Benchmarks and evaluation splits
+  - id: cryoem
+    title: Cryo-EM maps and image archives
+  - id: developability
+    title: Developability and specificity assays
+  - id: epitope_immune
+    title: Epitopes and immune annotation
+  - id: plm_corpora
+    title: Sequence corpora for pretraining
+  - id: protein_general
+    title: General protein sequences and structures
+  - id: simulation_qm
+    title: Simulation and quantum reference data
+  - id: tcr_immune
+    title: T-cell receptor specificity
+
+# Reading groups follow the same closed-list rule, one group per data/reading/<id>.yaml file.
+reading_groups:
+  - id: books
+    title: Books and chapters
+  - id: courses
+    title: Courses and lecture series
+  - id: reviews
+    title: Reviews
+
+routes:
+  - id: geometric_dl
+    title: Geometric and equivariant deep learning
+    kind: algorithm
+    stage: foundational_representations
+    file: data/methods/geometric_dl.yaml
+    scope: >-
+      Equivariant and invariant network architectures over 3D molecular
+      structure: irreducible-representation and tensor features, vector
+      channels, message passing on residue or atom graphs, molecular-surface
+      encoders, and the inverse-folding decoders built on them. Included when
+      the contribution is the representation or architecture itself rather than
+      an antibody-specific application.
+
+  - id: plm
+    title: Protein and antibody language models
+    kind: algorithm
+    stage: sequence_pretraining
+    file: data/methods/plm.yaml
+    scope: >-
+      Sequence models trained by self-supervision on protein or immunoglobulin
+      repertoires, including structure-aware token vocabularies, family/MSA
+      conditioning and zero-shot variant-effect scoring.
+
+  - id: diffusion_flow
+    title: Diffusion and flow-matching generative models
+    kind: algorithm
+    stage: foundational_representations
+    file: data/methods/diffusion_flow.yaml
+    scope: >-
+      Denoising diffusion, score-based, discrete-state and flow-matching
+      generative frameworks, and the protein backbone and sequence-structure
+      generators built directly on them. Antibody-specific applications of
+      these frameworks live in generative_design and carry the matching
+      technique tag.
+
+  - id: folding
+    title: Structure prediction and complex modelling
+    kind: algorithm
+    stage: structure_and_ensembles
+    file: data/methods/folding.yaml
+    scope: >-
+      Single-chain and complex structure prediction, antibody-specific Fv and
+      CDR modelling, loop refinement, and benchmarks that measure
+      antibody-antigen complex accuracy.
+
+  - id: conformational_ensembles
+    title: Conformational ensembles and cryo-EM heterogeneity
+    kind: algorithm
+    stage: structure_and_ensembles
+    file: data/methods/conformational_ensembles.yaml
+    scope: >-
+      Generation of conformational distributions rather than single structures,
+      learned Boltzmann and equilibrium samplers, and continuous or discrete
+      heterogeneity analysis of cryo-EM single-particle data, including
+      antibody and CDR multi-state reconstruction.
+
+  - id: force_fields
+    title: Force fields and machine-learned potentials
+    kind: physics
+    stage: physics_and_sampling
+    file: data/methods/force_fields.yaml
+    scope: >-
+      Additive, polarisable and coarse-grained classical force fields, water
+      models, and machine-learned interatomic potentials trained on quantum
+      reference energies and forces, including all-atom machine-learning
+      dynamics of proteins.
+
+  - id: physics_cadd
+    title: Physics-based modelling and classical CADD
+    kind: physics
+    stage: physics_and_sampling
+    file: data/methods/physics_cadd.yaml
+    scope: >-
+      Energy functions, homology and template-based Fv modelling, side-chain
+      and loop optimisation, empirical and statistical-potential stability or
+      binding free-energy estimation, canonical-structure and numbering
+      conventions, continuum electrostatics, and rational structure-guided
+      mutagenesis that does not depend on a learned generative model.
+
+  - id: md_simulation
+    title: Molecular dynamics and free-energy simulation
+    kind: physics
+    stage: physics_and_sampling
+    file: data/methods/md_simulation.yaml
+    scope: >-
+      Explicit- and implicit-solvent dynamics of antibodies and their
+      complexes, enhanced sampling, CDR loop flexibility, interface water and
+      electrostatics, alchemical and end-point binding free-energy methods,
+      and simulation-derived developability descriptors.
+
+  - id: epitope_paratope
+    title: Epitope, paratope and docking
+    kind: application
+    stage: design_and_interface
+    file: data/methods/epitope_paratope.yaml
+    scope: >-
+      Prediction of antigen epitopes and antibody paratopes, antibody-antigen
+      docking and pose selection, interface scoring and quality measures,
+      epitope binning and cross-reactivity mapping.
+
+  - id: generative_design
+    title: De novo and generative design
+    kind: application
+    stage: design_and_interface
+    file: data/methods/generative_design.yaml
+    scope: >-
+      Generation of new CDR loops, Fv sequences, nanobodies or general binders
+      conditioned on a target or an epitope: diffusion, flow matching,
+      autoregressive decoding, hallucination and inverse folding.
+
+  - id: affinity_maturation
+    title: Affinity prediction and maturation
+    kind: application
+    stage: design_and_interface
+    file: data/methods/affinity_maturation.yaml
+    scope: >-
+      Prediction of binding affinity or affinity change on mutation, in silico
+      affinity maturation, mutation scanning and library ranking, and
+      large-scale measured affinity datasets used to train such models.
+
+  - id: developability
+    title: Developability and specificity
+    kind: application
+    stage: developability_and_translation
+    file: data/methods/developability.yaml
+    scope: >-
+      Prediction and measurement of aggregation, viscosity, solubility,
+      expression, thermostability, polyreactivity and non-specific binding,
+      including the clinical-stage assay panels used as ground truth and the
+      empirical surface and sequence descriptors fitted to them.
+
+  - id: humanization_immunogenicity
+    title: Humanization and immunogenicity
+    kind: application
+    stage: developability_and_translation
+    file: data/methods/humanization_immunogenicity.yaml
+    scope: >-
+      Humanization and germline-content engineering, humanness and naturalness
+      scoring, T-cell and B-cell epitope prediction, and anti-drug-antibody
+      risk assessment.
+
+  - id: library_repertoire
+    title: Library design and repertoire mining
+    kind: application
+    stage: design_and_interface
+    file: data/methods/library_repertoire.yaml
+    scope: >-
+      Design of display libraries, analysis of selection and enrichment
+      sequencing, immune-repertoire mining for antigen-specific lineages,
+      germline gene assignment and numbering, and patent or literature
+      sequence retrieval.
+
+  - id: closed_loop
+    title: Closed-loop and active learning
+    kind: application
+    stage: developability_and_translation
+    file: data/methods/closed_loop.yaml
+    scope: >-
+      Iterative design-build-test-learn campaigns: batch active learning,
+      Bayesian optimisation, uncertainty-aware acquisition, and reported
+      multi-round wet-lab feedback loops.
+
+  - id: benchmarks
+    title: Benchmarks, blind assessments and evaluation metrics
+    kind: application
+    stage: evaluation
+    file: data/methods/benchmarks.yaml
+    scope: >-
+      Datasets, splits, blind assessments and metrics whose contribution is the
+      evaluation protocol itself: leakage-controlled splits, community blind
+      assessments, task suites, and the measures used to score predictions. A
+      method that merely reports benchmark numbers stays in its own route and
+      carries the benchmark tag.

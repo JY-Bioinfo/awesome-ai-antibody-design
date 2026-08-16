@@ -1,0 +1,577 @@
+{
+ "methods": 336,
+ "software": 40,
+ "databases": 50,
+ "by_route": {
+  "geometric_dl": 14,
+  "plm": 47,
+  "diffusion_flow": 26,
+  "folding": 20,
+  "conformational_ensembles": 23,
+  "force_fields": 35,
+  "physics_cadd": 20,
+  "md_simulation": 14,
+  "epitope_paratope": 19,
+  "generative_design": 30,
+  "affinity_maturation": 26,
+  "developability": 13,
+  "humanization_immunogenicity": 9,
+  "library_repertoire": 15,
+  "closed_loop": 5,
+  "benchmarks": 20
+ },
+ "by_year": {
+  "1970": 1,
+  "1983": 1,
+  "1986": 1,
+  "1987": 1,
+  "1989": 1,
+  "1999": 1,
+  "2001": 1,
+  "2002": 2,
+  "2003": 1,
+  "2006": 1,
+  "2007": 3,
+  "2008": 2,
+  "2009": 2,
+  "2010": 4,
+  "2011": 3,
+  "2012": 2,
+  "2013": 5,
+  "2014": 5,
+  "2015": 7,
+  "2016": 7,
+  "2017": 7,
+  "2018": 13,
+  "2019": 14,
+  "2020": 20,
+  "2021": 33,
+  "2022": 38,
+  "2023": 52,
+  "2024": 50,
+  "2025": 38,
+  "2026": 20
+ },
+ "venue_type": {
+  "conference": 39,
+  "journal": 235,
+  "preprint": 61,
+  "workshop": 1
+ },
+ "code_status": {
+  "none": 35,
+  "open": 208,
+  "partial": 5,
+  "unknown": 88
+ },
+ "code_license": {
+  "AGPL-3.0": 1,
+  "Apache-2.0": 30,
+  "BSD-2-Clause": 2,
+  "BSD-3-Clause": 19,
+  "CC-BY-4.0": 2,
+  "CC-BY-NC-4.0": 5,
+  "CC-BY-NC-ND-4.0": 2,
+  "CC-BY-NC-SA-4.0": 2,
+  "Custom-Academic-NonCommercial": 5,
+  "GPL-3.0": 9,
+  "LGPL-2.1": 1,
+  "MIT": 97,
+  "None": 161
+ },
+ "noncommercial_methods": [
+  "abicl",
+  "aido_structuretokenizer",
+  "ankh",
+  "discotope3",
+  "dmasif",
+  "flow_matching_generative",
+  "foldflow",
+  "gap_soap",
+  "igfold",
+  "iglm",
+  "prosst",
+  "proteina",
+  "riemannian_flow_matching",
+  "xtrimopglm"
+ ],
+ "open_code_without_stated_license": [
+  "ab_ag_benchmark_critique_a",
+  "abegdiffuser",
+  "abepitope",
+  "ablef",
+  "aimnet2",
+  "antiberty",
+  "bepipred3",
+  "clean",
+  "confdiff",
+  "ddgun",
+  "ddpm",
+  "deepab",
+  "deepscab",
+  "dimenet",
+  "dualgpt_ab",
+  "e2gmm",
+  "evolvepro",
+  "flip",
+  "gemnet",
+  "low_n_protein_engineering",
+  "multi_cryogan",
+  "nanobert",
+  "ori",
+  "palm_h3",
+  "pecan",
+  "protdiff_smcdiff",
+  "proteinbert",
+  "proteinsgm",
+  "protgpt2",
+  "rectified_flow",
+  "resp_ai",
+  "sc_air_bert",
+  "se3_transformer",
+  "sema",
+  "stochastic_interpolants",
+  "unirep",
+  "walle_pp"
+ ],
+ "reading": 41,
+ "reading_type": {
+  "book": 2,
+  "course": 2,
+  "lecture_notes": 1,
+  "protocol_chapter": 3,
+  "review": 33
+ },
+ "reading_by_route": {
+  "geometric_dl": 5,
+  "plm": 9,
+  "diffusion_flow": 7,
+  "folding": 16,
+  "conformational_ensembles": 5,
+  "force_fields": 5,
+  "physics_cadd": 8,
+  "md_simulation": 8,
+  "epitope_paratope": 12,
+  "generative_design": 19,
+  "affinity_maturation": 10,
+  "developability": 16,
+  "humanization_immunogenicity": 6,
+  "library_repertoire": 8,
+  "closed_loop": 4,
+  "benchmarks": 8
+ },
+ "lineage_links": {
+  "asep_walle": [
+   "walle_pp"
+  ],
+  "boltzmann_generators": [
+   "timewarp"
+  ],
+  "cryodrgn": [
+   "opus_dsd"
+  ],
+  "zernike3d_landscapes": [
+   "hetsiren"
+  ],
+  "classifier_free_guidance": [
+   "property_guided_diffusion",
+   "proteina"
+  ],
+  "d3pm": [
+   "evodiff",
+   "multiflow"
+  ],
+  "ddim": [
+   "chroma",
+   "framediff"
+  ],
+  "ddpm": [
+   "ddim",
+   "guided_diffusion",
+   "d3pm",
+   "foldingdiff",
+   "rfdiffusion",
+   "diffab",
+   "dig"
+  ],
+  "diffusion_probabilistic_models": [
+   "ddpm"
+  ],
+  "flow_matching_generative": [
+   "frameflow",
+   "foldflow",
+   "multiflow",
+   "proteina",
+   "dyab",
+   "alphaflow"
+  ],
+  "framediff": [
+   "frameflow",
+   "igdiff",
+   "multiflow",
+   "confdiff"
+  ],
+  "frameflow": [
+   "multiflow"
+  ],
+  "genie": [
+   "genie2"
+  ],
+  "guided_diffusion": [
+   "chroma",
+   "property_guided_diffusion"
+  ],
+  "ncsn": [
+   "score_sde"
+  ],
+  "protdiff_smcdiff": [
+   "rfdiffusion",
+   "genie"
+  ],
+  "rectified_flow": [
+   "foldflow",
+   "proteina"
+  ],
+  "rfdiffusion": [
+   "rfantibody",
+   "germinal"
+  ],
+  "riemannian_flow_matching": [
+   "foldflow",
+   "frameflow"
+  ],
+  "score_sde": [
+   "framediff",
+   "protdiff_smcdiff",
+   "proteinsgm",
+   "str2str"
+  ],
+  "stochastic_interpolants": [
+   "foldflow"
+  ],
+  "alphafold2": [
+   "af2_msa_subsampling",
+   "alphaflow"
+  ],
+  "deepab": [
+   "deepscab"
+  ],
+  "rosettafold": [
+   "rfdiffusion"
+  ],
+  "ai2bmd": [
+   "visnet_pima"
+  ],
+  "ani1": [
+   "ani2x"
+  ],
+  "ani2x": [
+   "aimnet2"
+  ],
+  "behler_parrinello": [
+   "ani1",
+   "schnet",
+   "physnet"
+  ],
+  "dimenet": [
+   "gemnet"
+  ],
+  "equiformer": [
+   "equiformer_v2"
+  ],
+  "gap_soap": [
+   "mace"
+  ],
+  "mace": [
+   "mace_off23"
+  ],
+  "nequip": [
+   "allegro"
+  ],
+  "painn": [
+   "visnet",
+   "so3lr"
+  ],
+  "schnet": [
+   "painn",
+   "torchmd_et"
+  ],
+  "torchmd_et": [
+   "nnp_mm"
+  ],
+  "visnet": [
+   "ai2bmd",
+   "visnet_pima"
+  ],
+  "diffab": [
+   "property_guided_diffusion",
+   "fp_abdiff"
+  ],
+  "dymean": [
+   "dyab"
+  ],
+  "mean_antibody_design": [
+   "dymean"
+  ],
+  "refinegnn": [
+   "mean_antibody_design"
+  ],
+  "dmasif": [
+   "atomsurf"
+  ],
+  "egnn": [
+   "ablooper",
+   "abegdiffuser",
+   "paragraph",
+   "mean_antibody_design"
+  ],
+  "esm_if": [
+   "antifold"
+  ],
+  "gearnet": [
+   "gearbind"
+  ],
+  "gvp": [
+   "esm_if",
+   "lm_gvp",
+   "atomsurf"
+  ],
+  "masif": [
+   "dmasif"
+  ],
+  "mpnn_quantum_chemistry": [
+   "egnn",
+   "gearnet",
+   "physnet"
+  ],
+  "proteinmpnn": [
+   "abmpnn",
+   "rfantibody",
+   "bindcraft",
+   "rfdiffusion"
+  ],
+  "se3_transformer": [
+   "rosettafold",
+   "equiformer"
+  ],
+  "tensor_field_networks": [
+   "se3_transformer",
+   "nequip",
+   "mace"
+  ],
+  "ablang": [
+   "ablang2_germline_bias"
+  ],
+  "antiberta": [
+   "antiberta2"
+  ],
+  "antiberty": [
+   "igfold",
+   "walle_pp",
+   "calm"
+  ],
+  "deep_sequence": [
+   "eve"
+  ],
+  "esm_1b": [
+   "esm_1v",
+   "esm_2_esmfold",
+   "msa_transformer"
+  ],
+  "esm_1v": [
+   "proteinnpt"
+  ],
+  "esm_2_esmfold": [
+   "abmap",
+   "amplify",
+   "esm3",
+   "saprot"
+  ],
+  "msa_transformer": [
+   "proteinnpt"
+  ],
+  "progen": [
+   "progen2"
+  ],
+  "prottrans": [
+   "abmap",
+   "igbert_igt5",
+   "prostt5",
+   "lm_gvp"
+  ],
+  "tranception": [
+   "proteinnpt"
+  ],
+  "unirep": [
+   "low_n_protein_engineering"
+  ]
+ },
+ "software_access": {
+  "academic_free": 8,
+  "commercial": 4,
+  "open": 26,
+  "registration": 2
+ },
+ "software_category": {
+  "analysis": 5,
+  "cryoem": 3,
+  "ddg": 3,
+  "design_suite": 4,
+  "docking": 3,
+  "force_field": 1,
+  "md_engine": 4,
+  "ml_library": 6,
+  "modelling": 1,
+  "numbering": 2,
+  "visualisation": 1,
+  "workflow": 7
+ },
+ "data_access": {
+  "open": 49,
+  "registration": 1
+ },
+ "data_without_stated_license": [
+  "abbibench_data",
+  "abbind",
+  "abdb",
+  "absolut",
+  "abysis",
+  "aimd_chig",
+  "bfd",
+  "emdb",
+  "empiar",
+  "esm_atlas",
+  "flab",
+  "iedb",
+  "imgt_3dstructure_db",
+  "indi",
+  "jain_2017_assays",
+  "mcpas_tcr",
+  "md17_rmd17",
+  "mgnify",
+  "plabdab",
+  "proximate",
+  "qm9",
+  "sabdab_nano",
+  "shehata_2019_specificity",
+  "skempi2",
+  "therasabdab",
+  "vdjdb"
+ ],
+ "tag_counts": {
+  "academic_only": 22,
+  "active_learning": 8,
+  "affinity": 46,
+  "affinity_maturation": 16,
+  "aggregation": 12,
+  "antibody": 201,
+  "antigen": 51,
+  "autoregressive_generation": 11,
+  "autoregressive_language_model": 5,
+  "bayesian_optimisation": 4,
+  "benchmark": 48,
+  "book": 3,
+  "cdr_loop_modelling": 28,
+  "classification": 16,
+  "coarse_grained": 4,
+  "coarse_grained_force_field": 1,
+  "commercial": 6,
+  "complex_prediction": 25,
+  "conformational_ensemble": 35,
+  "contrastive_learning": 5,
+  "course": 2,
+  "cross_reactivity": 2,
+  "dataset": 70,
+  "ddg_prediction": 20,
+  "de_novo_design": 68,
+  "deep_mutational_scanning": 4,
+  "denoising_diffusion": 22,
+  "developability": 43,
+  "diffusion_model": 18,
+  "directed_evolution": 6,
+  "docking": 25,
+  "empirical_energy_function": 18,
+  "energy_and_force_prediction": 13,
+  "enhanced_sampling": 8,
+  "ensemble_prediction": 7,
+  "epitope_prediction": 28,
+  "epitope_targeted_design": 10,
+  "equilibrium_distribution": 4,
+  "equivariant_network": 42,
+  "expression": 3,
+  "flow_matching": 9,
+  "force_field": 17,
+  "free_energy_perturbation": 4,
+  "general_ml": 34,
+  "general_protein": 197,
+  "generative_adversarial_network": 2,
+  "graph_neural_network": 34,
+  "hallucination": 4,
+  "high_throughput_screening": 18,
+  "homology_modelling": 20,
+  "humanization": 11,
+  "humanness": 8,
+  "immunogenicity": 9,
+  "implicit_solvent": 4,
+  "in_context_learning": 2,
+  "interface_scoring": 16,
+  "interpretability": 8,
+  "inverse_folding": 11,
+  "latent_heterogeneity": 14,
+  "library_design": 8,
+  "loop_modelling": 9,
+  "machine_learning_potential": 36,
+  "map_reconstruction": 16,
+  "masked_language_modelling": 11,
+  "message_passing": 15,
+  "miniprotein_binder": 6,
+  "mmpbsa": 5,
+  "molecular_dynamics": 50,
+  "msa_conditioning": 17,
+  "multi_objective_optimisation": 9,
+  "nanobody_vhh": 25,
+  "next_generation_sequencing": 17,
+  "no_code": 33,
+  "normal_mode_analysis": 1,
+  "normalizing_flow": 3,
+  "numbering_scheme": 3,
+  "open_source": 219,
+  "paratope_prediction": 9,
+  "polarizable_force_field": 2,
+  "polyreactivity": 10,
+  "pretraining_corpus": 4,
+  "protein_language_model": 80,
+  "protocol": 6,
+  "quantum_reference_data": 11,
+  "registration": 3,
+  "repertoire_mining": 17,
+  "review": 37,
+  "rigid_body_sampling": 5,
+  "score_matching": 7,
+  "sequence_numbering": 13,
+  "side_chain_packing": 10,
+  "single_particle_reconstruction": 20,
+  "small_molecule": 27,
+  "software_tool": 48,
+  "solubility": 5,
+  "specificity": 21,
+  "stability": 12,
+  "statistical_potential": 3,
+  "steerable_equivariance": 4,
+  "stochastic_interpolant": 1,
+  "structure_prediction": 46,
+  "structure_token": 7,
+  "supervised_regression": 26,
+  "surface_representation": 8,
+  "tcr": 19,
+  "thermostability": 7,
+  "transfer_learning": 28,
+  "transformer": 39,
+  "uncertainty_quantification": 11,
+  "variational_autoencoder": 5,
+  "viscosity": 6,
+  "web_server": 33,
+  "weights_available": 49,
+  "zero_shot_scoring": 25
+ }
+}

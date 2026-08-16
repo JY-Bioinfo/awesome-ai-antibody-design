@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to add an entry
+    url: https://github.com/JY-Bioinfo/awesome-ai-antibody-design/blob/main/AGENTS.md
+    about: The full contract for adding an entry, for people and for automated contributors.
+  - name: What is in scope
+    url: https://github.com/JY-Bioinfo/awesome-ai-antibody-design/blob/main/docs/scope.md
+    about: The inclusion rule, and the list of entries already removed as out of scope.
+  - name: How every field was verified
+    url: https://github.com/JY-Bioinfo/awesome-ai-antibody-design/blob/main/docs/provenance.md
+    about: Read this before reporting that a licence field looks empty - an absent licence is recorded, not guessed.

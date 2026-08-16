@@ -1,0 +1,577 @@
+# Physics-based modelling and classical CADD - 20 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abodybuilder
+  name: ABodyBuilder
+  route: physics_cadd
+  year: 2016
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: 'ABodyBuilder: Automated antibody structure prediction with data-driven accuracy estimation'
+    doi: 10.1080/19420862.2016.1205773
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - loop_modelling
+  - structure_prediction
+  - uncertainty_quantification
+  - web_server
+  keywords:
+  - abodybuilder
+  - data-driven accuracy estimation
+  - framework template selection
+  - cdr canonical clusters
+  - sabpred
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: apbs
+  name: APBS
+  route: physics_cadd
+  year: 2018
+  venue: Protein Science
+  venue_type: journal
+  paper:
+    title: Improvements to the APBS biomolecular solvation software suite
+    doi: 10.1002/pro.3280
+  code:
+    status: open
+    url: https://github.com/Electrostatics/apbs
+    license: BSD-3-Clause
+    license_url: https://github.com/Electrostatics/apbs/blob/HEAD/LICENSE.md
+  tags:
+  - general_protein
+  - implicit_solvent
+  - software_tool
+  - open_source
+  keywords:
+  - adaptive poisson-boltzmann solver
+  - continuum electrostatics
+  - biomolecular solvation energies
+  - large biomolecular assemblages
+  - scalable numerical solvers
+  - electrostatic surface analysis
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: delphi
+  name: DelPhi
+  route: physics_cadd
+  year: 2012
+  venue: BMC Biophysics
+  venue_type: journal
+  paper:
+    title: 'DelPhi: a comprehensive suite for DelPhi software and associated resources'
+    doi: 10.1186/2046-1682-5-9
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - implicit_solvent
+  - software_tool
+  keywords:
+  - poisson-boltzmann solver suite
+  - electrostatic potential and energies
+  - irregular macromolecular shapes
+  - mobile ions and water treatment
+  - associated resources and utilities
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: foldx_ddg
+  name: FoldX
+  route: physics_cadd
+  year: 2002
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: 'Predicting Changes in the Stability of Proteins and Protein Complexes: A Study of
+      More Than 1000 Mutations'
+    doi: 10.1016/s0022-2836(02)00442-4
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - ddg_prediction
+  - stability
+  - thermostability
+  keywords:
+  - foldx
+  - empirical force field
+  - ddg of folding
+  - 1000 mutations benchmark
+  - van der waals and solvation terms
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: isab
+  name: IsAb
+  route: physics_cadd
+  year: 2021
+  venue: Briefings in Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'IsAb: a computational protocol for antibody design'
+    doi: 10.1093/bib/bbab143
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - docking
+  - molecular_dynamics
+  - protocol
+  keywords:
+  - antibody design computational protocol
+  - homology modelling of variable domains
+  - antibody antigen docking stage
+  - molecular dynamics refinement
+  - antigen structure flexibility handling
+  - step-by-step workflow guidance
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: kotai_antibody_builder
+  name: Kotai Antibody Builder
+  route: physics_cadd
+  year: 2014
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'Kotai Antibody Builder: automated high-resolution structural modeling of antibodies'
+    doi: 10.1093/bioinformatics/btu510
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - loop_modelling
+  - structure_prediction
+  - web_server
+  keywords:
+  - kotai antibody builder
+  - spanner loop modelling
+  - cdr h3 rules
+  - osaka pipeline
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: north_cdr_clusters
+  name: North CDR loop clustering
+  route: physics_cadd
+  year: 2011
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: A New Clustering of Antibody CDR Loop Conformations
+    doi: 10.1016/j.jmb.2010.10.030
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - loop_modelling
+  - cdr_loop_modelling
+  - sequence_numbering
+  - dataset
+  - no_code
+  keywords:
+  - north clusters
+  - cdr loop conformational clustering
+  - affine dihedral clustering
+  - pyigclassify precursor
+  - loop length classes
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: optmaven2
+  name: OptMAVEn-2.0
+  route: physics_cadd
+  year: 2018
+  venue: Antibodies
+  venue_type: journal
+  paper:
+    title: 'OptMAVEn-2.0: De novo Design of Variable Antibody Regions against Targeted Antigen
+      Epitopes'
+    doi: 10.3390/antib7030023
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - empirical_energy_function
+  - side_chain_packing
+  - de_novo_design
+  - epitope_targeted_design
+  keywords:
+  - optmaven
+  - mixed integer optimisation
+  - modular v-region parts
+  - epitope-specific design
+  - antigen positioning
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: osprey3
+  name: OSPREY 3.0
+  route: physics_cadd
+  year: 2018
+  venue: Journal of Computational Chemistry
+  venue_type: journal
+  paper:
+    title: 'OSPREY 3.0: Open-source protein redesign for you, with powerful new features'
+    doi: 10.1002/jcc.25522
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - side_chain_packing
+  - de_novo_design
+  - affinity
+  keywords:
+  - osprey
+  - provable design algorithms
+  - k* binding constant
+  - dead-end elimination
+  - continuous flexibility
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: pdb2pqr
+  name: PDB2PQR
+  route: physics_cadd
+  year: 2007
+  venue: Nucleic Acids Research
+  venue_type: journal
+  paper:
+    title: 'PDB2PQR: expanding and upgrading automated preparation of biomolecular structures
+      for molecular simulations'
+    doi: 10.1093/nar/gkm276
+  code:
+    status: open
+    url: https://github.com/Electrostatics/pdb2pqr
+    license: BSD-2-Clause
+    license_url: https://github.com/Electrostatics/pdb2pqr/blob/HEAD/LICENSE.md
+  tags:
+  - general_protein
+  - implicit_solvent
+  - software_tool
+  - web_server
+  - open_source
+  keywords:
+  - pdb to pqr structure preparation
+  - charge and radius parameter assignment
+  - protonation state assignment
+  - propka pka estimation integration
+  - standalone command line support
+  - inputs for poisson boltzmann calculations
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: pigs
+  name: PIGS
+  route: physics_cadd
+  year: 2008
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'PIGS: automatic prediction of antibody structures'
+    doi: 10.1093/bioinformatics/btn341
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - structure_prediction
+  - web_server
+  keywords:
+  - pigs
+  - prediction of immunoglobulin structure
+  - canonical structures
+  - framework and cdr templates
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: propka3
+  name: PROPKA3
+  route: physics_cadd
+  year: 2011
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: 'PROPKA3: Consistent Treatment of Internal and Surface Residues in Empirical pKaPredictions'
+    doi: 10.1021/ct100578z
+  code:
+    status: open
+    url: https://github.com/jensengroup/propka
+    license: LGPL-2.1
+    license_url: https://github.com/jensengroup/propka/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - software_tool
+  - open_source
+  keywords:
+  - empirical pka prediction
+  - desolvation and dielectric response terms
+  - internal and surface residue interpolation
+  - consistent treatment of buried residues
+  - asp and glu validation set
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: pyrosetta
+  name: PyRosetta
+  route: physics_cadd
+  year: 2010
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'PyRosetta: a script-based interface for implementing molecular modeling algorithms
+      using Rosetta'
+    doi: 10.1093/bioinformatics/btq007
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - side_chain_packing
+  - software_tool
+  keywords:
+  - pyrosetta
+  - python bindings
+  - rosetta protocol scripting
+  - pose object
+  - movers and score functions
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: rosetta_antibody_design
+  name: RosettaAntibodyDesign
+  route: physics_cadd
+  year: 2018
+  venue: PLOS Computational Biology
+  venue_type: journal
+  paper:
+    title: 'RosettaAntibodyDesign (RAbD): A general framework for computational antibody design'
+    doi: 10.1371/journal.pcbi.1006112
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - empirical_energy_function
+  - side_chain_packing
+  - de_novo_design
+  - cdr_loop_modelling
+  keywords:
+  - rabd
+  - rosetta antibody design
+  - cdr cluster grafting
+  - monte carlo sequence design
+  - north cdr clusters
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: rosetta_antibody_homology
+  name: RosettaAntibody
+  route: physics_cadd
+  year: 2009
+  venue: 'Proteins: Structure, Function, and Bioinformatics'
+  venue_type: journal
+  paper:
+    title: Toward high-resolution homology modeling of antibody Fv regions and application to
+      antibody-antigen docking
+    doi: 10.1002/prot.22309
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - loop_modelling
+  - docking
+  - structure_prediction
+  keywords:
+  - rosettaantibody
+  - fv homology modelling
+  - cdr h3 de novo loop
+  - grafting templates
+  - antibody-antigen docking
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: rosetta_antibody_protocol
+  name: RosettaAntibody protocol
+  route: physics_cadd
+  year: 2017
+  venue: Nature Protocols
+  venue_type: journal
+  paper:
+    title: Modeling and docking of antibody structures with Rosetta
+    doi: 10.1038/nprot.2016.180
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - docking
+  - loop_modelling
+  - structure_prediction
+  keywords:
+  - rosettaantibody protocol
+  - rosie web server
+  - snugdock protocol
+  - cdr grafting
+  - vh-vl orientation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: rosetta_ref15
+  name: Rosetta REF15 energy function
+  route: physics_cadd
+  year: 2017
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: The Rosetta All-Atom Energy Function for Macromolecular Modeling and Design
+    doi: 10.1021/acs.jctc.7b00125
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - statistical_potential
+  - side_chain_packing
+  - stability
+  keywords:
+  - ref15
+  - rosetta score function
+  - lennard-jones and lk solvation
+  - dunbrack rotamer energy
+  - hydrogen bonding terms
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: rosettadock4
+  name: RosettaDock 4.0
+  route: physics_cadd
+  year: 2018
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: Efficient flexible backbone protein-protein docking for challenging targets
+    doi: 10.1093/bioinformatics/bty355
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - docking
+  - rigid_body_sampling
+  - side_chain_packing
+  - complex_prediction
+  keywords:
+  - rosettadock 4.0
+  - flexible backbone docking
+  - conformer selection
+  - induced fit
+  - docking funnel
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: sabpred
+  name: SAbPred
+  route: physics_cadd
+  year: 2016
+  venue: Nucleic Acids Research
+  venue_type: journal
+  paper:
+    title: 'SAbPred: a structure-based antibody prediction server'
+    doi: 10.1093/nar/gkw361
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - epitope_prediction
+  - paratope_prediction
+  - web_server
+  keywords:
+  - sabpred
+  - opig antibody server
+  - abodybuilder abpred epipred
+  - integrated antibody prediction tools
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: snugdock
+  name: SnugDock
+  route: physics_cadd
+  year: 2010
+  venue: PLoS Computational Biology
+  venue_type: journal
+  paper:
+    title: 'SnugDock: Paratope Structural Optimization during Antibody-Antigen Docking Compensates
+      for Errors in Antibody Homology Models'
+    doi: 10.1371/journal.pcbi.1000644
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - docking
+  - rigid_body_sampling
+  - loop_modelling
+  - complex_prediction
+  keywords:
+  - snugdock
+  - paratope structural optimisation
+  - flexible cdr docking
+  - homology model error
+  - ensemble docking
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified

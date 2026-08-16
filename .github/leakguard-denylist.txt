@@ -1,0 +1,17 @@
+# Deny-list for tools/leak_guard.py — one literal term per line, case-insensitive.
+# CI fails if any of these appears anywhere in the repository.
+#
+# This file is committed, so anything written here becomes public. Use terms that
+# the tool can recognise but that are not themselves sensitive out of context.
+#
+# Fill in before the first push (see docs/publishing.md). Suggested categories:
+#
+#   internal project or programme codenames
+#   internal target names, clone ids, molecule codes
+#   internal server names, share names, ticket prefixes
+#   employer name, if the repository is to stay unaffiliated
+#
+# Examples of the shape expected (delete these lines):
+# PROJECT-FALCON
+# ABX-1234
+# jira-INTERNAL

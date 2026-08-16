@@ -1,0 +1,351 @@
+# Data resources: benchmark splits - 10 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abbibench_data
+  name: AbBiBench binding assay collection
+  url: https://huggingface.co/datasets/AbBiBench/antibody_benchmark
+  content_type:
+  - affinity
+  - benchmark_split
+  - sequence
+  scale: more than 184,500 antibody mutant measurements across 14 antibodies and 9 antigens
+  access: open
+  license: null
+  bulk_download: true
+  key_papers:
+  - 10.48550/arXiv.2506.04235
+  related_methods:
+  - abbibench
+  tags:
+  - antibody
+  - antigen
+  - affinity
+  - affinity_maturation
+  - benchmark
+  - dataset
+  keywords:
+  - abbibench assays
+  - antibody mutant binding measurements
+  - heavy and light chain variants
+  - complex level scoring inputs
+  verified:
+    'on': '2026-08-14'
+    doi_source: datacite
+    license_source: none_found
+- id: absolut
+  name: Absolut! synthetic antibody-antigen structures
+  aliases:
+  - Absolut!
+  url: https://github.com/csi-greifflab/Absolut
+  content_type:
+  - complex_structure
+  - benchmark_split
+  - specificity
+  access: open
+  license: null
+  bulk_download: true
+  key_papers:
+  - 10.1038/s43588-022-00372-4
+  related_methods:
+  - mason_2021_specificity
+  tags:
+  - antibody
+  - antigen
+  - specificity
+  - benchmark
+  - dataset
+  keywords:
+  - absolut
+  - lattice-based binding poses
+  - synthetic antibody-antigen complexes
+  - ml methodology benchmark
+  - unconstrained generation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: asep_dataset
+  name: AsEP antibody-antigen epitope dataset
+  url: https://doi.org/10.5281/zenodo.14013579
+  content_type:
+  - complex_structure
+  - benchmark_split
+  - epitope
+  scale: asep-dataset.zip is 2.6 GB; the record also ships EpiPred (4.3 GB) and MaSIF (3.7 GB)
+    artefacts
+  access: open
+  license: CC-BY-4.0
+  license_url: https://doi.org/10.5281/zenodo.14013579
+  license_quote: Zenodo record 10.5281/zenodo.14013579 states license id "cc-by-4.0".
+  license_verified_on: '2026-08-14'
+  bulk_download: true
+  key_papers:
+  - 10.48550/arXiv.2407.18184
+  related_methods:
+  - asep_walle
+  tags:
+  - antibody
+  - antigen
+  - epitope_prediction
+  - benchmark
+  - dataset
+  keywords:
+  - asep
+  - antibody specific epitope prediction
+  - clustered epitope groups
+  - prebuilt complex graphs
+  - zenodo deposit
+  verified:
+    'on': '2026-08-14'
+    doi_source: datacite
+    license_source: official_page
+- id: atom3d
+  name: ATOM3D
+  url: https://www.atom3d.ai/
+  content_type:
+  - benchmark_split
+  - structure
+  - complex_structure
+  scale: task-specific deposits on Zenodo; the protein-protein interaction (PPI) deposit alone
+    is 44.4 GB across raw, split and split-index archives
+  access: open
+  license: CC-BY-4.0
+  license_url: https://doi.org/10.5281/zenodo.4911102
+  license_quote: Zenodo record 10.5281/zenodo.4911102 states license id "cc-by-4.0".
+  license_verified_on: '2026-08-13'
+  bulk_download: true
+  key_papers:
+  - 10.48550/arXiv.2012.04035
+  related_methods:
+  - atomsurf
+  - gvp
+  tags:
+  - general_protein
+  - graph_neural_network
+  - benchmark
+  - dataset
+  keywords:
+  - atom3d
+  - three-dimensional molecular tasks
+  - fixed split indices
+  - geometric deep learning
+  verified:
+    'on': '2026-08-13'
+    doi_source: datacite
+    license_source: official_page
+- id: chimera_bench_data
+  name: CHIMERA-Bench dataset
+  url: https://zenodo.org/records/20598827
+  content_type:
+  - complex_structure
+  - benchmark_split
+  - epitope
+  scale: chimera-bench-v1.0.zip is 838 MB and holds 2,922 antibody-antigen complexes under three
+    splits
+  access: open
+  license: CC-BY-4.0
+  license_url: https://doi.org/10.48550/arxiv.2603.13431
+  license_quote: Zenodo record 10.48550/arxiv.2603.13431 states license id "cc-by-4.0".
+  license_verified_on: '2026-08-14'
+  bulk_download: true
+  key_papers:
+  - 10.48550/arXiv.2603.13431
+  related_methods:
+  - chimera_bench
+  tags:
+  - antibody
+  - antigen
+  - epitope_targeted_design
+  - benchmark
+  - dataset
+  keywords:
+  - chimera bench dataset
+  - epitope and paratope annotations
+  - unseen epitope and antigen splits
+  - cdr codesign evaluation
+  verified:
+    'on': '2026-08-14'
+    doi_source: datacite
+    license_source: official_page
+- id: foldbench_set
+  name: FoldBench benchmark set
+  url: https://github.com/BEAM-Labs/FoldBench
+  content_type:
+  - benchmark_split
+  - complex_structure
+  access: open
+  license: MIT
+  license_url: https://github.com/BEAM-Labs/FoldBench/blob/main/LICENSE
+  license_quote: MIT License Copyright (c) 2025 FoldBench Contributors Permission is hereby granted,
+    free of charge, to any person obtaining a copy of this software and associated documentation
+    files (the "Software"), to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense, an
+  license_verified_on: '2026-08-13'
+  bulk_download: true
+  key_papers:
+  - 10.1038/s41467-025-67127-3
+  related_methods:
+  - foldbench
+  - alphafold3
+  - boltz_1
+  - chai_1
+  tags:
+  - antibody
+  - antigen
+  - complex_prediction
+  - benchmark
+  - dataset
+  keywords:
+  - foldbench
+  - temporal split
+  - antibody-antigen complexes
+  - co-folding evaluation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: gen416_bench53
+  name: GEN416 and BENCH53 conformational epitope sets
+  url: https://doi.org/10.5281/zenodo.20697571
+  content_type:
+  - benchmark_split
+  - epitope
+  - annotation
+  scale: 'two spreadsheets: GEN416.xlsx (2.1 MB) and BENCH53.xlsx (0.8 MB)'
+  access: open
+  license: CC-BY-4.0
+  license_url: https://doi.org/10.5281/zenodo.20697571
+  license_quote: Zenodo record 10.5281/zenodo.20697571 states license id "cc-by-4.0".
+  license_verified_on: '2026-08-14'
+  bulk_download: true
+  key_papers:
+  - 10.5281/zenodo.20697571
+  tags:
+  - antigen
+  - epitope_prediction
+  - benchmark
+  - dataset
+  keywords:
+  - gen416
+  - bench53
+  - conformational b cell epitopes
+  - tool comparison spreadsheets
+  - sequence identity filtered subset
+  verified:
+    'on': '2026-08-14'
+    doi_source: datacite
+    license_source: official_page
+- id: nbbench_data
+  name: NbBench datasets
+  url: https://github.com/ZHymLumine/NbBench
+  content_type:
+  - benchmark_split
+  - sequence
+  - affinity
+  - developability
+  - epitope
+  scale: 8 tasks over 9 datasets; the polyreactivity split is 101,854 train / 14,613 validation
+    / 25,007 test (141,474 total) at 70% MMseqs2 sequence identity
+  paired: false
+  access: open
+  license: Apache-2.0
+  license_url: https://github.com/ZHymLumine/NbBench/blob/main/LICENSE
+  license_quote: Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS
+    AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION 1.
+  license_verified_on: '2026-08-13'
+  bulk_download: true
+  key_papers:
+  - 10.1088/2632-2153/ae20ec
+  related_methods:
+  - nbbench
+  tags:
+  - nanobody_vhh
+  - polyreactivity
+  - developability
+  - benchmark
+  - dataset
+  keywords:
+  - nbbench
+  - nanobody benchmark
+  - identity-controlled splits
+  - mmseqs2 clustering
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: proteingym
+  name: ProteinGym
+  url: https://proteingym.org/
+  content_type:
+  - dms
+  - benchmark_split
+  - clinical
+  scale: DMS Substitutions 217 assays / 2.5M mutants; DMS Indels 66 assays / 300K; Clinical Substitutions
+    2.5K genes / 63K mutants; Clinical Indels 1.5K genes / 3K (provider site, checked 2026-08-13)
+  access: open
+  license: MIT
+  license_url: https://github.com/OATML-Markslab/ProteinGym/blob/main/LICENSE
+  license_quote: MIT License Copyright (c) 2023 OATML-Markslab, Pascal Notin, Aaron Kollasch,
+    Daniel Ritter, Lood van Niekerk Permission is hereby granted, free of charge, to any person
+    obtaining a copy of this software and associated documentation files (the "Software"), to
+    deal in the Software without restriction, including without limitation the rights to use,
+    c
+  license_verified_on: '2026-08-13'
+  update_cadence: irregular
+  bulk_download: true
+  key_papers:
+  - 10.1101/2023.12.07.570727
+  related_methods:
+  - poet
+  - poet_2
+  - prosst
+  - saprot
+  tags:
+  - general_protein
+  - deep_mutational_scanning
+  - zero_shot_scoring
+  - benchmark
+  - dataset
+  keywords:
+  - proteingym
+  - deep mutational scanning benchmark
+  - fitness prediction
+  - zero-shot leaderboard
+  - clinical substitutions
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: spindr
+  name: SPINDR
+  url: https://doi.org/10.5281/zenodo.15257565
+  content_type:
+  - complex_structure
+  - benchmark_split
+  scale: 35,666 curated protein-ligand complexes
+  access: open
+  license: CC-BY-4.0
+  license_url: https://doi.org/10.5281/zenodo.15257565
+  license_quote: Zenodo record 10.5281/zenodo.15257565 states license id "cc-by-4.0".
+  license_verified_on: '2026-08-13'
+  bulk_download: true
+  key_papers:
+  - 10.1038/s43588-026-00998-8
+  tags:
+  - general_protein
+  - benchmark
+  - dataset
+  keywords:
+  - spindr
+  - protein-ligand complexes
+  - curated interaction dataset
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page

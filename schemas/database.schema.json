@@ -1,0 +1,211 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/awesome-ai-antibody-design/schemas/database.schema.json",
+  "title": "Data resource entry",
+  "description": "One database, dataset or benchmark split that antibody models are built on or evaluated against. Licence and access terms are the point of this collection: they decide whether a resource can be used in a commercial programme. Facts only, no assessment.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "url",
+    "content_type",
+    "access",
+    "tags",
+    "keywords",
+    "verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_]*$",
+      "maxLength": 64
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100
+    },
+    "aliases": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "maxLength": 100
+      }
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "content_type": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "sequence",
+          "repertoire",
+          "structure",
+          "complex_structure",
+          "trajectory",
+          "quantum_reference",
+          "em_map",
+          "affinity",
+          "ddg",
+          "dms",
+          "developability",
+          "specificity",
+          "epitope",
+          "expression",
+          "clinical",
+          "benchmark_split",
+          "annotation"
+        ]
+      }
+    },
+    "scale": {
+      "type": "string",
+      "maxLength": 200,
+      "description": "Size as stated by the resource, with the date or release it refers to. Never an estimate."
+    },
+    "paired": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "For antibody sequence resources: whether heavy and light chains are paired per cell or clone."
+    },
+    "access": {
+      "type": "string",
+      "enum": [
+        "open",
+        "registration",
+        "request",
+        "commercial"
+      ],
+      "description": "How a copy is obtained, independent of what the licence permits afterwards."
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "SPDX id, or null when the resource states no licence. null must not be read as public domain."
+    },
+    "license_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "license_quote": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 400,
+      "description": "One verbatim sentence from license_url establishing the terms. Required whenever license is set."
+    },
+    "license_verified_on": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "noncommercial_restriction": {
+      "type": "boolean",
+      "description": "Set from the licence label when the licence withholds commercial use."
+    },
+    "update_cadence": {
+      "type": "string",
+      "enum": [
+        "continuous",
+        "weekly",
+        "monthly",
+        "bimonthly",
+        "quarterly",
+        "annual",
+        "irregular",
+        "static",
+        "unknown"
+      ]
+    },
+    "has_api": {
+      "type": "boolean"
+    },
+    "bulk_download": {
+      "type": "boolean"
+    },
+    "key_papers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^10\\.[0-9]{4,9}/[^\\s]+$"
+      },
+      "description": "DOIs the resource asks to be cited."
+    },
+    "related_methods": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9_]*$"
+      },
+      "description": "Method ids in this repository that train or evaluate on this resource. Foreign key: build.py fails on an unknown id."
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 14,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9_]*$"
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 25,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9 _.+/()'^*-]*$",
+        "maxLength": 60
+      }
+    },
+    "verified": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "on"
+      ],
+      "properties": {
+        "on": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "doi_source": {
+          "type": "string",
+          "enum": [
+            "crossref",
+            "datacite",
+            "publisher_page",
+            "arxiv",
+            "unverified"
+          ]
+        },
+        "license_source": {
+          "type": "string",
+          "enum": [
+            "repository_license_file",
+            "repository_metadata",
+            "official_page",
+            "publisher_page",
+            "package_metadata",
+            "none_found",
+            "unverified"
+          ]
+        }
+      }
+    }
+  }
+}

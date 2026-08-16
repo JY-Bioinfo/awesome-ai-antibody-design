@@ -1,0 +1,656 @@
+# Benchmarks, blind assessments and evaluation metrics - 20 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: ab_ag_benchmark_critique_a
+  name: Ab-Ag benchmark critique A
+  route: benchmarks
+  year: 2026
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: Evaluating deep learning based structure prediction methods on antibody-antigen complexes
+    doi: 10.1093/bioinformatics/btag136
+    biorxiv: 2025.07.11.662141
+  code:
+    status: open
+    url: https://github.com/samuelfromm/abag-benchmark-set
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - complex_prediction
+  - benchmark
+  - dataset
+  - open_source
+  keywords:
+  - antibody antigen benchmark set
+  - non-redundant test set
+  - data leakage
+  - structure prediction evaluation
+  - elofsson
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: ab_ag_benchmark_critique_b
+  name: Ab-Ag benchmark critique B
+  route: benchmarks
+  year: 2025
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: What does AlphaFold3 learn about antibody and nanobody docking, and what remains unsolved?
+    doi: 10.1080/19420862.2025.2545601
+  code:
+    status: open
+    url: https://github.com/NooriFatima/AF3_AbNb_Benchmark
+    license: MIT
+    license_url: https://github.com/NooriFatima/AF3_AbNb_Benchmark/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - nanobody_vhh
+  - antigen
+  - complex_prediction
+  - benchmark
+  - open_source
+  keywords:
+  - alphafold3 antibody nanobody benchmark
+  - dockq
+  - interface accuracy
+  - gray lab
+  - epitope recovery
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: abag_affinity_tool_benchmark
+  name: Structure-based affinity tool benchmark
+  route: benchmarks
+  year: 2024
+  venue: Biophysical Chemistry
+  venue_type: journal
+  paper:
+    title: A benchmark for evaluation of structure-based online tools for antibody-antigen binding
+      affinity
+    doi: 10.1016/j.bpc.2024.107253
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - affinity
+  - interface_scoring
+  - benchmark
+  - web_server
+  keywords:
+  - online affinity prediction tools
+  - antibody antigen binding affinity
+  - web server comparison
+  - structure based scoring evaluation
+  - curated complex test set
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: abag_docking_benchmark
+  name: Expanded antibody-antigen docking benchmark
+  route: benchmarks
+  year: 2021
+  venue: Structure
+  venue_type: journal
+  paper:
+    title: An expanded benchmark for antibody-antigen docking and affinity prediction reveals
+      insights into antibody recognition determinants
+    doi: 10.1016/j.str.2021.01.005
+  code:
+    status: open
+    url: https://github.com/piercelab/antibody_benchmark
+    license: CC-BY-4.0
+    license_url: https://github.com/piercelab/antibody_benchmark/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - antigen
+  - docking
+  - affinity
+  - complex_prediction
+  - benchmark
+  - dataset
+  - open_source
+  keywords:
+  - antibody antigen docking benchmark
+  - unbound antibody structures
+  - affinity prediction cases
+  - cdr conformational change classes
+  - antibody recognition determinants
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: abag_structure_benchmark
+  name: Ab-Ag structure-prediction evaluation
+  route: benchmarks
+  year: 2025
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Evaluating Deep Learning Based Structure Prediction Methods on Antibody-Antigen Complexes
+    doi: 10.1101/2025.07.11.662141
+    biorxiv: 2025.07.11.662141
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - benchmark
+  - complex_prediction
+  - dataset
+  - interface_scoring
+  keywords:
+  - antibody antigen complex evaluation
+  - held out complexes after cutoff
+  - dockq and interface rmsd
+  - alphafold3 and boltz comparison
+  - epitope recall
+  - leakage aware evaluation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: abbibench
+  name: AbBiBench
+  route: benchmarks
+  year: 2025
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'AbBiBench: A Benchmark for Antibody Binding Affinity Maturation and Design'
+    arxiv: '2506.04235'
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - affinity
+  - affinity_maturation
+  - benchmark
+  - dataset
+  - protein_language_model
+  - inverse_folding
+  - zero_shot_scoring
+  keywords:
+  - abbibench
+  - complex level binding scoring
+  - 184500 mutant measurements
+  - fourteen antibodies nine antigens
+  - heavy and light chain mutations
+  - fifteen protein models compared
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: unverified
+- id: antibody_modeling_assessment_2
+  name: Antibody Modeling Assessment II
+  route: benchmarks
+  year: 2014
+  venue: 'Proteins: Structure, Function, and Bioinformatics'
+  venue_type: journal
+  paper:
+    title: Second antibody modeling assessment (AMA-II)
+    doi: 10.1002/prot.24567
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - homology_modelling
+  - structure_prediction
+  - benchmark
+  - no_code
+  keywords:
+  - ama-ii
+  - blind antibody modelling assessment
+  - fv framework rmsd
+  - cdr h3 accuracy
+  - community benchmark
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: asep_walle
+  name: AsEP and WALLE
+  route: benchmarks
+  year: 2024
+  venue: Advances in Neural Information Processing Systems 37
+  venue_type: conference
+  paper:
+    title: 'AsEP: Benchmarking Deep Learning Methods for Antibody-specific Epitope Prediction'
+    doi: 10.52202/079017-0373
+    arxiv: '2407.18184'
+  code:
+    status: open
+    url: https://github.com/biochunan/AsEP-dataset
+    license: MIT
+    license_url: https://github.com/biochunan/AsEP-dataset/blob/HEAD/LICENSE
+  lineage_children:
+  - walle_pp
+  tags:
+  - antibody
+  - antigen
+  - epitope_prediction
+  - benchmark
+  - dataset
+  - graph_neural_network
+  - protein_language_model
+  - open_source
+  keywords:
+  - asep
+  - walle graph baseline
+  - filtered antibody antigen complexes
+  - clustered epitope groups
+  - prebuilt complex graphs
+  - customizable embedding methods
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: casp15_capri
+  name: CASP15-CAPRI assembly assessment
+  route: benchmarks
+  year: 2023
+  venue: 'Proteins: Structure, Function, and Bioinformatics'
+  venue_type: journal
+  paper:
+    title: 'Impact of AlphaFold on structure prediction of protein complexes: The CASP15-CAPRI
+      experiment'
+    doi: 10.1002/prot.26609
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - general_protein
+  - complex_prediction
+  - docking
+  - interface_scoring
+  - benchmark
+  - no_code
+  keywords:
+  - capri round 54
+  - casp15 capri joint assessment
+  - 37 assembly targets
+  - three antibody antigen complexes
+  - 21941 submitted models
+  - capri model quality criteria
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: chimera_bench
+  name: CHIMERA-Bench
+  route: benchmarks
+  year: 2026
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'CHIMERA-Bench: A Benchmark Dataset for Epitope-Specific Antibody Design'
+    arxiv: '2603.13431'
+  code:
+    status: open
+    url: https://github.com/mansoor181/chimera-bench
+    license: MIT
+    license_url: https://github.com/mansoor181/chimera-bench/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - antigen
+  - epitope_targeted_design
+  - cdr_loop_modelling
+  - benchmark
+  - dataset
+  - open_source
+  keywords:
+  - chimera bench
+  - epitope conditioned cdr codesign
+  - 2922 antibody antigen complexes
+  - three generalisation splits
+  - unseen epitope split
+  - retrained baseline comparison
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: docking_benchmark_5
+  name: Docking Benchmark 5
+  route: benchmarks
+  year: 2015
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: 'Updates to the Integrated Protein-Protein Interaction Benchmarks: Docking Benchmark
+      Version 5 and Affinity Benchmark Version 2'
+    doi: 10.1016/j.jmb.2015.07.016
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - general_protein
+  - docking
+  - affinity
+  - benchmark
+  - dataset
+  - no_code
+  keywords:
+  - docking benchmark version 5
+  - affinity benchmark version 2
+  - unbound component structures
+  - difficulty categories
+  - antibody antigen test cases
+  - binding affinity subset
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: dockq
+  name: DockQ
+  route: benchmarks
+  year: 2016
+  venue: PLOS ONE
+  venue_type: journal
+  paper:
+    title: 'DockQ: A Quality Measure for Protein-Protein Docking Models'
+    doi: 10.1371/journal.pone.0161879
+  code:
+    status: open
+    url: https://github.com/bjornwallner/DockQ
+    license: MIT
+    license_url: https://github.com/bjornwallner/DockQ/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - docking
+  - interface_scoring
+  - benchmark
+  - open_source
+  keywords:
+  - dockq
+  - capri criteria continuous score
+  - fnat lrms irms
+  - docking model quality
+  - single quality measure
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: epibench
+  name: EpiBench
+  route: benchmarks
+  year: 2026
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'EpiBench: Can LLMs Understand Epitopes for Antibody Drug Discovery?'
+    arxiv: '2608.06022'
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - epitope_prediction
+  - benchmark
+  - dataset
+  - in_context_learning
+  - zero_shot_scoring
+  keywords:
+  - epibench
+  - closed book sequence based benchmark
+  - 1609 curated samples
+  - structural antibody antigen contacts
+  - epitope reasoning tasks
+  - general purpose language models
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: unverified
+- id: flip
+  name: FLIP
+  route: benchmarks
+  year: 2021
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'FLIP: Benchmark tasks in fitness landscape inference for proteins'
+    doi: 10.1101/2021.11.09.467890
+    biorxiv: 2021.11.09.467890
+  code:
+    status: open
+    url: https://github.com/J-SNACKKB/FLIP
+    license: null
+    license_url: https://github.com/J-SNACKKB/FLIP/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - benchmark
+  - dataset
+  - supervised_regression
+  - protein_language_model
+  - transfer_learning
+  - open_source
+  keywords:
+  - flip
+  - fitness landscape inference
+  - protein engineering oriented splits
+  - aav and gb1 and thermostability tasks
+  - sequence function regression baselines
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: foldbench
+  name: FoldBench
+  route: benchmarks
+  year: 2025
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Benchmarking all-atom biomolecular structure prediction with FoldBench
+    doi: 10.1038/s41467-025-67127-3
+    biorxiv: 2025.05.22.655600
+  code:
+    status: open
+    url: https://github.com/BEAM-Labs/FoldBench
+    license: MIT
+    license_url: https://github.com/BEAM-Labs/FoldBench/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - antibody
+  - antigen
+  - complex_prediction
+  - benchmark
+  - ensemble_prediction
+  - uncertainty_quantification
+  - open_source
+  keywords:
+  - foldbench
+  - biomolecular complex benchmark
+  - dockq
+  - confidence ranking
+  - seed scaling
+  - antibody antigen subset
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: nbbench
+  name: NbBench
+  route: benchmarks
+  year: 2025
+  venue: 'Machine Learning: Science and Technology'
+  venue_type: journal
+  paper:
+    title: 'NbBench: benchmarking language models for comprehensive nanobody tasks'
+    doi: 10.1088/2632-2153/ae20ec
+    arxiv: '2505.02022'
+  code:
+    status: open
+    url: https://github.com/ZHymLumine/NbBench
+    license: Apache-2.0
+    license_url: https://github.com/ZHymLumine/NbBench/blob/HEAD/LICENSE
+  tags:
+  - nanobody_vhh
+  - benchmark
+  - protein_language_model
+  - developability
+  - affinity
+  - open_source
+  keywords:
+  - nbbench
+  - nanobody benchmark suite
+  - multiple downstream tasks
+  - huggingface datasets
+  - plm evaluation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: peer
+  name: PEER
+  route: benchmarks
+  year: 2022
+  venue: Advances in Neural Information Processing Systems 35
+  venue_type: conference
+  paper:
+    title: 'PEER: A Comprehensive and Multi-Task Benchmark for Protein Sequence Understanding'
+    doi: 10.52202/068431-2548
+    arxiv: '2206.02096'
+  code:
+    status: open
+    url: https://github.com/DeepGraphLearning/PEER_Benchmark
+    license: Apache-2.0
+    license_url: https://github.com/DeepGraphLearning/PEER_Benchmark/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - benchmark
+  - dataset
+  - supervised_regression
+  - protein_language_model
+  - transfer_learning
+  - open_source
+  keywords:
+  - peer benchmark
+  - multi task protein sequence understanding
+  - function and localisation tasks
+  - protein protein interaction tasks
+  - single task and multi task training
+  - pretrained model comparison
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: proteingym_benchmark
+  name: ProteinGym benchmarks
+  route: benchmarks
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'ProteinGym: Large-Scale Benchmarks for Protein Design and Fitness Prediction'
+    doi: 10.1101/2023.12.07.570727
+    biorxiv: 2023.12.07.570727
+  code:
+    status: open
+    url: https://github.com/OATML-Markslab/ProteinGym
+    license: MIT
+    license_url: https://github.com/OATML-Markslab/ProteinGym/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - benchmark
+  - dataset
+  - deep_mutational_scanning
+  - zero_shot_scoring
+  - supervised_regression
+  - open_source
+  keywords:
+  - proteingym
+  - mutation effect prediction benchmark
+  - deep mutational scanning assays
+  - clinical variant benchmarks
+  - zero shot and supervised splits
+  - per family performance breakdown
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: regression_models_for_protein_engineering
+  name: Systematic analysis of regression models for protein engineering
+  route: benchmarks
+  year: 2024
+  venue: PLOS Computational Biology
+  venue_type: journal
+  paper:
+    title: A systematic analysis of regression models for protein engineering
+    doi: 10.1371/journal.pcbi.1012061
+  code:
+    status: open
+    url: https://github.com/MachineLearningLifeScience/protein_regression
+    license: MIT
+    license_url: https://github.com/MachineLearningLifeScience/protein_regression/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - supervised_regression
+  - uncertainty_quantification
+  - benchmark
+  - open_source
+  keywords:
+  - regressor and representation comparison
+  - assessment criteria for regressor performance
+  - sample bias in regression scenarios
+  - definitions of generalization
+  - calibrated uncertainty
+  - protein property prediction
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: tape
+  name: TAPE
+  route: benchmarks
+  year: 2019
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Evaluating Protein Transfer Learning with TAPE
+    doi: 10.1101/676825
+    arxiv: '1906.08230'
+  code:
+    status: open
+    url: https://github.com/songlab-cal/tape
+    license: BSD-3-Clause
+    license_url: https://github.com/songlab-cal/tape/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - transfer_learning
+  - benchmark
+  - open_source
+  keywords:
+  - tape
+  - five task benchmark
+  - secondary structure
+  - contact prediction
+  - remote homology
+  - fluorescence
+  - stability
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file

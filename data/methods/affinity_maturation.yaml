@@ -1,0 +1,802 @@
+# Affinity prediction and maturation - 26 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abicl
+  name: AbICL
+  route: affinity_maturation
+  year: 2026
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'AbICL: In-Context Learning for Antigen-Specific Antibody Affinity Ranking'
+    arxiv: '2607.05846'
+  code:
+    status: open
+    url: https://github.com/biochunan/AbRank-WALLE-Affinity
+    license: CC-BY-NC-SA-4.0
+    license_url: https://github.com/biochunan/AbRank-WALLE-Affinity/blob/HEAD/LICENSE
+    noncommercial_restriction: true
+  tags:
+  - antibody
+  - antigen
+  - in_context_learning
+  - affinity
+  - protein_language_model
+  - academic_only
+  keywords:
+  - abicl
+  - in-context learning for antibodies
+  - few-shot affinity
+  - context examples
+  - no weight updates
+  verified:
+    'on': '2026-08-13'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: abrfc
+  name: AbRFC
+  route: affinity_maturation
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Machine Learning-Guided Antibody Engineering That Leverages Domain Knowledge To Overcome
+      The Small Data Problem
+    doi: 10.1101/2023.06.02.543458
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - classification
+  - affinity
+  - affinity_maturation
+  - high_throughput_screening
+  keywords:
+  - cdr mutation classifier
+  - framework shuffling method
+  - two experimental iterations
+  - order of hundred designs screened
+  - small data regime engineering
+  - clinically developable monoclonals
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: attabseq
+  name: AttABseq
+  route: affinity_maturation
+  year: 2024
+  venue: Briefings in Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'AttABseq: an attention-based deep learning prediction method for antigen-antibody
+      binding affinity changes based on protein sequences'
+    doi: 10.1093/bib/bbae304
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - transformer
+  - supervised_regression
+  - affinity
+  - affinity_maturation
+  keywords:
+  - attention-based sequence model
+  - end-to-end sequence input
+  - antibody mutation affinity change
+  - no structure required
+  - generic across antigen antibody complexes
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: cosine
+  name: COSINE
+  route: affinity_maturation
+  year: 2026
+  venue: ICML
+  venue_type: conference
+  paper:
+    title: Conditionally Site-Independent Neural Evolution of Antibody Sequences
+    arxiv: '2602.18982'
+  code:
+    status: open
+    url: https://github.com/thematrixmaster/cosine
+    license: MIT
+    license_url: https://github.com/thematrixmaster/cosine/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - protein_language_model
+  - affinity
+  - zero_shot_scoring
+  - open_source
+  keywords:
+  - cosine
+  - affinity ranking
+  - inference speed
+  - antibody specific scoring
+  - site-specific rate matrix head
+  - classifier-guided gillespie sampling
+  verified:
+    'on': '2026-08-13'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: csm_ab
+  name: CSM-AB
+  route: affinity_maturation
+  year: 2022
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'CSM-AB: graph-based antibody-antigen binding affinity prediction and docking scoring
+      function'
+    doi: 10.1093/bioinformatics/btab762
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - supervised_regression
+  - affinity
+  - interface_scoring
+  - docking
+  - web_server
+  keywords:
+  - graph-based interaction signatures
+  - antibody antigen binding affinity
+  - docking scoring function
+  - interface modelling as graphs
+  - guiding experimental design
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: ddgun
+  name: DDGun
+  route: affinity_maturation
+  year: 2019
+  venue: BMC Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'DDGun: an untrained method for the prediction of protein stability changes upon single
+      and multiple point variations'
+    doi: 10.1186/s12859-019-2923-1
+  code:
+    status: open
+    url: https://github.com/biofold/ddgun
+    license: null
+  tags:
+  - general_protein
+  - ddg_prediction
+  - stability
+  - open_source
+  - zero_shot_scoring
+  keywords:
+  - untrained stability change predictor
+  - single and multiple point variations
+  - sequence-based and structure-based versions
+  - unbiased baseline for ddg comparison
+  - antisymmetric prediction property
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: deepaai
+  name: DeepAAI
+  route: affinity_maturation
+  year: 2022
+  venue: Nature Machine Intelligence
+  venue_type: journal
+  paper:
+    title: Predicting unseen antibodies' neutralizability via adaptive graph neural networks
+    doi: 10.1038/s42256-022-00553-w
+  code:
+    status: open
+    url: https://github.com/enai4bio/DeepAAI
+    license: AGPL-3.0
+    license_url: https://github.com/enai4bio/DeepAAI/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - antigen
+  - graph_neural_network
+  - classification
+  - affinity
+  - open_source
+  keywords:
+  - unseen antibody generalisation
+  - adaptive graph neural network
+  - kmer sequence features
+  - hiv neutralisation dataset
+  - antigen antibody interaction identification
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: dsmbind
+  name: DSMBind
+  route: affinity_maturation
+  year: 2023
+  venue: Advances in Neural Information Processing Systems 36
+  venue_type: conference
+  paper:
+    title: Unsupervised Protein-Ligand Binding Energy Prediction via Neural Euler's Rotation Equation
+    doi: 10.52202/075280-1457
+  code:
+    status: open
+    url: https://github.com/wengong-jin/DSMBind
+    license: MIT
+    license_url: https://github.com/wengong-jin/DSMBind/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - score_matching
+  - equivariant_network
+  - affinity
+  - interface_scoring
+  - open_source
+  keywords:
+  - unsupervised binding energy prediction
+  - neural euler rotation equation
+  - denoising score matching objective
+  - rigid body rotation modelling
+  - protein ligand complexes
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: efficient_evolution
+  name: Efficient evolution
+  route: affinity_maturation
+  year: 2024
+  venue: Nature Biotechnology
+  venue_type: journal
+  paper:
+    title: Efficient evolution of human antibodies from general protein language models
+    doi: 10.1038/s41587-023-01763-2
+    biorxiv: 2022.04.10.487811
+  code:
+    status: open
+    url: https://github.com/brianhie/efficient-evolution
+    license: MIT
+    license_url: https://github.com/brianhie/efficient-evolution/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - protein_language_model
+  - zero_shot_scoring
+  - affinity_maturation
+  - directed_evolution
+  - open_source
+  keywords:
+  - efficient evolution
+  - language model guided evolution
+  - seven clinical antibodies
+  - double digit fold improvement
+  - no structure needed
+  - esm-1b consensus
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: flex_ddg
+  name: Flex ddG
+  route: affinity_maturation
+  year: 2018
+  venue: The Journal of Physical Chemistry B
+  venue_type: journal
+  paper:
+    title: 'Flex ddG: Rosetta Ensemble-Based Estimation of Changes in Protein-Protein Binding
+      Affinity upon Mutation'
+    doi: 10.1021/acs.jpcb.7b11367
+  code:
+    status: open
+    url: https://github.com/Kortemme-Lab/flex_ddG_tutorial
+    license: MIT
+    license_url: https://github.com/Kortemme-Lab/flex_ddG_tutorial/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - ensemble_prediction
+  - ddg_prediction
+  - affinity
+  keywords:
+  - flex ddg
+  - rosetta backrub ensemble
+  - generalized additive model reweighting
+  - small-to-large mutations
+  - skempi benchmark
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: gearbind
+  name: GearBind
+  route: affinity_maturation
+  year: 2024
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Pretrainable geometric graph neural network for antibody affinity maturation
+    doi: 10.1038/s41467-024-51563-8
+  code:
+    status: open
+    url: https://github.com/DeepGraphLearning/GearBind
+    license: Apache-2.0
+    license_url: https://github.com/DeepGraphLearning/GearBind/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - graph_neural_network
+  - equivariant_network
+  - ddg_prediction
+  - affinity_maturation
+  - open_source
+  keywords:
+  - gearbind
+  - geometric message passing
+  - multi-level pretraining
+  - cr3022 affinity maturation
+  - ddg ensemble
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: makowski_2022_cooptimization
+  name: Co-optimization of affinity and specificity
+  route: affinity_maturation
+  year: 2022
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Co-optimization of therapeutic antibody affinity and specificity using machine learning
+      models that generalize to novel mutational space
+    doi: 10.1038/s41467-022-31457-3
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - supervised_regression
+  - multi_objective_optimisation
+  - affinity
+  - specificity
+  - polyreactivity
+  - deep_mutational_scanning
+  - next_generation_sequencing
+  keywords:
+  - affinity specificity co-optimisation
+  - novel mutational space generalisation
+  - emibetuzumab
+  - nonspecific binding
+  - paratope mutations
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: mason_2021_specificity
+  name: Deep learning optimization of antibody specificity
+  route: affinity_maturation
+  year: 2021
+  venue: Nature Biomedical Engineering
+  venue_type: journal
+  paper:
+    title: Optimization of therapeutic antibodies by predicting antigen specificity from antibody
+      sequence via deep learning
+    doi: 10.1038/s41551-021-00699-9
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - classification
+  - deep_mutational_scanning
+  - high_throughput_screening
+  - specificity
+  - affinity
+  keywords:
+  - trastuzumab cdr h3 library
+  - deep learning specificity classifier
+  - in silico screening of 10^8 variants
+  - her2 binding
+  - developability filtering
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: mcsm_ab
+  name: mCSM-AB
+  route: affinity_maturation
+  year: 2016
+  venue: Nucleic Acids Research
+  venue_type: journal
+  paper:
+    title: 'mCSM-AB: a web server for predicting antibody-antigen affinity changes upon mutation
+      with graph-based signatures'
+    doi: 10.1093/nar/gkw458
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - graph_neural_network
+  - ddg_prediction
+  - affinity
+  - web_server
+  keywords:
+  - mcsm-ab
+  - graph-based signatures
+  - ab-bind training set
+  - affinity change upon mutation
+  - pharmacophore distance patterns
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: mcsm_ab2
+  name: mCSM-AB2
+  route: affinity_maturation
+  year: 2020
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'mCSM-AB2: guiding rational antibody design using graph-based signatures'
+    doi: 10.1093/bioinformatics/btz779
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - graph_neural_network
+  - ddg_prediction
+  - supervised_regression
+  - affinity
+  - web_server
+  keywords:
+  - mcsm-ab2
+  - graph-based signatures
+  - ab-bind and skempi
+  - antibody affinity ddg
+  - rational antibody design
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: mint
+  name: MINT
+  route: affinity_maturation
+  year: 2026
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Learning the language of protein-protein interactions
+    doi: 10.1038/s41467-025-67971-3
+    biorxiv: 2025.03.09.642188
+  code:
+    status: open
+    url: https://github.com/VarunUllanat/mint
+    license: MIT
+    license_url: https://github.com/VarunUllanat/mint/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - general_protein
+  - protein_language_model
+  - affinity
+  - supervised_regression
+  - open_source
+  keywords:
+  - mint
+  - multimeric interaction transformer
+  - protein complex language model
+  - skempi
+  - antibody antigen affinity
+  - flab
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mmcsm_ab
+  name: mmCSM-AB
+  route: affinity_maturation
+  year: 2020
+  venue: Nucleic Acids Research
+  venue_type: journal
+  paper:
+    title: 'mmCSM-AB: guiding rational antibody engineering through multiple point mutations'
+    doi: 10.1093/nar/gkaa389
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - ddg_prediction
+  - affinity
+  - affinity_maturation
+  - web_server
+  keywords:
+  - multiple point mutations
+  - graph-based signatures
+  - antibody antigen affinity change
+  - rational antibody engineering guidance
+  - web server predictions
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: mutabind2
+  name: MutaBind2
+  route: affinity_maturation
+  year: 2020
+  venue: iScience
+  venue_type: journal
+  paper:
+    title: 'MutaBind2: Predicting the Impacts of Single and Multiple Mutations on Protein-Protein
+      Interactions'
+    doi: 10.1016/j.isci.2020.100939
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - supervised_regression
+  - ddg_prediction
+  - affinity
+  - web_server
+  keywords:
+  - mutabind2
+  - random forest ddg
+  - multiple mutations
+  - disease mutation interpretation
+  - skempi 2.0
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: ppi_affinity
+  name: PPI-Affinity
+  route: affinity_maturation
+  year: 2022
+  venue: Journal of Proteome Research
+  venue_type: journal
+  paper:
+    title: 'PPI-Affinity: A Web Tool for the Prediction and Optimization of Protein-Peptide and
+      Protein-Protein Binding Affinity'
+    doi: 10.1021/acs.jproteome.2c00020
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - supervised_regression
+  - affinity
+  - web_server
+  keywords:
+  - protein peptide affinity prediction
+  - protein protein affinity prediction
+  - virtual screening of binders
+  - hit to lead optimisation support
+  - peptide pharmaceutical design
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: prot_on
+  name: PROT-ON
+  route: affinity_maturation
+  year: 2023
+  venue: Frontiers in Molecular Biosciences
+  venue_type: journal
+  paper:
+    title: 'PROT-ON: A structure-based detection of designer PROTein interface MutatiONs'
+    doi: 10.3389/fmolb.2023.1063971
+  code:
+    status: open
+    url: https://github.com/CSB-KaracaLab/prot-on
+    license: Apache-2.0
+    license_url: https://github.com/CSB-KaracaLab/prot-on/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - ddg_prediction
+  - empirical_energy_function
+  - affinity
+  - open_source
+  keywords:
+  - all possible interface mutations
+  - foldx and evoef1 backends
+  - protein dimer coordinates as input
+  - designer binder mutation shortlist
+  - in silico interface saturation scan
+  - python framework
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: rde_network
+  name: Rotamer Density Estimator
+  route: affinity_maturation
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Rotamer Density Estimator is an Unsupervised Learner of the Effect of Mutations on
+      Protein-Protein Interaction
+    doi: 10.1101/2023.02.28.530137
+  code:
+    status: open
+    url: https://github.com/luost26/RDE-PPI
+    license: Apache-2.0
+    license_url: https://github.com/luost26/RDE-PPI/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - equivariant_network
+  - zero_shot_scoring
+  - ddg_prediction
+  - affinity
+  - open_source
+  keywords:
+  - rde-network
+  - rotamer density estimation
+  - side-chain conformational entropy
+  - unsupervised ddg
+  - sars-cov-2 antibody optimisation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: rosetta_ddg_monomer
+  name: Rosetta ddg_monomer
+  route: affinity_maturation
+  year: 2011
+  venue: 'Proteins: Structure, Function, and Bioinformatics'
+  venue_type: journal
+  paper:
+    title: Role of conformational sampling in computing mutation-induced changes in protein structure
+      and stability
+    doi: 10.1002/prot.22921
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - ddg_prediction
+  - empirical_energy_function
+  - side_chain_packing
+  - stability
+  keywords:
+  - increasing conformational diversity protocols
+  - single amino acid substitution effects
+  - folding free energy change prediction
+  - rosetta all-atom energy function
+  - structure and stability recapitulation
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: saambe_3d
+  name: SAAMBE-3D
+  route: affinity_maturation
+  year: 2020
+  venue: International Journal of Molecular Sciences
+  venue_type: journal
+  paper:
+    title: 'SAAMBE-3D: Predicting Effect of Mutations on Protein-Protein Interactions'
+    doi: 10.3390/ijms21072563
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - ddg_prediction
+  - supervised_regression
+  - affinity
+  - web_server
+  keywords:
+  - protein-protein binding free energy change
+  - skempi v2.0 benchmark
+  - five-fold cross validation
+  - pearson correlation 0.78 to 0.82
+  - fast genome-wide screening
+  - single point mutations
+  - disease mutation interpretation
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: shan_2022_sars_cov_2
+  name: Deep learning guided antibody optimization for SARS-CoV-2
+  route: affinity_maturation
+  year: 2022
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Deep learning guided optimization of human antibody against SARS-CoV-2 variants with
+      broad neutralization
+    doi: 10.1073/pnas.2122954119
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - supervised_regression
+  - high_throughput_screening
+  - affinity_maturation
+  - cross_reactivity
+  keywords:
+  - sars-cov-2 antibody optimisation
+  - broad neutralisation
+  - machine learning guided mutagenesis
+  - variant escape
+  - rbd binding
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: thermompnn
+  name: ThermoMPNN
+  route: affinity_maturation
+  year: 2024
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Transfer learning to leverage larger datasets for improved prediction of protein stability
+      changes
+    doi: 10.1073/pnas.2314853121
+  code:
+    status: open
+    url: https://github.com/Kuhlman-Lab/ThermoMPNN
+    license: MIT
+    license_url: https://github.com/Kuhlman-Lab/ThermoMPNN/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - ddg_prediction
+  - transfer_learning
+  - message_passing
+  - stability
+  - thermostability
+  - open_source
+  keywords:
+  - structure-based stability change prediction
+  - transfer learning from larger datasets
+  - point mutation ddg regression
+  - message passing structure encoder
+  - single forward pass inference
+  - protein engineering for stability
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: topnettree
+  name: TopNetTree
+  route: affinity_maturation
+  year: 2020
+  venue: Nature Machine Intelligence
+  venue_type: journal
+  paper:
+    title: A topology-based network tree for the prediction of protein-protein binding affinity
+      changes following mutation
+    doi: 10.1038/s42256-020-0149-6
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - supervised_regression
+  - ddg_prediction
+  - affinity
+  keywords:
+  - topnettree
+  - persistent homology
+  - element-specific topology
+  - gradient boosting trees
+  - binding affinity change
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified

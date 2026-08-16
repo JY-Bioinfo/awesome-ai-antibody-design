@@ -1,0 +1,488 @@
+# Geometric and equivariant deep learning - 14 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: atomsurf
+  name: AtomSurf
+  route: geometric_dl
+  year: 2025
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: 'AtomSurf : Surface Representation for Learning on Protein Structures'
+    arxiv: '2309.16519'
+  code:
+    status: open
+    url: https://github.com/Vincentx15/atomsurf
+    license: MIT
+    license_url: https://github.com/Vincentx15/atomsurf/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - antibody
+  - surface_representation
+  - graph_neural_network
+  - equivariant_network
+  - open_source
+  keywords:
+  - molecular surface
+  - atom3d
+  - masif-ligand
+  - epitope prediction
+  - surface and graph fusion
+  - diffusionnet
+  verified:
+    'on': '2026-08-13'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: dmasif
+  name: dMaSIF
+  route: geometric_dl
+  year: 2021
+  venue: CVPR
+  venue_type: conference
+  paper:
+    title: Fast end-to-end learning on protein surfaces
+    doi: 10.1109/cvpr46437.2021.01502
+  code:
+    status: open
+    url: https://github.com/FreyrS/dMaSIF
+    license: CC-BY-NC-ND-4.0
+    license_url: https://github.com/FreyrS/dMaSIF/blob/HEAD/LICENSE.md
+    noncommercial_restriction: true
+  lineage_children:
+  - atomsurf
+  tags:
+  - general_protein
+  - surface_representation
+  - equivariant_network
+  - interface_scoring
+  - academic_only
+  keywords:
+  - differentiable molecular surface
+  - quasi-geodesic convolution
+  - surface points sampled from atom coordinates
+  - no precomputed mesh
+  - interaction site prediction
+  - gpu resident surface generation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: egnn
+  name: EGNN
+  route: geometric_dl
+  year: 2021
+  venue: ICML
+  venue_type: conference
+  paper:
+    title: E(n) Equivariant Graph Neural Networks
+    arxiv: '2102.09844'
+  code:
+    status: open
+    url: https://github.com/vgsatorras/egnn
+    license: MIT
+    license_url: https://github.com/vgsatorras/egnn/blob/HEAD/LICENSE
+  lineage_children:
+  - ablooper
+  - abegdiffuser
+  - paragraph
+  - mean_antibody_design
+  tags:
+  - equivariant_network
+  - graph_neural_network
+  - open_source
+  - general_ml
+  keywords:
+  - e(n) equivariant graph neural network
+  - n-body system
+  - qm9
+  - coordinate update
+  - no spherical harmonics
+  - relative squared distance edge features
+  - graph autoencoder experiments
+  - layer reused by antibody loop and diffusion models
+  verified:
+    'on': '2026-08-13'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: esm_if
+  name: ESM-IF1
+  route: geometric_dl
+  year: 2022
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Learning inverse folding from millions of predicted structures
+    doi: 10.1101/2022.04.10.487779
+    biorxiv: 2022.04.10.487779
+  code:
+    status: open
+    url: https://github.com/facebookresearch/esm
+    license: MIT
+    license_url: https://github.com/facebookresearch/esm/blob/HEAD/LICENSE
+  lineage_children:
+  - antifold
+  tags:
+  - general_protein
+  - inverse_folding
+  - transformer
+  - equivariant_network
+  - zero_shot_scoring
+  - open_source
+  - weights_available
+  keywords:
+  - gvp-transformer encoder
+  - twelve million predicted structures as training data
+  - span masking augmentation
+  - sequence recovery at fixed backbone
+  - mutation effect scoring from structure
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: gearnet
+  name: GearNet
+  route: geometric_dl
+  year: 2022
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Protein Representation Learning by Geometric Structure Pretraining
+    arxiv: '2203.06125'
+  code:
+    status: open
+    url: https://github.com/DeepGraphLearning/GearNet
+    license: MIT
+    license_url: https://github.com/DeepGraphLearning/GearNet/blob/HEAD/LICENSE
+  lineage_children:
+  - gearbind
+  tags:
+  - general_protein
+  - graph_neural_network
+  - message_passing
+  - transfer_learning
+  - open_source
+  - weights_available
+  keywords:
+  - geometry aware relational graph neural network
+  - edge message passing layer
+  - multiview contrastive pretraining
+  - alphafold database structures for pretraining
+  - residue level structure encoder
+  - enzyme commission and gene ontology tasks
+  - esm-gearnet fusion variant
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: gvp
+  name: GVP
+  route: geometric_dl
+  year: 2021
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: Learning from Protein Structure with Geometric Vector Perceptrons
+    arxiv: '2009.01411'
+  code:
+    status: open
+    url: https://github.com/drorlab/gvp
+    license: MIT
+    license_url: https://github.com/drorlab/gvp/blob/HEAD/LICENSE
+  lineage_children:
+  - esm_if
+  - lm_gvp
+  - atomsurf
+  tags:
+  - general_protein
+  - equivariant_network
+  - graph_neural_network
+  - structure_prediction
+  - open_source
+  keywords:
+  - geometric vector perceptron
+  - gvp-gnn
+  - cath
+  - model quality assessment
+  - scalar and vector features
+  - rotation equivariance
+  - atom3d task suite
+  - inverse folding encoder in esm-if1
+  - vector dot and cross product updates
+  verified:
+    'on': '2026-08-13'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: lm_gvp
+  name: LM-GVP
+  route: geometric_dl
+  year: 2022
+  venue: Scientific Reports
+  venue_type: journal
+  paper:
+    title: 'LM-GVP: an extensible sequence and structure informed deep learning framework for
+      protein property prediction'
+    doi: 10.1038/s41598-022-10775-y
+  code:
+    status: open
+    url: https://github.com/aws-samples/lm-gvp
+    license: MIT
+    license_url: https://github.com/aws-samples/lm-gvp/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - protein_language_model
+  - graph_neural_network
+  - equivariant_network
+  - transfer_learning
+  - open_source
+  keywords:
+  - protbert embeddings as node features
+  - gvp-gnn structural encoder
+  - joint sequence and structure fine-tuning
+  - fluorescence and protease stability tasks
+  - gene ontology term prediction
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: masif
+  name: MaSIF
+  route: geometric_dl
+  year: 2020
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: Deciphering interaction fingerprints from protein molecular surfaces using geometric
+      deep learning
+    doi: 10.1038/s41592-019-0666-6
+  code:
+    status: open
+    url: https://github.com/LPDI-EPFL/masif
+    license: Apache-2.0
+    license_url: https://github.com/LPDI-EPFL/masif/blob/HEAD/LICENSE
+  lineage_children:
+  - dmasif
+  tags:
+  - general_protein
+  - surface_representation
+  - graph_neural_network
+  - interface_scoring
+  - open_source
+  keywords:
+  - masif
+  - molecular surface fingerprints
+  - geodesic radial patches
+  - geometric deep learning
+  - interaction site prediction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mpnn_quantum_chemistry
+  name: MPNN
+  route: geometric_dl
+  year: 2017
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Neural Message Passing for Quantum Chemistry
+    arxiv: '1704.01212'
+  code:
+    status: open
+    url: https://github.com/brain-research/mpnn
+    license: Apache-2.0
+    license_url: https://github.com/brain-research/mpnn/blob/HEAD/LICENSE
+  lineage_children:
+  - egnn
+  - gearnet
+  - physnet
+  tags:
+  - general_ml
+  - message_passing
+  - graph_neural_network
+  - energy_and_force_prediction
+  - open_source
+  keywords:
+  - message passing neural network framework
+  - edge network message function
+  - set2set readout
+  - qm9 twelve target regression
+  - unifies earlier graph convolution variants
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: pifold
+  name: PiFold
+  route: geometric_dl
+  year: 2022
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'PiFold: Toward effective and efficient protein inverse folding'
+    arxiv: '2209.12643'
+  code:
+    status: open
+    url: https://github.com/A4Bio/PiFold
+    license: MIT
+    license_url: https://github.com/A4Bio/PiFold/blob/HEAD/license
+  tags:
+  - general_protein
+  - inverse_folding
+  - graph_neural_network
+  - message_passing
+  - open_source
+  keywords:
+  - one shot sequence decoding
+  - pigraph residue featurizer
+  - virtual atoms in edge features
+  - cath sequence recovery
+  - no autoregressive decoder
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: proteinmpnn
+  name: ProteinMPNN
+  route: geometric_dl
+  year: 2022
+  venue: Science
+  venue_type: journal
+  paper:
+    title: Robust deep learning-based protein sequence design using ProteinMPNN
+    doi: 10.1126/science.add2187
+  code:
+    status: open
+    url: https://github.com/dauparas/ProteinMPNN
+    license: MIT
+    license_url: https://github.com/dauparas/ProteinMPNN/blob/HEAD/LICENSE
+  lineage_children:
+  - abmpnn
+  - rfantibody
+  - bindcraft
+  - rfdiffusion
+  tags:
+  - general_protein
+  - inverse_folding
+  - message_passing
+  - graph_neural_network
+  - de_novo_design
+  - open_source
+  - weights_available
+  keywords:
+  - message passing inverse folding
+  - backbone conditioned sequence design
+  - random decoding order
+  - tied decoding for symmetric designs
+  - soluble model variant
+  - side chain and backbone noise augmentation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: scannet
+  name: ScanNet
+  route: geometric_dl
+  year: 2022
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: 'ScanNet: an interpretable geometric deep learning model for structure-based protein
+      binding site prediction'
+    doi: 10.1038/s41592-022-01490-7
+  code:
+    status: open
+    url: https://github.com/jertubiana/ScanNet
+    license: Apache-2.0
+    license_url: https://github.com/jertubiana/ScanNet/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - graph_neural_network
+  - interpretability
+  - epitope_prediction
+  - interface_scoring
+  - open_source
+  keywords:
+  - scannet
+  - interpretable geometric deep learning
+  - atom and amino acid neighbourhood filters
+  - b-cell epitope prediction
+  - binding site prediction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: se3_transformer
+  name: SE(3)-Transformer
+  route: geometric_dl
+  year: 2020
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'SE(3)-Transformers: 3D Roto-Translation Equivariant Attention Networks'
+    arxiv: '2006.10503'
+  code:
+    status: open
+    url: https://github.com/FabianFuchsML/se3-transformer-public
+    license: null
+  lineage_children:
+  - rosettafold
+  - equiformer
+  tags:
+  - general_ml
+  - equivariant_network
+  - transformer
+  - steerable_equivariance
+  - open_source
+  keywords:
+  - se(3) equivariant self attention
+  - type-l feature fields
+  - equivariant attention weights
+  - neighbourhood graph attention
+  - n-body and qm9 benchmarks
+  - se(3) track of rosettafold
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: tensor_field_networks
+  name: Tensor Field Networks
+  route: geometric_dl
+  year: 2018
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'Tensor field networks: Rotation- and translation-equivariant neural networks for 3D
+      point clouds'
+    arxiv: '1802.08219'
+  code:
+    status: open
+    url: https://github.com/tensorfieldnetworks/tensorfieldnetworks
+    license: MIT
+    license_url: https://github.com/tensorfieldnetworks/tensorfieldnetworks/blob/HEAD/LICENSE
+  lineage_children:
+  - se3_transformer
+  - nequip
+  - mace
+  tags:
+  - general_ml
+  - equivariant_network
+  - steerable_equivariance
+  - message_passing
+  - open_source
+  keywords:
+  - tensor field network
+  - spherical harmonic filters
+  - irreducible representations of so(3)
+  - clebsch-gordan tensor product
+  - point cloud convolution
+  - rotation and translation equivariance
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file

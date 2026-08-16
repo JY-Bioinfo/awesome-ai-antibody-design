@@ -1,0 +1,765 @@
+# Conformational ensembles and cryo-EM heterogeneity - 23 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: af2_msa_subsampling
+  name: AF2 MSA subsampling
+  route: conformational_ensembles
+  year: 2022
+  venue: eLife
+  venue_type: journal
+  paper:
+    title: Sampling alternative conformational states of transporters and receptors with AlphaFold2
+    doi: 10.7554/elife.75751
+  code:
+    status: open
+    url: https://github.com/delalamo/af2_conformations
+    license: MIT
+    license_url: https://github.com/delalamo/af2_conformations/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - msa_conditioning
+  - conformational_ensemble
+  - structure_prediction
+  - ensemble_prediction
+  - open_source
+  keywords:
+  - msa subsampling
+  - alternative conformational states
+  - reduced msa depth
+  - transporters and receptors
+  - recycling and seeds
+  - inward and outward facing
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: alphaflow
+  name: AlphaFlow / ESMFlow
+  route: conformational_ensembles
+  year: 2024
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: AlphaFold Meets Flow Matching for Generating Protein Ensembles
+    arxiv: '2402.04845'
+  code:
+    status: open
+    url: https://github.com/bjing2016/alphaflow
+    license: MIT
+    license_url: https://github.com/bjing2016/alphaflow/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - flow_matching
+  - conformational_ensemble
+  - structure_prediction
+  - msa_conditioning
+  - open_source
+  - weights_available
+  keywords:
+  - alphaflow
+  - esmflow
+  - flow matching fine tuning
+  - structure predictor as generator
+  - md ensemble targets
+  - diversity versus precision
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: bioemu
+  name: BioEmu
+  route: conformational_ensembles
+  year: 2025
+  venue: Science
+  venue_type: journal
+  paper:
+    title: Scalable emulation of protein equilibrium ensembles with generative deep learning
+    doi: 10.1126/science.adv9817
+    biorxiv: 2024.12.05.626885
+  code:
+    status: open
+    url: https://github.com/microsoft/bioemu
+    license: MIT
+    license_url: https://github.com/microsoft/bioemu/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - equilibrium_distribution
+  - conformational_ensemble
+  - transfer_learning
+  - open_source
+  - weights_available
+  keywords:
+  - bioemu
+  - biomolecular emulator
+  - equilibrium ensemble emulation
+  - property prediction fine tuning
+  - gpu hours per protein
+  - folding free energies
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: boltzmann_generators
+  name: Boltzmann Generators
+  route: conformational_ensembles
+  year: 2019
+  venue: Science
+  venue_type: journal
+  paper:
+    title: 'Boltzmann generators: Sampling equilibrium states of many-body systems with deep learning'
+    doi: 10.1126/science.aaw1147
+  code:
+    status: open
+    url: https://github.com/noegroup/paper_boltzmann_generators
+    license: CC-BY-4.0
+    license_url: https://github.com/noegroup/paper_boltzmann_generators/blob/HEAD/LICENSE.md
+  lineage_children:
+  - timewarp
+  tags:
+  - general_protein
+  - normalizing_flow
+  - equilibrium_distribution
+  - conformational_ensemble
+  - enhanced_sampling
+  - open_source
+  keywords:
+  - boltzmann generator
+  - invertible latent space
+  - unbiased reweighting
+  - one shot equilibrium sampling
+  - free energy differences
+  - noe group
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: confdiff
+  name: ConfDiff
+  route: conformational_ensembles
+  year: 2024
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Protein Conformation Generation via Force-Guided SE(3) Diffusion Models
+    arxiv: '2403.14088'
+  code:
+    status: open
+    url: https://github.com/bytedance/ConfDiff
+    license: null
+    license_url: https://github.com/bytedance/ConfDiff/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - conformational_ensemble
+  - force_field
+  - equivariant_network
+  - open_source
+  keywords:
+  - confdiff
+  - force guided diffusion
+  - intermediate force guidance
+  - se3 backbone diffusion
+  - physics informed sampling
+  - boltzmann like reweighting
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: cryodrgn
+  name: cryoDRGN
+  route: conformational_ensembles
+  year: 2021
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: 'CryoDRGN: reconstruction of heterogeneous cryo-EM structures using neural networks'
+    doi: 10.1038/s41592-020-01049-4
+  code:
+    status: open
+    url: https://github.com/ml-struct-bio/cryodrgn
+    license: GPL-3.0
+    license_url: https://github.com/ml-struct-bio/cryodrgn/blob/HEAD/LICENSE.txt
+  lineage_children:
+  - opus_dsd
+  tags:
+  - general_protein
+  - variational_autoencoder
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - map_reconstruction
+  - conformational_ensemble
+  - open_source
+  keywords:
+  - cryodrgn
+  - continuous heterogeneity
+  - coordinate based decoder
+  - latent space traversal
+  - ab initio heterogeneous reconstruction
+  - compositional and conformational states
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: cryoensemble
+  name: cryoENsemble
+  route: conformational_ensembles
+  year: 2024
+  venue: Scientific Reports
+  venue_type: journal
+  paper:
+    title: Bayesian reweighting of biomolecular structural ensembles using heterogeneous cryo-EM
+      maps with the cryoENsemble method
+    doi: 10.1038/s41598-024-68468-7
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - conformational_ensemble
+  - map_reconstruction
+  - molecular_dynamics
+  - ensemble_prediction
+  - uncertainty_quantification
+  keywords:
+  - cryoensemble
+  - bayesian reweighting
+  - md ensemble against maps
+  - heterogeneous map restraints
+  - weights per conformer
+  - cross validation of weights
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: cryosparc_3dflex
+  name: 3DFlex
+  route: conformational_ensembles
+  year: 2023
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: '3DFlex: determining structure and motion of flexible proteins from cryo-EM'
+    doi: 10.1038/s41592-023-01853-8
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - map_reconstruction
+  - conformational_ensemble
+  - commercial
+  - no_code
+  keywords:
+  - three dimensional flexible refinement
+  - deformation field model
+  - canonical density and flow
+  - motion aware refinement
+  - improved resolution of flexible regions
+  - cryosparc implementation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: cryosparc_3dva
+  name: 3D Variability Analysis
+  route: conformational_ensembles
+  year: 2021
+  venue: Journal of Structural Biology
+  venue_type: journal
+  paper:
+    title: '3D variability analysis: Resolving continuous flexibility and discrete heterogeneity
+      from single particle cryo-EM'
+    doi: 10.1016/j.jsb.2021.107702
+    biorxiv: 2020.04.08.032466
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - map_reconstruction
+  - conformational_ensemble
+  - commercial
+  - no_code
+  keywords:
+  - three dimensional variability analysis
+  - linear subspace model
+  - principal variability components
+  - cluster and intermediates modes
+  - cryosparc implementation
+  - discrete and continuous heterogeneity
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: deephemnma
+  name: DeepHEMNMA
+  route: conformational_ensembles
+  year: 2022
+  venue: Frontiers in Molecular Biosciences
+  venue_type: journal
+  paper:
+    title: 'DeepHEMNMA: ResNet-based hybrid analysis of continuous conformational heterogeneity
+      in cryo-EM single particle images'
+    doi: 10.3389/fmolb.2022.965645
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - normal_mode_analysis
+  - latent_heterogeneity
+  - conformational_ensemble
+  - supervised_regression
+  keywords:
+  - deephemnma
+  - hybrid electron microscopy normal mode analysis
+  - resnet amplitude regression
+  - continuous heterogeneity
+  - image level conformational parameters
+  - speed up over hemnma
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: dig
+  name: DiG (Distributional Graphormer)
+  route: conformational_ensembles
+  year: 2024
+  venue: Nature Machine Intelligence
+  venue_type: journal
+  paper:
+    title: Predicting equilibrium distributions for molecular systems with deep learning
+    doi: 10.1038/s42256-024-00837-3
+    arxiv: '2306.05445'
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - small_molecule
+  - denoising_diffusion
+  - equilibrium_distribution
+  - conformational_ensemble
+  - transformer
+  - graph_neural_network
+  keywords:
+  - distributional graphormer
+  - equilibrium distribution prediction
+  - diffusion from descriptor
+  - protein and ligand systems
+  - boltzmann weighted states
+  - microsoft research ai4science
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: e2gmm
+  name: e2gmm
+  route: conformational_ensembles
+  year: 2021
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: Deep learning-based mixed-dimensional Gaussian mixture model for characterizing variability
+      in cryo-EM
+    doi: 10.1038/s41592-021-01220-5
+  code:
+    status: open
+    url: https://github.com/cryoem/eman2
+    license: null
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - map_reconstruction
+  - conformational_ensemble
+  - open_source
+  keywords:
+  - e2gmm
+  - gaussian mixture representation
+  - eman2 implementation
+  - neural network decoder
+  - per particle deformation
+  - focused heterogeneity analysis
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: hetsiren
+  name: HetSIREN
+  route: conformational_ensembles
+  year: 2025
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Real-space heterogeneous reconstruction, refinement, and disentanglement of CryoEM
+      conformational states with HetSIREN
+    doi: 10.1038/s41467-025-59135-0
+  code:
+    status: open
+    url: https://github.com/i2pc/Flexutils-Toolkit
+    license: GPL-3.0
+    license_url: https://github.com/i2pc/Flexutils-Toolkit/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - map_reconstruction
+  - conformational_ensemble
+  - open_source
+  keywords:
+  - hetsiren
+  - sinusoidal representation network
+  - real space reconstruction
+  - deformation field decoder
+  - map refinement and disentanglement
+  - flexutils toolkit
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: idpgan
+  name: idpGAN
+  route: conformational_ensembles
+  year: 2023
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Direct generation of protein conformational ensembles via machine learning
+    doi: 10.1038/s41467-023-36443-x
+  code:
+    status: open
+    url: https://github.com/feiglab/idpgan
+    license: GPL-3.0
+    license_url: https://github.com/feiglab/idpgan/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - generative_adversarial_network
+  - conformational_ensemble
+  - coarse_grained
+  - molecular_dynamics
+  - open_source
+  keywords:
+  - idpgan
+  - intrinsically disordered proteins
+  - sequence conditioned generator
+  - coarse grained ensembles
+  - transferable across sequences
+  - md reference ensembles
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: itsflexible
+  name: ITsFlexible
+  route: conformational_ensembles
+  year: 2025
+  venue: Nature Machine Intelligence
+  venue_type: journal
+  paper:
+    title: Predicting the conformational flexibility of antibody and T cell receptor complementarity-determining
+      regions
+    doi: 10.1038/s42256-025-01131-6
+    biorxiv: 2025.03.19.644119
+  code:
+    status: open
+    url: https://github.com/oxpig/ITsFlexible
+    license: MIT
+    license_url: https://github.com/oxpig/ITsFlexible/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - conformational_ensemble
+  - graph_neural_network
+  - classification
+  - open_source
+  keywords:
+  - itsflexible
+  - cdr loop flexibility
+  - conformational change classification
+  - pr auc
+  - opig
+  - plddt is not flexibility
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: manifoldem
+  name: ManifoldEM
+  route: conformational_ensembles
+  year: 2022
+  venue: IEEE Transactions on Computational Imaging
+  venue_type: journal
+  paper:
+    title: 'Recovery of Conformational Continuum From Single-Particle Cryo-EM Images: Optimization
+      of ManifoldEM Informed by Ground Truth'
+    doi: 10.1109/tci.2022.3174801
+    biorxiv: 2021.06.18.449029
+  code:
+    status: open
+    url: https://github.com/evanseitz/ManifoldEM_Python
+    license: GPL-3.0
+    license_url: https://github.com/evanseitz/ManifoldEM_Python/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - conformational_ensemble
+  - interpretability
+  - open_source
+  keywords:
+  - manifoldem
+  - diffusion maps on projections
+  - conformational continuum
+  - energy landscape from images
+  - ground truth informed benchmarking
+  - occupancy and free energy
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mdspace
+  name: MDSPACE
+  route: conformational_ensembles
+  year: 2023
+  venue: Journal of Molecular Biology
+  venue_type: journal
+  paper:
+    title: 'MDSPACE: Extracting Continuous Conformational Landscapes from Cryo-EM Single Particle
+      Datasets Using 3D-to-2D Flexible Fitting based on Molecular Dynamics Simulation'
+    doi: 10.1016/j.jmb.2023.167951
+  code:
+    status: open
+    url: https://github.com/scipion-em/scipion-em-continuousflex
+    license: GPL-3.0
+    license_url: https://github.com/scipion-em/scipion-em-continuousflex/blob/HEAD/LICENCE
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - molecular_dynamics
+  - conformational_ensemble
+  - latent_heterogeneity
+  - open_source
+  keywords:
+  - mdspace
+  - 3d to 2d flexible fitting
+  - molecular dynamics fitting
+  - atomic model per particle
+  - continuous conformational landscape
+  - continuousflex plugin
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: multi_cryogan
+  name: Multi-CryoGAN
+  route: conformational_ensembles
+  year: 2020
+  venue: Computer Vision - ECCV 2020 Workshops
+  venue_type: workshop
+  paper:
+    title: 'Multi-CryoGAN: Reconstruction of Continuous Conformations in Cryo-EM Using Generative
+      Adversarial Networks'
+    doi: 10.1007/978-3-030-66415-2_28
+  code:
+    status: open
+    url: https://github.com/harshit-gupta-cor/CryoGAN
+    license: null
+  tags:
+  - general_protein
+  - generative_adversarial_network
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - map_reconstruction
+  - open_source
+  keywords:
+  - multi cryogan
+  - adversarial image formation model
+  - continuous conformations
+  - no pose estimation required
+  - distribution matching reconstruction
+  - simulated particle stacks
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: opus_dsd
+  name: OPUS-DSD
+  route: conformational_ensembles
+  year: 2023
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: 'OPUS-DSD: deep structural disentanglement for cryo-EM single-particle analysis'
+    doi: 10.1038/s41592-023-02031-6
+  code:
+    status: open
+    url: https://github.com/alncat/opusDSD
+    license: GPL-3.0
+    license_url: https://github.com/alncat/opusDSD/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - variational_autoencoder
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - map_reconstruction
+  - interpretability
+  - open_source
+  keywords:
+  - opus dsd
+  - structural disentanglement
+  - 3d volume decoder
+  - composition and conformation separated
+  - smoothness prior
+  - restrained latent space
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: recovar
+  name: RECOVAR
+  route: conformational_ensembles
+  year: 2025
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Cryo-EM heterogeneity analysis using regularized covariance estimation and kernel regression
+    doi: 10.1073/pnas.2419140122
+    biorxiv: 2023.10.28.564422
+  code:
+    status: open
+    url: https://github.com/ma-gilles/recovar
+    license: MIT
+    license_url: https://github.com/ma-gilles/recovar/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - map_reconstruction
+  - conformational_ensemble
+  - uncertainty_quantification
+  - open_source
+  keywords:
+  - recovar
+  - regularized covariance estimation
+  - kernel regression volumes
+  - no neural network
+  - deformable motion estimation
+  - principal volume components
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: str2str
+  name: Str2Str
+  route: conformational_ensembles
+  year: 2023
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'Str2Str: A Score-based Framework for Zero-shot Protein Conformation Sampling'
+    arxiv: '2306.03117'
+  code:
+    status: open
+    url: https://github.com/lujiarui/Str2Str
+    license: MIT
+    license_url: https://github.com/lujiarui/Str2Str/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - score_matching
+  - denoising_diffusion
+  - conformational_ensemble
+  - zero_shot_scoring
+  - equivariant_network
+  - open_source
+  keywords:
+  - str2str
+  - structure to structure translation
+  - forward backward noising
+  - zero shot conformation sampling
+  - no md at inference
+  - pdb only training
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: timewarp
+  name: Timewarp
+  route: conformational_ensembles
+  year: 2023
+  venue: Advances in Neural Information Processing Systems 36
+  venue_type: conference
+  paper:
+    title: 'Timewarp: Transferable Acceleration of Molecular Dynamics by Learning Time-Coarsened
+      Dynamics'
+    doi: 10.52202/075280-2300
+    arxiv: '2302.01170'
+  code:
+    status: open
+    url: https://github.com/microsoft/timewarp
+    license: MIT
+    license_url: https://github.com/microsoft/timewarp/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - normalizing_flow
+  - molecular_dynamics
+  - conformational_ensemble
+  - enhanced_sampling
+  - transformer
+  - open_source
+  keywords:
+  - timewarp
+  - time coarsened dynamics
+  - conditional normalizing flow
+  - large timestep proposals
+  - mcmc correction
+  - transferable across peptides
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: zernike3d_landscapes
+  name: Zernike3Deep
+  route: conformational_ensembles
+  year: 2023
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Estimating conformational landscapes from Cryo-EM particles by 3D Zernike polynomials
+    doi: 10.1038/s41467-023-35791-y
+  code:
+    status: open
+    url: https://github.com/scipion-em/scipion-em-flexutils
+    license: GPL-3.0
+    license_url: https://github.com/scipion-em/scipion-em-flexutils/blob/HEAD/LICENSE
+  lineage_children:
+  - hetsiren
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - latent_heterogeneity
+  - conformational_ensemble
+  - map_reconstruction
+  - open_source
+  keywords:
+  - zernike3deep
+  - 3d zernike polynomials
+  - deformation field basis
+  - conformational landscape estimation
+  - particle level flexibility
+  - scipion plugin
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file

@@ -1,0 +1,84 @@
+/* Roadmap view. Loaded after style.css, which carries the shared shell.
+   The plot is drawn as SVG, so its colours come from variables here rather than from the
+   markup: that is what lets one dark-mode block re-theme the whole timeline. */
+:root{--rm-plot:#ffffff; --rm-band:#faf9f3; --rm-band-alt:#f2efe7; --rm-hollow:#ffffff;
+  --rm-ink:#000000; --rm-muted:#4a4a4a; --rm-grid:#ece9e2; --rm-rule:#ded9cf;
+  --rm-edge:#8a8a8a; --rm-field:#ffffff; --rm-border:#b9b6ae;
+  --rm-compressed:rgba(0,0,0,0.045)}
+#rm-controls{margin:24px 0 10px;padding:16px 18px;background:var(--panel);border-radius:10px}
+#rm-q{width:100%;padding:10px 12px;font-size:1rem;border:1px solid var(--rm-border);
+  border-radius:7px;background:var(--rm-field);color:var(--ink)}
+.rm-row{display:flex;flex-wrap:wrap;align-items:center;gap:7px 18px;margin:10px 0 0}
+.rm-row label{display:inline-flex;align-items:center;gap:6px}
+#rm-from{width:auto;min-width:9em}
+#rm-stage-filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+#rm-stage-filters label{display:inline-flex;align-items:center;gap:6px;font-size:0.82rem;
+  padding:4px 9px;border:1px solid var(--rm-border);border-radius:999px;
+  background:var(--rm-field);color:var(--ink);cursor:pointer}
+#rm-stage-filters .sw{width:10px;height:10px;border-radius:50%;display:inline-block}
+header,main,footer{max-width:1660px}
+#rm-plot-wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px;margin-top:8px;
+  align-items:start}
+#rm-plot{overflow-x:auto;background:var(--rm-plot);border:1px solid var(--rm-rule);
+  border-radius:10px}
+#rm-plot svg{display:block;margin:0 auto}
+#rm-detail{background:var(--panel);border-radius:10px;padding:16px;position:sticky;top:16px;
+  max-height:78vh;overflow:auto}
+#rm-detail h3{margin:0 0 4px;font-size:1.02rem}
+#rm-detail dl{margin:10px 0 0;font-size:0.85rem}
+#rm-detail dt{color:#4a4a4a;text-transform:uppercase;font-size:0.68rem;letter-spacing:0.06em;
+  margin-top:9px}
+#rm-detail dd{margin:2px 0 0}
+#rm-detail ul{margin:4px 0 0;padding-left:18px;font-size:0.85rem}
+.rm-tag{display:inline-block;font-size:0.72rem;background:#fff;border:1px solid #cfcabf;
+  border-radius:999px;padding:1px 8px;margin:2px 3px 0 0}
+.lane-band{fill:var(--rm-band)}
+.lane-band.alt{fill:var(--rm-band-alt)}
+.lane-label{font-size:11.5px;fill:var(--rm-ink)}
+.lane-count{font-size:10px;fill:var(--rm-muted)}
+.stage-label{font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
+  fill:var(--rm-muted)}
+.stage-rule{stroke:var(--rm-rule);stroke-width:1}
+.axis-line{stroke:var(--rm-border);stroke-width:1}
+.axis-tick{font-size:10px;fill:var(--rm-muted)}
+.axis-grid{stroke:var(--rm-grid);stroke-width:1}
+.compressed-band{fill:var(--rm-compressed)}
+.compressed-edge{stroke:var(--rm-rule);stroke-width:1;stroke-dasharray:3 3}
+.axis-break{stroke:var(--rm-border);stroke-width:1.2;fill:none}
+.axis-break-mask{fill:var(--rm-plot)}
+.edge{fill:none;stroke:var(--rm-edge);stroke-width:0.8;opacity:0.26}
+.edge.up{stroke:var(--accent);stroke-width:1.6;opacity:0.95}
+.edge.down{stroke:var(--amber);stroke-width:1.6;opacity:0.95}
+.node{cursor:pointer;stroke-width:1.4}
+.node.hollow,.key-hollow{fill:var(--rm-hollow)}
+.key-filled{fill:var(--rm-ink);stroke:var(--rm-ink)}
+.key-hollow{stroke:var(--rm-ink)}
+.node.sel{stroke:var(--rm-ink);stroke-width:2.4}
+.dim{opacity:0.12}
+#rm-legend{margin-top:14px;font-size:0.82rem;color:#4a4a4a}
+#rm-legend .key{display:inline-flex;align-items:center;gap:6px;margin-right:16px}
+#rm-index{margin:26px 0 40px}
+#rm-index h2{font-size:1.15rem}
+#rm-index details{background:var(--panel);border-radius:9px;padding:10px 14px;margin-bottom:8px}
+#rm-index summary{cursor:pointer;font-weight:700}
+#rm-index h4{margin:12px 0 2px;font-size:0.9rem}
+#rm-index ol{margin:0;padding-left:22px;font-size:0.86rem;columns:2;column-gap:26px}
+@media (prefers-color-scheme:dark){
+  :root{--rm-plot:#151515; --rm-band:#161616; --rm-band-alt:#1e1e1e; --rm-hollow:#151515;
+    --rm-ink:#f2f0ea; --rm-muted:#b9b6ae; --rm-grid:#262626; --rm-rule:#333;
+    --rm-edge:#9a9a9a; --rm-field:#181818; --rm-border:#3a3a3a;
+    --rm-compressed:rgba(255,255,255,0.05)}
+  #rm-controls,#rm-detail,#rm-index details{background:#1c1c1c}
+  #rm-from,#rm-q,#rm-stage-filters label{background:#181818;color:#f2f0ea;border-color:#3a3a3a}
+  .rm-tag{background:#181818;color:#f2f0ea;border-color:#3a3a3a}
+  #rm-legend,#rm-detail dt{color:#b9b6ae}
+}
+@media (max-width:1620px){
+  #rm-plot-wrap{grid-template-columns:1fr}
+  #rm-detail{position:static;max-height:none}
+}
+@media (max-width:900px){
+  #rm-plot-wrap{grid-template-columns:1fr}
+  #rm-detail{position:static;max-height:none}
+  #rm-index ol{columns:1}
+}

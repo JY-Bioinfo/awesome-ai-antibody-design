@@ -1,0 +1,150 @@
+# Controlled tag vocabulary.
+#
+# Every value in an entry's `tags` list MUST appear here. CI fails otherwise.
+# Tags drive the site facets and the inverted keyword index, so a synonym added
+# by hand ("free-energy-perturbation" next to "free_energy_perturbation")
+# silently splits a facet. Add the term here first, then use it.
+#
+# Rules for adding a term:
+#   - lowercase, ASCII, underscores, no plurals unless the concept is plural
+#   - it must partition entries usefully: a tag that would apply to >70% or to
+#     exactly one entry is usually the wrong granularity
+#   - it must be a factual attribute, never a quality judgement
+#
+# `keywords` (the other list on each entry) is free text and NOT validated;
+# use it for specific model names, assay names and phrases worth searching.
+
+facets:
+
+  modality:
+    label: Modality
+    terms:
+      antibody:            Conventional paired-chain antibody or Fab/Fv/IgG.
+      nanobody_vhh:        Single-domain antibody, VHH, nanobody or VNAR.
+      tcr:                 T-cell receptor.
+      general_protein:     Method developed on general proteins, not antibody-specific.
+      miniprotein_binder:  De novo miniprotein or peptide binder scaffolds.
+      antigen:             Work centred on the antigen side of the interface.
+      glycan:              Glycosylation or glycan-aware modelling.
+      general_ml:          Originating machine-learning method whose own subject matter is
+                           not biological; admitted only with lineage_children.
+      small_molecule:      Organic molecules or molecular fragments as the modelled system,
+                           typically as quantum reference data for a potential.
+
+  technique:
+    label: Technique
+    terms:
+      equivariant_network:      SE(3)/E(n)-equivariant or invariant geometric network.
+      graph_neural_network:     Message passing over residue or atom graphs.
+      surface_representation:   Molecular-surface or mesh-based encoders.
+      protein_language_model:   Self-supervised sequence model over proteins or repertoires.
+      structure_token:          Discrete structural vocabulary or structure tokenizer.
+      msa_conditioning:         Multiple-sequence-alignment or homolog-set conditioning.
+      transformer:              Attention-based architecture as the core contribution.
+      diffusion_model:          Denoising diffusion generative model.
+      flow_matching:            Flow matching or continuous normalising flow.
+      autoregressive_generation: Left-to-right or order-agnostic autoregressive decoding.
+      inverse_folding:          Sequence design conditioned on a fixed backbone.
+      hallucination:            Design by optimising a predictor's own objective.
+      in_context_learning:      Task adaptation from context examples without weight updates.
+      contrastive_learning:     Representation learning that pulls matched pairs together in embedding space.
+      transfer_learning:        Pretrain-then-finetune or embedding-plus-head pipelines.
+      ensemble_prediction:      Multi-model or multi-seed ensembling as the mechanism.
+      uncertainty_quantification: Calibrated confidence, conformal or Bayesian uncertainty.
+      active_learning:          Acquisition-driven iterative experiment selection.
+      bayesian_optimisation:    Surrogate-model optimisation of an experimental objective.
+      directed_evolution:       In vitro or in silico iterative mutation and selection.
+      docking:                  Rigid or flexible protein-protein docking search.
+      rigid_body_sampling:      Systematic or stochastic rigid-body pose enumeration.
+      loop_modelling:           Explicit CDR or general loop conformational search.
+      homology_modelling:       Template- or grafting-based structural modelling.
+      side_chain_packing:       Rotamer repacking or side-chain optimisation.
+      force_field:              Classical additive or polarisable force field.
+      molecular_dynamics:       Explicit- or implicit-solvent dynamics simulation.
+      enhanced_sampling:        Metadynamics, replica exchange, accelerated or steered MD.
+      coarse_grained:           Reduced-resolution simulation model.
+      free_energy_perturbation: Alchemical FEP or thermodynamic-integration free energies.
+      mmpbsa:                   End-point MM/PBSA or MM/GBSA binding free energy.
+      statistical_potential:    Knowledge-based potential fitted to structural statistics.
+      empirical_energy_function: Empirically weighted energy terms such as FoldX-style scoring.
+      ddg_prediction:           Prediction of stability or binding free-energy change on mutation.
+      zero_shot_scoring:        Scoring variants without task-specific training labels.
+      supervised_regression:    Supervised regression on measured properties.
+      classification:           Supervised classification of a discrete property.
+      multi_objective_optimisation: Explicit trade-off across several objectives.
+      high_throughput_screening: Display, FACS or array selection at library scale.
+      deep_mutational_scanning: Saturating or near-saturating mutational assay.
+      next_generation_sequencing: Sequencing-based readout of libraries or repertoires.
+      sequence_numbering:       Germline assignment, numbering scheme or CDR delineation.
+      interpretability:         Attribution, probing or mechanistic analysis of a model.
+      denoising_diffusion:      Forward-noising and learned-reverse denoising formulation.
+      score_matching:           Score or noise-conditional score estimation, including SDE forms.
+      stochastic_interpolant:   Interpolant or bridge construction between two distributions.
+      machine_learning_potential: Interatomic potential learned from quantum energies and forces.
+      polarizable_force_field:  Force field with explicit electronic polarisation.
+      coarse_grained_force_field: Parameter set for a reduced-resolution representation.
+      quantum_reference_data:   Ab initio or DFT calculations used as training or reference labels.
+      steerable_equivariance:   Spherical-harmonic or irreducible-representation feature spaces.
+      message_passing:          Neighbour aggregation over a graph as the core mechanism.
+      normalizing_flow:         Invertible density model with exact likelihood.
+      variational_autoencoder:  Latent-variable model trained by a variational bound.
+      generative_adversarial_network: Generator trained against a discriminator.
+      masked_language_modelling: Training by reconstructing masked tokens.
+      autoregressive_language_model: Next-token prediction over sequences as the training task.
+      single_particle_reconstruction: Reconstruction of density from cryo-EM particle images.
+      normal_mode_analysis:     Elastic-network or vibrational-mode description of motion.
+      latent_heterogeneity:     Continuous latent-space modelling of structural variability.
+      implicit_solvent:         Continuum or generalised-Born treatment of solvation.
+
+  objective:
+    label: Objective
+    terms:
+      structure_prediction:   Predict a monomer, Fv or complex structure.
+      complex_prediction:     Predict the bound antibody-antigen complex specifically.
+      conformational_ensemble: Predict flexibility or multiple conformational states.
+      cdr_loop_modelling:     Model or refine CDR loops, H3 in particular.
+      epitope_prediction:     Locate the antigen epitope.
+      paratope_prediction:    Locate the antibody paratope or binding residues.
+      interface_scoring:      Rank or score candidate interfaces and poses.
+      affinity:               Predict or optimise binding affinity or KD.
+      affinity_maturation:    Improve affinity of an existing lead.
+      de_novo_design:         Create a binder without a starting lead.
+      epitope_targeted_design: Design conditioned on a specified epitope.
+      library_design:         Construct or diversify a display library.
+      repertoire_mining:      Mine natural or immunised repertoires.
+      humanization:           Reduce non-human content of a lead.
+      humanness:              Score similarity to human germline or repertoire.
+      immunogenicity:         Predict T-cell/B-cell epitopes or ADA risk.
+      developability:         Multi-property manufacturability assessment.
+      aggregation:            Aggregation propensity or self-association.
+      viscosity:              High-concentration viscosity behaviour.
+      solubility:             Solubility or phase behaviour.
+      expression:             Titre or expressibility.
+      thermostability:        Melting temperature or thermal unfolding.
+      polyreactivity:         Non-specific binding to unrelated ligands.
+      specificity:            On-target versus off-target discrimination.
+      cross_reactivity:       Deliberate breadth across antigen variants.
+      stability:              General folding stability.
+      benchmark:              The contribution is an evaluation set or protocol.
+      dataset:                The contribution is measured or curated data.
+      review:                 Survey or perspective without a new method.
+      software_tool:          The contribution is a released tool or package.
+      energy_and_force_prediction: Predict potential energy and atomic forces.
+      equilibrium_distribution: Reproduce a Boltzmann or equilibrium population of states.
+      map_reconstruction:     Recover density maps or their variability from experimental images.
+      pretraining_corpus:     The contribution is a corpus used to pretrain models.
+      numbering_scheme:       Define a residue numbering or CDR delineation convention.
+      book:                   Book or edited volume.
+      course:                 Course, lecture series or public courseware.
+      protocol:               Step-by-step protocol chapter or reproducible recipe.
+
+  availability:
+    label: Availability
+    terms:
+      open_source:      Source code released under an OSI or Creative Commons licence.
+      weights_available: Trained parameters downloadable.
+      no_code:          No implementation released.
+      commercial:       Requires a paid commercial licence.
+      academic_only:    Free for academic use only, commercial use restricted.
+      registration:     Requires account creation or a signed agreement.
+      web_server:       Usable through a hosted web interface.

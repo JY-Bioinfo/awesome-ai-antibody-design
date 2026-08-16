@@ -1,0 +1,14 @@
+# Build intermediate: derived from the maintainer's private reading notes, which are
+# not part of this repository. The published data layer (data/**.yaml) is the output.
+build/raw_extract.json
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
+*.swp

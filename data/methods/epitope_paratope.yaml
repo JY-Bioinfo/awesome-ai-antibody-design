@@ -1,0 +1,578 @@
+# Epitope, paratope and docking - 19 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: ab_ligity
+  name: Ab-Ligity
+  route: epitope_paratope
+  year: 2021
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: 'Ab-Ligity: identifying sequence-dissimilar antibodies that bind to the same epitope'
+    doi: 10.1080/19420862.2021.1873478
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - surface_representation
+  - epitope_prediction
+  - specificity
+  keywords:
+  - ab-ligity
+  - structural interface similarity
+  - sequence-dissimilar antibodies
+  - same epitope identification
+  - hashed triangle descriptors
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: abcpred
+  name: ABCpred
+  route: epitope_paratope
+  year: 2006
+  venue: 'Proteins: Structure, Function, and Bioinformatics'
+  venue_type: journal
+  paper:
+    title: Prediction of continuous B-cell epitopes in an antigen using recurrent neural network
+    doi: 10.1002/prot.21078
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antigen
+  - epitope_prediction
+  - classification
+  - web_server
+  keywords:
+  - recurrent neural network classifier
+  - feed-forward network comparison
+  - continuous linear b-cell epitopes
+  - fixed length peptide windows
+  - peptide vaccine design support
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: abepitope
+  name: AbEpiTope-1.0
+  route: epitope_paratope
+  year: 2025
+  venue: Science Advances
+  venue_type: journal
+  paper:
+    title: 'AbEpiTope-1.0: Improved antibody target prediction by use of AlphaFold and inverse
+      folding'
+    doi: 10.1126/sciadv.adu1823
+  code:
+    status: open
+    url: https://github.com/mnielLab/AbEpiTope-1.0
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - epitope_prediction
+  - inverse_folding
+  - complex_prediction
+  - open_source
+  keywords:
+  - abepitope-1.0
+  - alphafold modelled antibody-antigen complexes
+  - inverse folding residue scores
+  - esm-if representations
+  - antibody target epitope ranking
+  - solved and modelled structure evaluation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: antibody_ipatch
+  name: Antibody i-Patch
+  route: epitope_paratope
+  year: 2013
+  venue: Protein Engineering Design and Selection
+  venue_type: journal
+  paper:
+    title: Antibody i-Patch prediction of the antibody binding site improves rigid local antibody-antigen
+      docking
+    doi: 10.1093/protein/gzt043
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - statistical_potential
+  - paratope_prediction
+  - docking
+  keywords:
+  - antibody i-patch
+  - contact propensity
+  - binding site prediction
+  - rigid local docking
+  - interface residue scoring
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: atomic_flexibility_abag
+  name: Atomic flexibility for Ab-Ag interaction
+  route: epitope_paratope
+  year: 2025
+  venue: PLOS Computational Biology
+  venue_type: journal
+  paper:
+    title: Enhancing antibody-antigen interaction prediction with atomic flexibility
+    doi: 10.1371/journal.pcbi.1013576
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - conformational_ensemble
+  - interface_scoring
+  - graph_neural_network
+  - molecular_dynamics
+  keywords:
+  - atomic flexibility features
+  - b factor and fluctuation input
+  - interaction prediction with dynamics
+  - paratope epitope contacts
+  - flexibility improves prediction
+  - graph representation of interface
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: bepipred3
+  name: BepiPred-3.0
+  route: epitope_paratope
+  year: 2022
+  venue: Protein Science
+  venue_type: journal
+  paper:
+    title: 'BepiPred-3.0: Improved B-cell epitope prediction using protein language models'
+    doi: 10.1002/pro.4497
+  code:
+    status: open
+    url: https://github.com/UberClifford/BepiPred3.0-Predictor
+    license: null
+  tags:
+  - antigen
+  - protein_language_model
+  - epitope_prediction
+  - web_server
+  keywords:
+  - bepipred-3.0
+  - esm-2 embeddings
+  - linear and conformational epitopes
+  - b-cell epitope residues
+  - antigen sequence input
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: calm
+  name: CALM
+  route: epitope_paratope
+  year: 2026
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Contrastive learning for antibody-antigen sequence-to-specificity prediction
+    doi: 10.64898/2026.02.25.707916
+    biorxiv: 2026.02.25.707916
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - contrastive_learning
+  - protein_language_model
+  - specificity
+  keywords:
+  - dual encoder antibody antigen retrieval
+  - antiberty antibody tower
+  - esm-2 650m antigen tower
+  - symmetric multi-positive contrastive loss
+  - learnable temperature
+  - epitope and paratope masking
+  - five angstrom interface contacts
+  - mmseqs2 antigen identity splits
+  - sabdab paired training set
+  - recall at ten retrieval metric
+  - cross-attentive decoder proposed
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: discotope3
+  name: DiscoTope-3.0
+  route: epitope_paratope
+  year: 2024
+  venue: Frontiers in Immunology
+  venue_type: journal
+  paper:
+    title: 'DiscoTope-3.0: improved B-cell epitope prediction using inverse folding latent representations'
+    doi: 10.3389/fimmu.2024.1322712
+  code:
+    status: open
+    url: https://github.com/Magnushhoie/discotope3_web
+    license: CC-BY-NC-4.0
+    license_url: https://github.com/Magnushhoie/discotope3_web/blob/HEAD/LICENSE
+    noncommercial_restriction: true
+  tags:
+  - antigen
+  - inverse_folding
+  - epitope_prediction
+  - web_server
+  - open_source
+  keywords:
+  - discotope-3.0
+  - b-cell epitope prediction
+  - esm-if1 latent representations
+  - solvent exposure
+  - predicted structure robustness
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: ellipro
+  name: ElliPro
+  route: epitope_paratope
+  year: 2008
+  venue: BMC Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'ElliPro: a new structure-based tool for the prediction of antibody epitopes'
+    doi: 10.1186/1471-2105-9-514
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antigen
+  - epitope_prediction
+  - web_server
+  keywords:
+  - residue protrusion index
+  - ellipsoid approximation of protein shape
+  - discontinuous epitope clustering
+  - structure-based b-cell epitope tool
+  - solvent accessibility and flexibility
+  - vaccine and immunodiagnostic design
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: epi4ab
+  name: Epi4Ab
+  route: epitope_paratope
+  year: 2025
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: 'Epi4Ab: a data-driven prediction model of conformational epitopes for specific antibody
+      VH/VL families and CDRs sequences'
+    doi: 10.1080/19420862.2025.2531227
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - epitope_prediction
+  - classification
+  - specificity
+  keywords:
+  - epi4ab
+  - conformational epitope prediction
+  - vh and vl family conditioning
+  - cdr sequence input features
+  - data-driven epitope model
+  - antibody-specific epitope residues
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: epipred
+  name: EpiPred
+  route: epitope_paratope
+  year: 2014
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: Improving B-cell epitope prediction and its application to global antibody-antigen
+      docking
+    doi: 10.1093/bioinformatics/btu190
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - statistical_potential
+  - epitope_prediction
+  - docking
+  keywords:
+  - epipred
+  - antibody-specific epitope prediction
+  - asymmetric antibody-antigen scoring
+  - global docking reranking
+  - surface patch matching
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: paragraph
+  name: Paragraph
+  route: epitope_paratope
+  year: 2023
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: Paragraph-antibody paratope prediction using graph neural networks with minimal feature
+      vectors
+    doi: 10.1093/bioinformatics/btac732
+  code:
+    status: open
+    url: https://github.com/oxpig/Paragraph
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/Paragraph/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - graph_neural_network
+  - paratope_prediction
+  - open_source
+  keywords:
+  - paragraph
+  - paratope prediction
+  - equivariant graph features
+  - minimal feature vectors
+  - predicted structures as input
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: parapred
+  name: Parapred
+  route: epitope_paratope
+  year: 2018
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'Parapred: antibody paratope prediction using convolutional and recurrent neural networks'
+    doi: 10.1093/bioinformatics/bty305
+  code:
+    status: open
+    url: https://github.com/eliberis/parapred
+    license: MIT
+    license_url: https://github.com/eliberis/parapred/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - transformer
+  - paratope_prediction
+  - open_source
+  keywords:
+  - parapred
+  - paratope prediction
+  - convolutional neural network
+  - bidirectional lstm
+  - sequence-only cdr input
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: pecan
+  name: PECAN
+  route: epitope_paratope
+  year: 2020
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: Learning context-aware structural representations to predict antigen and antibody binding
+      interfaces
+    doi: 10.1093/bioinformatics/btaa263
+  code:
+    status: open
+    url: https://github.com/vamships/PECAN
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - graph_neural_network
+  - paratope_prediction
+  - epitope_prediction
+  - open_source
+  keywords:
+  - pecan
+  - context-aware structural representation
+  - graph convolution with attention
+  - partner-specific interface prediction
+  - transfer learning from general proteins
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: pepnet
+  name: PEPNet
+  route: epitope_paratope
+  year: 2026
+  venue: Briefings in Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'PEPNet: a two-stage point cloud framework with hierarchical embedding and antigen-antibody
+      interaction modeling for epitope prediction'
+    doi: 10.1093/bib/bbag067
+  code:
+    status: open
+    url: https://github.com/Zhijian-Xu/PEPNet
+    license: MIT
+    license_url: https://github.com/Zhijian-Xu/PEPNet/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - antigen
+  - epitope_prediction
+  - surface_representation
+  - graph_neural_network
+  - open_source
+  keywords:
+  - pepnet
+  - two-stage point cloud framework
+  - hierarchical residue and atom embedding
+  - antigen-antibody interaction modelling
+  - conformational epitope prediction
+  - point cloud surface features
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: proabc2
+  name: proABC-2
+  route: epitope_paratope
+  year: 2020
+  venue: Bioinformatics
+  venue_type: journal
+  paper:
+    title: 'proABC-2: PRediction of AntiBody contacts v2 and its application to information-driven
+      docking'
+    doi: 10.1093/bioinformatics/btaa644
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - classification
+  - paratope_prediction
+  - docking
+  - open_source
+  keywords:
+  - proabc-2
+  - antibody contact prediction
+  - convolutional network
+  - haddock restraints
+  - information-driven docking
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: sema
+  name: SEMA
+  route: epitope_paratope
+  year: 2022
+  venue: Frontiers in Immunology
+  venue_type: journal
+  paper:
+    title: 'SEMA: Antigen B-cell conformational epitope prediction using deep transfer learning'
+    doi: 10.3389/fimmu.2022.960985
+  code:
+    status: open
+    url: https://github.com/AIRI-Institute/SEMAi
+    license: null
+  tags:
+  - antigen
+  - protein_language_model
+  - transfer_learning
+  - epitope_prediction
+  - web_server
+  keywords:
+  - sema
+  - conformational epitope prediction
+  - esm-1v transfer learning
+  - hydrogen-deuterium exchange data
+  - epitope residue ranking
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: space2
+  name: SPACE2
+  route: epitope_paratope
+  year: 2023
+  venue: Frontiers in Molecular Biosciences
+  venue_type: journal
+  paper:
+    title: Improved computational epitope profiling using structural models identifies a broader
+      diversity of antibodies that bind to the same epitope
+    doi: 10.3389/fmolb.2023.1237621
+  code:
+    status: open
+    url: https://github.com/oxpig/SPACE2
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/SPACE2/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - homology_modelling
+  - epitope_prediction
+  - specificity
+  - open_source
+  keywords:
+  - space2
+  - structural antibody clustering
+  - cdr structural alignment
+  - epitope profiling
+  - binder grouping by structure
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: walle_pp
+  name: WALLE++
+  route: epitope_paratope
+  year: 2025
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Improved Graph-Based Antibody-Aware Epitope Prediction with Protein Language Model-Based
+      Embeddings
+    doi: 10.1101/2025.02.12.637989
+  code:
+    status: open
+    url: https://github.com/mansoor181/walle-pp
+    license: null
+  tags:
+  - antibody
+  - antigen
+  - epitope_prediction
+  - graph_neural_network
+  - protein_language_model
+  - benchmark
+  - open_source
+  keywords:
+  - walle-pp
+  - graph convolutional epitope prediction
+  - asep benchmark evaluation
+  - antiberty antibody embeddings
+  - prottrans and esm-2 antigen embeddings
+  - plm embedding ablation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found

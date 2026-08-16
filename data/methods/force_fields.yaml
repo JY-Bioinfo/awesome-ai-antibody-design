@@ -1,0 +1,1054 @@
+# Force fields and machine-learned potentials - 35 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: a99sb_disp
+  name: a99SB-disp
+  route: force_fields
+  year: 2018
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: Developing a molecular dynamics force field for both folded and disordered protein
+      states
+    doi: 10.1073/pnas.1800690115
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - force_field
+  - molecular_dynamics
+  - no_code
+  keywords:
+  - one parameter set for folded and disordered states
+  - paired with a modified tip4p water
+  - balanced secondary structure propensities
+  - flexible loop ensemble accuracy
+  - validated against nmr and saxs observables
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: ai2bmd
+  name: AI2BMD
+  route: force_fields
+  year: 2024
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: Ab initio characterization of protein molecular dynamics with AI2BMD
+    doi: 10.1038/s41586-024-08127-z
+  code:
+    status: open
+    url: https://github.com/microsoft/AI2BMD
+    license: MIT
+    license_url: https://github.com/microsoft/AI2BMD/blob/HEAD/LICENSE
+  lineage_children:
+  - visnet_pima
+  tags:
+  - general_protein
+  - machine_learning_potential
+  - molecular_dynamics
+  - open_source
+  keywords:
+  - protein fragmentation into dipeptide units
+  - generalizable potential for whole proteins
+  - ab initio quality trajectories
+  - free energy and folding observables
+  - gpu accelerated simulation program
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: aimnet2
+  name: AIMNet2
+  route: force_fields
+  year: 2025
+  venue: Chemical Science
+  venue_type: journal
+  paper:
+    title: 'AIMNet2: a neural network potential to meet your neutral, charged, organic, and elemental-organic
+      needs'
+    doi: 10.1039/d4sc08572h
+  code:
+    status: open
+    url: https://github.com/zubatyuk/aimnet2
+    license: null
+  tags:
+  - small_molecule
+  - machine_learning_potential
+  - quantum_reference_data
+  - open_source
+  keywords:
+  - charge aware atom in molecule network
+  - neutral and charged species support
+  - fourteen element coverage
+  - explicit coulomb and dispersion terms
+  - successor of the ani model line
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: allegro
+  name: Allegro
+  route: force_fields
+  year: 2023
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Learning local equivariant representations for large-scale atomistic dynamics
+    doi: 10.1038/s41467-023-36329-y
+  code:
+    status: open
+    url: https://github.com/mir-group/allegro
+    license: MIT
+    license_url: https://github.com/mir-group/allegro/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - equivariant_network
+  - machine_learning_potential
+  - open_source
+  keywords:
+  - strictly local equivariant representation
+  - no message passing between neighbours
+  - scales to tens of millions of atoms
+  - viral capsid scale demonstration
+  - parallel friendly architecture
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: amber_ff19sb
+  name: ff19SB
+  route: force_fields
+  year: 2020
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: 'ff19SB: Amino-Acid-Specific Protein Backbone Parameters Trained against Quantum Mechanics
+      Energy Surfaces in Solution'
+    doi: 10.1021/acs.jctc.9b00591
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - force_field
+  - molecular_dynamics
+  keywords:
+  - ff19sb
+  - amino-acid-specific backbone parameters
+  - opc water
+  - quantum mechanical training
+  - amber force field
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: amoeba_protein
+  name: AMOEBA protein force field
+  route: force_fields
+  year: 2013
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: Polarizable Atomic Multipole-Based AMOEBA Force Field for Proteins
+    doi: 10.1021/ct4003702
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - polarizable_force_field
+  - molecular_dynamics
+  - no_code
+  keywords:
+  - atomic multipole electrostatics
+  - mutual induced dipole polarization
+  - thole damping of induction
+  - valence and buffered vdw terms
+  - tinker and openmm implementations
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: ani1
+  name: ANI-1
+  route: force_fields
+  year: 2017
+  venue: Chemical Science
+  venue_type: journal
+  paper:
+    title: 'ANI-1: an extensible neural network potential with DFT accuracy at force field computational
+      cost'
+    doi: 10.1039/c6sc05720a
+  code:
+    status: open
+    url: https://github.com/isayev/ASE_ANI
+    license: MIT
+    license_url: https://github.com/isayev/ASE_ANI/blob/HEAD/LICENSE
+  lineage_children:
+  - ani2x
+  tags:
+  - small_molecule
+  - machine_learning_potential
+  - quantum_reference_data
+  - open_source
+  keywords:
+  - modified symmetry function descriptors
+  - transferable organic molecule potential
+  - density functional accuracy at empirical cost
+  - twenty million conformer training set
+  - element specific atomic subnetworks
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: ani2x
+  name: ANI-2x
+  route: force_fields
+  year: 2020
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: Extending the Applicability of the ANI Deep Learning Molecular Potential to Sulfur
+      and Halogens
+    doi: 10.1021/acs.jctc.0c00121
+  code:
+    status: open
+    url: https://github.com/aiqm/torchani
+    license: MIT
+    license_url: https://github.com/aiqm/torchani/blob/HEAD/LICENSE
+  lineage_children:
+  - aimnet2
+  tags:
+  - small_molecule
+  - machine_learning_potential
+  - active_learning
+  - open_source
+  keywords:
+  - adds sulfur and halogen coverage
+  - actively sampled training conformers
+  - torchani implementation
+  - drug like chemical space coverage
+  - ensemble of eight networks
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: behler_parrinello
+  name: Behler-Parrinello neural network potential
+  route: force_fields
+  year: 2007
+  venue: Physical Review Letters
+  venue_type: journal
+  paper:
+    title: Generalized Neural-Network Representation of High-Dimensional Potential-Energy Surfaces
+    doi: 10.1103/physrevlett.98.146401
+  code:
+    status: none
+    license: null
+  lineage_children:
+  - ani1
+  - schnet
+  - physnet
+  tags:
+  - general_ml
+  - machine_learning_potential
+  - no_code
+  keywords:
+  - atom centred symmetry function descriptors
+  - high dimensional potential energy surface
+  - per atom energy decomposition
+  - one feed forward network per element
+  - first practical neural network potential
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: charmm36m
+  name: CHARMM36m
+  route: force_fields
+  year: 2017
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: 'CHARMM36m: an improved force field for folded and intrinsically disordered proteins'
+    doi: 10.1038/nmeth.4067
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - force_field
+  - molecular_dynamics
+  keywords:
+  - charmm36m
+  - intrinsically disordered proteins
+  - backbone cmap correction
+  - tip3p water model
+  - salt bridge balance
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: dimenet
+  name: DimeNet
+  route: force_fields
+  year: 2020
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: Directional Message Passing for Molecular Graphs
+    arxiv: '2003.03123'
+  code:
+    status: open
+    url: https://github.com/gasteigerjo/dimenet
+    license: null
+    license_url: https://github.com/gasteigerjo/dimenet/blob/HEAD/LICENSE.md
+  lineage_children:
+  - gemnet
+  tags:
+  - small_molecule
+  - machine_learning_potential
+  - message_passing
+  - graph_neural_network
+  - open_source
+  keywords:
+  - directional messages between atom pairs
+  - bessel and spherical basis functions
+  - bond angle aware embeddings
+  - dimenet plus plus efficiency variant
+  - qm9 and md17 force accuracy
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: drude_polarizable
+  name: CHARMM Drude polarizable protein force field
+  route: force_fields
+  year: 2013
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: Polarizable Force Field for Peptides and Proteins Based on the Classical Drude Oscillator
+    doi: 10.1021/ct400781b
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - polarizable_force_field
+  - molecular_dynamics
+  - no_code
+  keywords:
+  - auxiliary drude oscillator particles
+  - charmm compatible polarizable parameters
+  - extended lagrangian integration
+  - dipole response inside protein core
+  - electronic polarization at modest cost
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: equiformer
+  name: Equiformer
+  route: force_fields
+  year: 2022
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: 'Equiformer: Equivariant Graph Attention Transformer for 3D Atomistic Graphs'
+    arxiv: '2206.11990'
+  code:
+    status: open
+    url: https://github.com/atomicarchitects/equiformer
+    license: MIT
+    license_url: https://github.com/atomicarchitects/equiformer/blob/HEAD/LICENSE
+  lineage_children:
+  - equiformer_v2
+  tags:
+  - small_molecule
+  - equivariant_network
+  - transformer
+  - machine_learning_potential
+  - open_source
+  keywords:
+  - equivariant graph attention blocks
+  - irreducible representation features
+  - depthwise tensor product layers
+  - md17 qm9 and catalysis evaluation
+  - transformer style equivariant backbone
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: equiformer_v2
+  name: EquiformerV2
+  route: force_fields
+  year: 2023
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: 'EquiformerV2: Improved Equivariant Transformer for Scaling to Higher-Degree Representations'
+    arxiv: '2306.12059'
+  code:
+    status: open
+    url: https://github.com/atomicarchitects/equiformer_v2
+    license: MIT
+    license_url: https://github.com/atomicarchitects/equiformer_v2/blob/HEAD/LICENSE
+  tags:
+  - small_molecule
+  - equivariant_network
+  - transformer
+  - machine_learning_potential
+  - open_source
+  keywords:
+  - higher degree irreducible representations
+  - separable layer normalisation
+  - attention rescaling for stability
+  - large scale catalysis pretraining
+  - efficient scaling in angular degree
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: espaloma
+  name: Espaloma
+  route: force_fields
+  year: 2022
+  venue: Chemical Science
+  venue_type: journal
+  paper:
+    title: End-to-end differentiable construction of molecular mechanics force fields
+    doi: 10.1039/d2sc02739a
+  code:
+    status: open
+    url: https://github.com/choderalab/espaloma
+    license: MIT
+    license_url: https://github.com/choderalab/espaloma/blob/HEAD/LICENSE
+  tags:
+  - small_molecule
+  - force_field
+  - graph_neural_network
+  - open_source
+  keywords:
+  - graph network assigns valence parameters
+  - differentiable parameterisation pipeline
+  - removes discrete atom typing rules
+  - fits quantum and experimental targets
+  - openff compatible parameter output
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: ff14sb
+  name: ff14SB
+  route: force_fields
+  year: 2015
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: 'ff14SB: Improving the Accuracy of Protein Side Chain and Backbone Parameters from
+      ff99SB'
+    doi: 10.1021/acs.jctc.5b00255
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - force_field
+  - molecular_dynamics
+  keywords:
+  - ff14sb
+  - amber protein force field
+  - backbone dihedral refit
+  - side chain rotamer accuracy
+  - helical propensity
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: gap_soap
+  name: GAP
+  route: force_fields
+  year: 2010
+  venue: Physical Review Letters
+  venue_type: journal
+  paper:
+    title: 'Gaussian Approximation Potentials: The Accuracy of Quantum Mechanics, without the
+      Electrons'
+    doi: 10.1103/physrevlett.104.136403
+  code:
+    status: open
+    url: https://github.com/libAtoms/GAP
+    license: Custom-Academic-NonCommercial
+    license_url: https://github.com/libAtoms/GAP/blob/HEAD/LICENSE.md
+    noncommercial_restriction: true
+  lineage_children:
+  - mace
+  tags:
+  - general_ml
+  - machine_learning_potential
+  - academic_only
+  keywords:
+  - gaussian process regression on atomic environments
+  - smooth overlap of atomic positions descriptor
+  - body order expansion of interactions
+  - kernel interpolation of quantum energies
+  - ancestor of atomic cluster expansion
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: gemnet
+  name: GemNet
+  route: force_fields
+  year: 2021
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: 'GemNet: Universal Directional Graph Neural Networks for Molecules'
+    arxiv: '2106.08903'
+  code:
+    status: open
+    url: https://github.com/TUM-DAML/gemnet_pytorch
+    license: null
+    license_url: https://github.com/TUM-DAML/gemnet_pytorch/blob/HEAD/LICENSE
+  tags:
+  - small_molecule
+  - machine_learning_potential
+  - message_passing
+  - graph_neural_network
+  - open_source
+  keywords:
+  - two hop geometric message passing
+  - dihedral aware quadruplet interactions
+  - universal geometric completeness argument
+  - catalysis force benchmarks
+  - successor of directional message passing
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: liten
+  name: LiTEN
+  route: force_fields
+  year: 2026
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: A scalable and quantum-accurate foundation model for biomolecular force fields via
+      linearly tensorized quadrangle attention
+    doi: 10.1038/s41467-026-70377-4
+  code:
+    status: open
+    url: https://github.com/lingcon01/LiTEN
+    license: MIT
+    license_url: https://github.com/lingcon01/LiTEN/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - machine_learning_potential
+  - equivariant_network
+  - open_source
+  keywords:
+  - tensorized quadrangle attention
+  - three and four body couplings
+  - cartesian features without spherical harmonics
+  - liten ff biomolecular foundation model
+  - faster inference for large biomolecules
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mace
+  name: MACE
+  route: force_fields
+  year: 2022
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: 'MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate
+      Force Fields'
+    doi: 10.52202/068431-0830
+    arxiv: '2206.07697'
+  code:
+    status: open
+    url: https://github.com/ACEsuit/mace
+    license: MIT
+    license_url: https://github.com/ACEsuit/mace/blob/HEAD/LICENSE.md
+  lineage_children:
+  - mace_off23
+  tags:
+  - general_ml
+  - equivariant_network
+  - machine_learning_potential
+  - message_passing
+  - open_source
+  keywords:
+  - higher body order equivariant messages
+  - atomic cluster expansion basis
+  - two layer receptive field
+  - fast inference for large systems
+  - mace mp and mace off model family
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mace_off23
+  name: MACE-OFF
+  route: force_fields
+  year: 2025
+  venue: Journal of the American Chemical Society
+  venue_type: journal
+  paper:
+    title: 'MACE-OFF: Short-Range Transferable Machine Learning Force Fields for Organic Molecules'
+    doi: 10.1021/jacs.4c07099
+  code:
+    status: open
+    url: https://github.com/ACEsuit/mace
+    license: MIT
+    license_url: https://github.com/ACEsuit/mace/blob/HEAD/LICENSE.md
+  tags:
+  - small_molecule
+  - machine_learning_potential
+  - quantum_reference_data
+  - open_source
+  keywords:
+  - short range transferable organic model
+  - spice quantum chemistry training data
+  - condensed phase liquid properties
+  - drug like conformer energetics
+  - alternative to empirical small molecule parameters
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: martini3
+  name: Martini 3
+  route: force_fields
+  year: 2021
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: 'Martini 3: a general purpose force field for coarse-grained molecular dynamics'
+    doi: 10.1038/s41592-021-01098-3
+  code:
+    status: open
+    url: https://github.com/marrink-lab/vermouth-martinize
+    license: Apache-2.0
+    license_url: https://github.com/marrink-lab/vermouth-martinize/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - coarse_grained_force_field
+  - coarse_grained
+  - molecular_dynamics
+  - open_source
+  keywords:
+  - roughly four heavy atoms per bead
+  - rebalanced bead sizes and interaction levels
+  - protein lipid and aggregation assemblies
+  - martinize2 topology generator
+  - microsecond scale self assembly studies
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: nequip
+  name: NequIP
+  route: force_fields
+  year: 2022
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: E(3)-equivariant graph neural networks for data-efficient and accurate interatomic
+      potentials
+    doi: 10.1038/s41467-022-29939-5
+  code:
+    status: open
+    url: https://github.com/mir-group/nequip
+    license: MIT
+    license_url: https://github.com/mir-group/nequip/blob/HEAD/LICENSE
+  lineage_children:
+  - allegro
+  tags:
+  - general_ml
+  - equivariant_network
+  - machine_learning_potential
+  - steerable_equivariance
+  - open_source
+  keywords:
+  - equivariant convolutions over atomic graphs
+  - spherical harmonic tensor product filters
+  - extreme training data efficiency
+  - built on the e3nn library
+  - molecular and materials force benchmarks
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: nnp_mm
+  name: NNP/MM
+  route: force_fields
+  year: 2023
+  venue: Journal of Chemical Information and Modeling
+  venue_type: journal
+  paper:
+    title: 'NNP/MM: Accelerating Molecular Dynamics Simulations with Machine Learning Potentials
+      and Molecular Mechanics'
+    doi: 10.1021/acs.jcim.3c00773
+  code:
+    status: open
+    url: https://github.com/openmm/openmm-ml
+    license: MIT
+    license_url: https://github.com/openmm/openmm-ml/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - machine_learning_potential
+  - molecular_dynamics
+  - open_source
+  keywords:
+  - ligand treated by neural network potential
+  - protein and solvent stay classical
+  - openmm torch integration
+  - several fold speedup over full neural treatment
+  - protein ligand complex simulations
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: opc_water
+  name: OPC water model
+  route: force_fields
+  year: 2014
+  venue: The Journal of Physical Chemistry Letters
+  venue_type: journal
+  paper:
+    title: 'Building Water Models: A Different Approach'
+    doi: 10.1021/jz501780a
+  code:
+    status: none
+    license: null
+  tags:
+  - small_molecule
+  - force_field
+  - molecular_dynamics
+  - no_code
+  keywords:
+  - optimal point charge geometry
+  - non planar charge distribution
+  - improved dipole and dielectric constant
+  - recommended partner of ff19sb
+  - better salt bridge and ion balance
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: opls_aa_m
+  name: OPLS-AA/M
+  route: force_fields
+  year: 2015
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: Improved Peptide and Protein Torsional Energetics with the OPLS-AA Force Field
+    doi: 10.1021/acs.jctc.5b00356
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - force_field
+  - molecular_dynamics
+  - no_code
+  keywords:
+  - refit peptide backbone torsional energetics
+  - all atom protein parameter set
+  - helix and coil population balance
+  - quantum chemistry derived dihedral fits
+  - used across commercial modelling suites
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: painn
+  name: PaiNN
+  route: force_fields
+  year: 2021
+  venue: ICML
+  venue_type: conference
+  paper:
+    title: Equivariant message passing for the prediction of tensorial properties and molecular
+      spectra
+    arxiv: '2102.03150'
+  code:
+    status: open
+    url: https://github.com/atomistic-machine-learning/schnetpack
+    license: MIT
+    license_url: https://github.com/atomistic-machine-learning/schnetpack/blob/HEAD/LICENSE
+  lineage_children:
+  - visnet
+  - so3lr
+  tags:
+  - general_ml
+  - equivariant_network
+  - machine_learning_potential
+  - message_passing
+  - open_source
+  keywords:
+  - polarizable atom interaction network
+  - equivariant vector feature channels
+  - tensorial property and spectra prediction
+  - cheaper than spherical harmonic filters
+  - successor of the schnet architecture
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: physnet
+  name: PhysNet
+  route: force_fields
+  year: 2019
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: 'PhysNet: A Neural Network for Predicting Energies, Forces, Dipole Moments, and Partial
+      Charges'
+    doi: 10.1021/acs.jctc.9b00181
+  code:
+    status: open
+    url: https://github.com/MMunibas/PhysNet
+    license: MIT
+    license_url: https://github.com/MMunibas/PhysNet/blob/HEAD/LICENSE
+  tags:
+  - small_molecule
+  - machine_learning_potential
+  - message_passing
+  - open_source
+  keywords:
+  - residual message passing blocks
+  - predicts partial charges and dipoles
+  - explicit long range electrostatic correction
+  - transferable across molecule sizes
+  - joint energy force and charge targets
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: schnet
+  name: SchNet
+  route: force_fields
+  year: 2018
+  venue: The Journal of Chemical Physics
+  venue_type: journal
+  paper:
+    title: SchNet - A deep learning architecture for molecules and materials
+    doi: 10.1063/1.5019779
+  code:
+    status: open
+    url: https://github.com/atomistic-machine-learning/schnetpack
+    license: MIT
+    license_url: https://github.com/atomistic-machine-learning/schnetpack/blob/HEAD/LICENSE
+  lineage_children:
+  - painn
+  - torchmd_et
+  tags:
+  - general_ml
+  - machine_learning_potential
+  - message_passing
+  - open_source
+  keywords:
+  - continuous filter convolution layers
+  - rotationally invariant distance features
+  - qm9 md17 and iso17 benchmarks
+  - interpretable local chemical potentials
+  - schnetpack reference implementation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: so3lr
+  name: SO3LR
+  route: force_fields
+  year: 2025
+  venue: Journal of the American Chemical Society
+  venue_type: journal
+  paper:
+    title: Molecular Simulations with a Pretrained Neural Network and Universal Pairwise Force
+      Fields
+    doi: 10.1021/jacs.5c09558
+  code:
+    status: open
+    url: https://github.com/general-molecular-simulations/so3lr
+    license: MIT
+    license_url: https://github.com/general-molecular-simulations/so3lr/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - machine_learning_potential
+  - equivariant_network
+  - open_source
+  keywords:
+  - pretrained short range network
+  - analytic electrostatics and dispersion added
+  - stable nanosecond biomolecular trajectories
+  - peptide and solvated system tests
+  - universal pairwise correction terms
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: spookynet
+  name: SpookyNet
+  route: force_fields
+  year: 2021
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: 'SpookyNet: Learning force fields with electronic degrees of freedom and nonlocal effects'
+    doi: 10.1038/s41467-021-27504-0
+  code:
+    status: open
+    url: https://github.com/OUnke/SpookyNet
+    license: MIT
+    license_url: https://github.com/OUnke/SpookyNet/blob/HEAD/LICENSE
+  tags:
+  - small_molecule
+  - machine_learning_potential
+  - transformer
+  - open_source
+  keywords:
+  - nonlocal interactions through attention
+  - explicit charge and spin state inputs
+  - electronic degrees of freedom encoded
+  - physically motivated dispersion terms
+  - qm7x reference training data
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: tip3p
+  name: TIP3P
+  route: force_fields
+  year: 1983
+  venue: The Journal of Chemical Physics
+  venue_type: journal
+  paper:
+    title: Comparison of simple potential functions for simulating liquid water
+    doi: 10.1063/1.445869
+  code:
+    status: none
+    license: null
+  tags:
+  - small_molecule
+  - force_field
+  - molecular_dynamics
+  - no_code
+  keywords:
+  - three site rigid water model
+  - default solvent for amber and charmm
+  - liquid water thermodynamic targets
+  - fast but low viscosity and diffusion
+  - baseline solvent for protein simulation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: torchmd_et
+  name: TorchMD-NET equivariant transformer
+  route: force_fields
+  year: 2022
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: 'TorchMD-NET: Equivariant Transformers for Neural Network based Molecular Potentials'
+    arxiv: '2202.02541'
+  code:
+    status: open
+    url: https://github.com/torchmd/torchmd-net
+    license: MIT
+    license_url: https://github.com/torchmd/torchmd-net/blob/HEAD/LICENSE
+  lineage_children:
+  - nnp_mm
+  tags:
+  - small_molecule
+  - transformer
+  - equivariant_network
+  - machine_learning_potential
+  - open_source
+  keywords:
+  - attention weighted equivariant updates
+  - distance modulated attention scores
+  - md17 and qm9 accuracy
+  - lightning based training framework
+  - serves hybrid simulation engines
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: visnet
+  name: ViSNet
+  route: force_fields
+  year: 2024
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Enhancing geometric representations for molecules with equivariant vector-scalar interactive
+      message passing
+    doi: 10.1038/s41467-023-43720-2
+  code:
+    status: open
+    url: https://github.com/microsoft/ViSNet
+    license: MIT
+    license_url: https://github.com/microsoft/ViSNet/blob/HEAD/LICENSE
+  lineage_children:
+  - ai2bmd
+  - visnet_pima
+  tags:
+  - general_protein
+  - small_molecule
+  - equivariant_network
+  - machine_learning_potential
+  - open_source
+  keywords:
+  - vector scalar interactive message passing
+  - runtime geometry calculation of angles
+  - md17 rmd17 and md22 benchmarks
+  - scales to protein sized molecules
+  - interpretable geometric representations
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: visnet_pima
+  name: ViSNet-PIMA
+  route: force_fields
+  year: 2026
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Enhancing non-local interaction modeling for ab initio biomolecular calculations and
+      simulations with ViSNet-PIMA
+    doi: 10.64898/2026.03.18.712561
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - machine_learning_potential
+  - no_code
+  keywords:
+  - physics informed multipole aggregator
+  - non local interaction modelling
+  - md22 and aimd chig evaluation
+  - transfer pretrain finetune training scheme
+  - protein fragment coupling replaced by learning
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found

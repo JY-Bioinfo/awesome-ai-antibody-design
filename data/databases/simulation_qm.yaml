@@ -1,0 +1,213 @@
+# Data resources: simulation qm - 6 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: aimd_chig
+  name: AIMD-Chig
+  url: https://doi.org/10.6084/m9.figshare.22786730
+  content_type:
+  - trajectory
+  - quantum_reference
+  access: open
+  license: null
+  key_papers:
+  - 10.1038/s41597-023-02465-9
+  related_methods:
+  - ai2bmd
+  - visnet
+  tags:
+  - general_protein
+  - quantum_reference_data
+  - molecular_dynamics
+  - conformational_ensemble
+  - dataset
+  keywords:
+  - 166 atom protein chignolin
+  - ab initio molecular dynamics conformations
+  - dft energies and forces for a protein
+  - conformational space coverage
+  - reference set for protein scale potentials
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: ani1x
+  name: ANI-1x and ANI-1ccx
+  aliases:
+  - ANI-1x
+  - ANI-1ccx
+  url: https://github.com/aiqm/ANI1x_datasets
+  content_type:
+  - quantum_reference
+  access: open
+  license: MIT
+  license_url: https://github.com/aiqm/ANI1x_datasets/blob/main/LICENSE
+  license_quote: MIT License Copyright (c) 2019 AIQM Permission is hereby granted, free of charge,
+    to any person obtaining a copy of this software and associated documentation files (the "Software"),
+    to deal in the Software without restriction, including without limitation the rights to use,
+    copy, modify, merge, publish, distribute, sublicense, and/or sell copies o
+  license_verified_on: '2026-08-15'
+  key_papers:
+  - 10.1038/s41597-020-0473-z
+  related_methods:
+  - ani1
+  - ani2x
+  tags:
+  - small_molecule
+  - quantum_reference_data
+  - machine_learning_potential
+  - energy_and_force_prediction
+  - dataset
+  keywords:
+  - active learning sampled conformations
+  - density functional theory properties
+  - coupled cluster reference subset
+  - forces dipoles and charges
+  - organic molecules with cnos elements
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: md17_rmd17
+  name: MD17 and revised MD17
+  aliases:
+  - MD17
+  - rMD17
+  url: https://www.sgdml.org/
+  content_type:
+  - trajectory
+  - quantum_reference
+  access: open
+  license: null
+  key_papers:
+  - 10.1126/sciadv.1603015
+  - 10.1088/2632-2153/abba6f
+  related_methods:
+  - schnet
+  - nequip
+  - mace
+  tags:
+  - small_molecule
+  - quantum_reference_data
+  - machine_learning_potential
+  - energy_and_force_prediction
+  - dataset
+  - benchmark
+  keywords:
+  - ab initio molecular dynamics trajectories
+  - small organic molecule energies and forces
+  - revised recomputed tighter convergence
+  - standard machine learning potential benchmark
+  - single molecule per dataset split
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: openqdc
+  name: OpenQDC
+  url: https://github.com/valence-labs/openQDC
+  content_type:
+  - quantum_reference
+  - benchmark_split
+  access: open
+  license: CC-BY-NC-4.0
+  license_url: https://github.com/valence-labs/openQDC/blob/main/LICENSE
+  license_quote: Creative Commons Attribution-NonCommercial 4.0 International Creative Commons
+    Corporation ("Creative Commons") is not a law firm and does not provide legal services or
+    legal advice.
+  license_verified_on: '2026-08-15'
+  noncommercial_restriction: true
+  key_papers:
+  - 10.48550/arXiv.2411.19629
+  related_methods:
+  - mace
+  - nequip
+  tags:
+  - small_molecule
+  - quantum_reference_data
+  - machine_learning_potential
+  - dataset
+  - benchmark
+  keywords:
+  - aggregated quantum chemistry datasets
+  - one loading interface for many sources
+  - harmonised units and level of theory
+  - preprocessed splits for potential training
+  - open quantum data commons
+  verified:
+    'on': '2026-08-15'
+    doi_source: datacite
+    license_source: repository_license_file
+- id: qm9
+  name: QM9
+  url: https://quantum-machine.org/datasets/
+  content_type:
+  - quantum_reference
+  scale: 134k small organic molecules (paper title, checked 2026-08-15)
+  access: open
+  license: null
+  key_papers:
+  - 10.1038/sdata.2014.22
+  - 10.1021/ci300415d
+  related_methods:
+  - schnet
+  - dimenet
+  - gemnet
+  - equiformer
+  tags:
+  - small_molecule
+  - quantum_reference_data
+  - machine_learning_potential
+  - energy_and_force_prediction
+  - dataset
+  - benchmark
+  keywords:
+  - equilibrium geometries from dft
+  - twelve quantum chemical properties
+  - subset of the gdb-17 enumeration
+  - up to nine heavy atoms
+  - property regression benchmark
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: spice
+  name: SPICE
+  url: https://github.com/openmm/spice-dataset
+  content_type:
+  - quantum_reference
+  access: open
+  license: MIT
+  license_url: https://github.com/openmm/spice-dataset/blob/main/LICENSE
+  license_quote: MIT License Copyright (c) 2021 OpenMM Permission is hereby granted, free of charge,
+    to any person obtaining a copy of this software and associated documentation files (the "Software"),
+    to deal in the Software without restriction, including without limitation the rights to use,
+    copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+  license_verified_on: '2026-08-15'
+  key_papers:
+  - 10.1038/s41597-022-01882-6
+  related_methods:
+  - mace_off23
+  - espaloma
+  tags:
+  - small_molecule
+  - general_protein
+  - quantum_reference_data
+  - machine_learning_potential
+  - energy_and_force_prediction
+  - dataset
+  keywords:
+  - drug like molecules and peptides
+  - dispersion corrected dft reference
+  - charged and ionic species included
+  - training data for biomolecular potentials
+  - energies forces and partial charges
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file

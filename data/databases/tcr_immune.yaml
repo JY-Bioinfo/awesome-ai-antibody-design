@@ -1,0 +1,60 @@
+# Data resources: tcr immune - 2 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: mcpas_tcr
+  name: McPAS-TCR
+  url: https://friedmanlab.weizmann.ac.il/McPAS-TCR/
+  content_type:
+  - sequence
+  - specificity
+  - annotation
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/bioinformatics/btx286
+  tags:
+  - tcr
+  - specificity
+  - dataset
+  keywords:
+  - pathology associated t cell receptors
+  - manually curated from publications
+  - disease and antigen annotation
+  - human and mouse records
+  - alpha and beta chain cdr3 sequences
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: vdjdb
+  name: VDJdb
+  url: https://vdjdb.cdr3.net
+  content_type:
+  - sequence
+  - specificity
+  - epitope
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/nar/gkz874
+  tags:
+  - tcr
+  - specificity
+  - epitope_prediction
+  - dataset
+  keywords:
+  - curated t cell receptor specificity records
+  - cdr3 to epitope pairs
+  - mhc restriction annotation
+  - confidence scored records
+  - tcr motif compendium
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found

@@ -1,0 +1,70 @@
+# Data resources: cryoem - 2 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: emdb
+  name: Electron Microscopy Data Bank
+  aliases:
+  - EMDB
+  url: https://www.ebi.ac.uk/emdb/
+  content_type:
+  - em_map
+  - structure
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/nar/gkad1019
+  related_methods:
+  - cryoensemble
+  - e2gmm
+  - zernike3d_landscapes
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - map_reconstruction
+  - dataset
+  keywords:
+  - deposited three dimensional em maps
+  - half maps and masks
+  - fitted coordinate models
+  - resolution and validation metadata
+  - cryo em and tomography entries
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: empiar
+  name: Electron Microscopy Public Image Archive
+  aliases:
+  - EMPIAR
+  url: https://www.ebi.ac.uk/empiar/
+  content_type:
+  - em_map
+  access: open
+  license: null
+  key_papers:
+  - 10.1093/nar/gkac1062
+  related_methods:
+  - cryodrgn
+  - cryosparc_3dva
+  - cryosparc_3dflex
+  - opus_dsd
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - dataset
+  keywords:
+  - raw electron microscopy image data
+  - particle stacks and micrographs
+  - reprocessing and method development
+  - tilt series and subtomograms
+  - linked to emdb map entries
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found

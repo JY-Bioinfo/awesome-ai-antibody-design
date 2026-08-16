@@ -1,0 +1,194 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/awesome-ai-antibody-design/schemas/reading.schema.json",
+  "title": "Reading entry",
+  "description": "One book, edited volume, book or protocol chapter, review, or public course that covers one or more routes of this catalogue. Identifiers, coverage and controlled tags only: no abstract, no summary, no recommendation, no reading order. additionalProperties is false so that a removed field cannot silently return.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "resource_type",
+    "year",
+    "publisher",
+    "identifiers",
+    "covers",
+    "access",
+    "tags",
+    "keywords",
+    "verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_]*$",
+      "maxLength": 64,
+      "description": "Stable slug, unique across every collection in the repository."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 220,
+      "description": "Title as published. Chapter entries use the chapter title."
+    },
+    "resource_type": {
+      "type": "string",
+      "enum": [
+        "book",
+        "book_chapter",
+        "protocol_chapter",
+        "review",
+        "course",
+        "lecture_notes"
+      ],
+      "description": "book: whole volume. book_chapter: a chapter of an edited volume. protocol_chapter: a step-by-step methods chapter. review: journal survey or perspective. course: hosted course or lecture series. lecture_notes: standalone public notes."
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1975,
+      "maximum": 2027
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120,
+      "description": "Publisher for books and chapters, journal for reviews, hosting institution for courses."
+    },
+    "series": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120,
+      "description": "Book series and volume, when the volume belongs to one."
+    },
+    "edition": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "identifiers": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "description": "At least one resolvable identifier is required by tools/build.py.",
+      "properties": {
+        "doi": {
+          "type": "string",
+          "pattern": "^10\\.[0-9]{4,9}/[^\\s]+$"
+        },
+        "isbn13": {
+          "type": "string",
+          "pattern": "^97[89][0-9]{10}$",
+          "description": "Digits only, no hyphens; the check digit is verified by the test suite."
+        },
+        "arxiv": {
+          "type": "string",
+          "pattern": "^[0-9]{4}\\.[0-9]{4,5}$"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "covers": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9_]*$"
+      },
+      "description": "Route ids from schemas/taxonomy.yaml that the resource covers. Checked by tools/build.py."
+    },
+    "access": {
+      "type": "string",
+      "enum": [
+        "open",
+        "paywalled",
+        "registration"
+      ],
+      "description": "How a reader reaches the full text: open means free to read at the source."
+    },
+    "license": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "SPDX id or documented label when the source states one. null means no licence is stated, which is not the same as permissive."
+    },
+    "license_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "license_quote": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 400,
+      "description": "Verbatim sentence read at the source. Required whenever license is set."
+    },
+    "license_verified_on": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 14,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9_]*$"
+      },
+      "description": "Controlled vocabulary only; every value must exist in schemas/keywords.yaml."
+    },
+    "keywords": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 25,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9 _.+/()'^*-]*$",
+        "maxLength": 60
+      },
+      "description": "Free lowercase English search terms: chapter subjects, method names, dataset names. Not validated against the vocabulary."
+    },
+    "verified": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "on"
+      ],
+      "properties": {
+        "on": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "id_source": {
+          "type": "string",
+          "enum": [
+            "crossref",
+            "datacite",
+            "openlibrary",
+            "publisher_page",
+            "arxiv",
+            "unverified"
+          ]
+        },
+        "license_source": {
+          "type": "string",
+          "enum": [
+            "repository_license_file",
+            "repository_metadata",
+            "official_page",
+            "publisher_page",
+            "package_metadata",
+            "none_found",
+            "unverified"
+          ]
+        }
+      }
+    }
+  }
+}

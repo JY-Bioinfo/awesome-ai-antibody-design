@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+title: "Awesome AI Antibody Design: a verified catalogue of computational methods, software, data and reading for antibody engineering"
+message: >-
+  If you use this catalogue or its structured data, please cite it. Cite the primary
+  papers, software and data providers as well - the licence and citation requirements
+  recorded in each entry are theirs, not this repository's.
+type: dataset
+authors:
+  - given-names: YOUR-GIVEN-NAME
+    family-names: YOUR-FAMILY-NAME
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/JY-Bioinfo/awesome-ai-antibody-design"
+license: CC-BY-4.0
+version: 0.3.0
+date-released: "2026-08-15"
+keywords:
+  - antibody design
+  - nanobody
+  - protein language models
+  - geometric deep learning
+  - equivariant neural networks
+  - denoising diffusion
+  - flow matching
+  - protein structure prediction
+  - machine-learned interatomic potentials
+  - conformational ensembles
+  - cryo-electron microscopy heterogeneity
+  - molecular dynamics
+  - computer-aided drug design
+  - affinity maturation
+  - developability
+  - immune repertoire
+  - research data licensing
+abstract: >-
+  A catalogue of 336 computational methods, 40 software packages, 50 data resources and 41 books, reviews and courses
+  for antibody, nanobody and TCR engineering, organised into 16 routes spanning
+  the algorithmic lineages the field is built on (geometric and equivariant deep
+  learning, protein and antibody language models, denoising diffusion and flow
+  matching, structure prediction, conformational ensembles), the physics and CADD
+  lineage they grew out of (force fields and machine-learned potentials, empirical
+  energy functions, docking, molecular dynamics, free-energy methods), and the
+  application areas they serve (epitope and paratope prediction, generative design,
+  affinity maturation, developability, humanization and immunogenicity, library and
+  repertoire design, closed-loop campaigns). Every entry carries a resolvable public
+  identifier confirmed against Crossref, DataCite or arXiv, and, where the source states
+  one, an SPDX licence identifier read from the source itself with the verbatim sentence
+  and the date it was read. Code licences are kept separate from weights licences, and an
+  absent licence is recorded as not stated rather than assumed. Records are validated
+  against JSON Schemas, tagged from a controlled four-facet vocabulary, and published
+  both as YAML and as a searchable static site.

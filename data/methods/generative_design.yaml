@@ -1,0 +1,967 @@
+# De novo and generative design - 30 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: abdesign
+  name: AbDesign
+  route: generative_design
+  year: 2025
+  venue: mAbs
+  venue_type: journal
+  paper:
+    title: 'AbDesign: database of point mutants of antibodies with associated structures reveals
+      poor generalization of binding predictions from machine learning models'
+    doi: 10.1080/19420862.2025.2567319
+    biorxiv: 2025.06.09.658639
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - benchmark
+  - review
+  - de_novo_design
+  keywords:
+  - antibody design method evaluation
+  - generative model comparison
+  - reproducibility of reported metrics
+  - mabs review
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: abdiffuser
+  name: AbDiffuser
+  route: generative_design
+  year: 2023
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: 'AbDiffuser: full-atom generation of in-vitro functioning antibodies'
+    doi: 10.52202/075280-1774
+    arxiv: '2308.05027'
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - denoising_diffusion
+  - de_novo_design
+  - no_code
+  keywords:
+  - aligned protein mixer architecture
+  - projection onto informed structural priors
+  - full atom side chain generation
+  - sequence length changes handled by alignment
+  - her2 binders expressed and measured
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: none_found
+- id: abegdiffuser
+  name: AbEgDiffuser
+  route: generative_design
+  year: 2025
+  venue: Journal of Chemical Theory and Computation
+  venue_type: journal
+  paper:
+    title: 'AbEgDiffuser: Antibody Sequence-Structure Codesign with Equivariant Graph Neural Networks
+      and Diffusion Models'
+    doi: 10.1021/acs.jctc.5c00990
+  code:
+    status: open
+    url: https://github.com/ShiLab-GitHub/AbEgDiffuser
+    license: null
+  weights:
+    status: open
+    url: https://doi.org/10.5281/zenodo.15512361
+  tags:
+  - antibody
+  - diffusion_model
+  - equivariant_network
+  - de_novo_design
+  - cdr_loop_modelling
+  keywords:
+  - abegdiffuser
+  - equivariant graph diffusion
+  - cdr generation
+  - sabdab
+  - amino acid recovery
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: abmpnn
+  name: AbMPNN
+  route: generative_design
+  year: 2023
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Inverse folding for antibody sequence design using deep learning
+    arxiv: '2310.19513'
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - inverse_folding
+  - graph_neural_network
+  - de_novo_design
+  - cdr_loop_modelling
+  - no_code
+  keywords:
+  - antibody specific inverse folding model
+  - fine-tuned from a message passing design network
+  - structure conditioned cdr redesign
+  - native sequence recovery in cdrs
+  - predicted and solved fv structures as input
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: absci_her2_de_novo
+  name: Absci HER2 De Novo
+  route: generative_design
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Unlocking de novo antibody design with generative artificial intelligence
+    doi: 10.1101/2023.01.08.523187
+    biorxiv: 2023.01.08.523187
+  code:
+    status: partial
+    url: https://github.com/AbSciBio/unlocking-de-novo-antibody-design
+    license: BSD-3-Clause
+    license_url: https://github.com/AbSciBio/unlocking-de-novo-antibody-design/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - antigen
+  - de_novo_design
+  - high_throughput_screening
+  - zero_shot_scoring
+  keywords:
+  - absci
+  - de novo her2 binders
+  - zero-shot generative design
+  - acoustic droplet ejection screening
+  - sequence to affinity
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: alphaproteo
+  name: AlphaProteo
+  route: generative_design
+  year: 2024
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: De novo design of high-affinity protein binders with AlphaProteo
+    arxiv: '2409.08022'
+  code:
+    status: partial
+    url: https://github.com/google-deepmind/ap_trusted_testers
+    license: Apache-2.0
+    license_url: https://github.com/google-deepmind/ap_trusted_testers/blob/HEAD/LICENSE
+  tags:
+  - miniprotein_binder
+  - de_novo_design
+  - diffusion_model
+  - high_throughput_screening
+  keywords:
+  - alphaproteo
+  - deepmind binder design
+  - trusted tester access
+  - binding affinity hit rate
+  - target panel
+  verified:
+    'on': '2026-08-13'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: antifold
+  name: AntiFold
+  route: generative_design
+  year: 2024
+  venue: Bioinformatics Advances
+  venue_type: journal
+  paper:
+    title: 'AntiFold: improved structure-based antibody design using inverse folding'
+    doi: 10.1093/bioadv/vbae202
+  code:
+    status: open
+    url: https://github.com/oxpig/AntiFold
+    license: BSD-3-Clause
+    license_url: https://github.com/oxpig/AntiFold/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - nanobody_vhh
+  - inverse_folding
+  - de_novo_design
+  - cdr_loop_modelling
+  - zero_shot_scoring
+  - open_source
+  keywords:
+  - antibody inverse folding
+  - esm-if fine-tuning
+  - cdr sequence redesign
+  - structure conditioned sequence sampling
+  - log likelihood scoring of mutations
+  - solved and predicted fv structures
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: bindcraft
+  name: BindCraft
+  route: generative_design
+  year: 2025
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: One-shot design of functional protein binders with BindCraft
+    doi: 10.1038/s41586-025-09429-6
+  code:
+    status: open
+    url: https://github.com/martinpacesa/BindCraft
+    license: MIT
+    license_url: https://github.com/martinpacesa/BindCraft/blob/HEAD/LICENSE
+  tags:
+  - miniprotein_binder
+  - de_novo_design
+  - hallucination
+  - open_source
+  keywords:
+  - bindcraft
+  - alphafold2 backpropagation
+  - proteinmpnn
+  - no experimental optimisation loop
+  - binder hit rate
+  - pae interaction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: diffab
+  name: DiffAb
+  route: generative_design
+  year: 2022
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Antigen-Specific Antibody Design and Optimization with Diffusion-Based Generative Models
+      for Protein Structures
+    doi: 10.1101/2022.07.10.499510
+    biorxiv: 2022.07.10.499510
+  code:
+    status: open
+    url: https://github.com/luost26/diffab
+    license: Apache-2.0
+    license_url: https://github.com/luost26/diffab/blob/HEAD/LICENSE
+  lineage_children:
+  - property_guided_diffusion
+  - fp_abdiff
+  tags:
+  - antibody
+  - antigen
+  - diffusion_model
+  - de_novo_design
+  - epitope_targeted_design
+  - cdr_loop_modelling
+  - open_source
+  keywords:
+  - diffab
+  - antigen-specific cdr diffusion
+  - sequence structure co-design
+  - sabdab
+  - orientation diffusion
+  - rosetta interfaceanalyzer
+  - backbone reused by property guided variants
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: dualgpt_ab
+  name: DualGPT-AB
+  route: generative_design
+  year: 2026
+  venue: Nature Computational Science
+  venue_type: journal
+  paper:
+    title: 'DualGPT-AB: a dual-stage generative optimization framework for therapeutic antibody
+      design'
+    doi: 10.1038/s43588-026-00976-0
+  code:
+    status: open
+    url: https://github.com/23AIBox/DualGPT-AB
+    license: null
+  tags:
+  - antibody
+  - autoregressive_generation
+  - de_novo_design
+  - multi_objective_optimisation
+  keywords:
+  - dualgpt
+  - cdr language generation
+  - property conditioned decoding
+  - developability filters
+  - reinforcement fine-tuning
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: dyab
+  name: dyAb
+  route: generative_design
+  year: 2025
+  venue: AAAI
+  venue_type: conference
+  paper:
+    title: 'dyAb: Flow Matching for Flexible Antibody Design with AlphaFold-driven Pre-binding
+      Antigen'
+    doi: 10.1609/aaai.v39i1.32061
+    arxiv: '2503.01910'
+  code:
+    status: open
+    url: https://github.com/A4Bio/dyAb
+    license: MIT
+    license_url: https://github.com/A4Bio/dyAb/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - antigen
+  - flow_matching
+  - de_novo_design
+  - open_source
+  keywords:
+  - alphafold predicted pre binding antigen structures
+  - coarse grained interface alignment
+  - fine grained flow matching refinement
+  - antigen conformational change during binding
+  - dymean backbone extended with flows
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: dymean
+  name: dyMEAN
+  route: generative_design
+  year: 2023
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: End-to-End Full-Atom Antibody Design
+    arxiv: '2302.00203'
+  code:
+    status: open
+    url: https://github.com/THUNLP-MT/dyMEAN
+    license: MIT
+    license_url: https://github.com/THUNLP-MT/dyMEAN/blob/HEAD/LICENSE
+  lineage_children:
+  - dyab
+  tags:
+  - antibody
+  - equivariant_network
+  - graph_neural_network
+  - de_novo_design
+  - complex_prediction
+  - open_source
+  keywords:
+  - full atom antibody design
+  - shadow paratope initialisation
+  - adaptive multi-channel encoder
+  - epitope conditioned complex generation
+  - affinity optimisation task
+  - end to end full atom design pipeline
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: fp_abdiff
+  name: FP-AbDiff
+  route: generative_design
+  year: 2025
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'FP-AbDiff: Improving Score-based Antibody Design by Capturing Nonequilibrium Dynamics
+      through the Underlying Fokker-Planck Equation'
+    arxiv: '2511.03113'
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - score_matching
+  - cdr_loop_modelling
+  - de_novo_design
+  keywords:
+  - fokker planck residual loss along the trajectory
+  - mixed manifold of translations and rotations
+  - physics informed score regularisation
+  - rabd benchmark cdr h3 redesign
+  - six cdr co design evaluation
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: unverified
+- id: germinal
+  name: Germinal
+  route: generative_design
+  year: 2026
+  venue: Nature Biotechnology
+  venue_type: journal
+  paper:
+    title: Efficient generation of epitope-targeted antibodies with Germinal
+    doi: 10.1038/s41587-026-03187-0
+    biorxiv: 2025.09.19.677421
+  code:
+    status: open
+    url: https://github.com/SantiagoMille/germinal
+    license: Apache-2.0
+    license_url: https://github.com/SantiagoMille/germinal/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - nanobody_vhh
+  - de_novo_design
+  - epitope_targeted_design
+  - hallucination
+  - high_throughput_screening
+  - open_source
+  keywords:
+  - germinal
+  - de novo nanobody design
+  - colabdesign hallucination
+  - yeast display validation
+  - filter cascade
+  - rosetta relax
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: goose
+  name: GOOSE
+  route: generative_design
+  year: 2026
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: Rational design of disordered proteins for sequence-function investigation
+    doi: 10.1038/s41586-026-10849-1
+    biorxiv: 2023.10.29.564547
+  code:
+    status: open
+    url: https://github.com/idptools/goose
+    license: MIT
+    license_url: https://github.com/idptools/goose/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - de_novo_design
+  - multi_objective_optimisation
+  - software_tool
+  - open_source
+  keywords:
+  - intrinsically disordered region design
+  - sequence parameter specification
+  - fraction of charged residues
+  - net charge per residue
+  - kappa charge patterning
+  - hydrophobicity control
+  - radius of gyration target
+  - end-to-end distance target
+  - sixteen variant generation modes
+  - user-defined custom property optimisation
+  - python package and colab notebooks
+  - sparrow analysis companion
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: igdesign
+  name: IgDesign
+  route: generative_design
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'IgDesign: In vitro validated antibody design against multiple therapeutic antigens
+      using inverse folding'
+    doi: 10.1101/2023.12.08.570889
+    biorxiv: 2023.12.08.570889
+  code:
+    status: open
+    url: https://github.com/AbSciBio/IgDesign
+    license: MIT
+    license_url: https://github.com/AbSciBio/IgDesign/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - inverse_folding
+  - de_novo_design
+  - cdr_loop_modelling
+  - high_throughput_screening
+  - open_source
+  keywords:
+  - antigen conditioned inverse folding
+  - hcdr3 and hcdr123 redesign
+  - surface plasmon resonance validation
+  - eight therapeutic antigens
+  - binder rate against a reference antibody
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: igdiff
+  name: IgDiff
+  route: generative_design
+  year: 2025
+  venue: Journal of Computational Biology
+  venue_type: journal
+  paper:
+    title: De Novo Antibody Design with SE(3) Diffusion
+    doi: 10.1089/cmb.2024.0768
+    arxiv: '2405.07622'
+  code:
+    status: unknown
+    license: null
+  weights:
+    status: open
+    url: https://doi.org/10.5281/zenodo.11184374
+    license: CC-BY-4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  tags:
+  - antibody
+  - denoising_diffusion
+  - de_novo_design
+  - weights_available
+  keywords:
+  - framediff extended to paired chains
+  - fine tuned on immunebuilder structures
+  - cdr redesign and light chain pairing tasks
+  - backbone dihedral agreement with reference
+  - designs expressed with high yield
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: iggm
+  name: IgGM
+  route: generative_design
+  year: 2024
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'IgGM: A Generative Model for Functional Antibody and Nanobody Design'
+    doi: 10.1101/2024.09.19.613838
+    biorxiv: 2024.09.19.613838
+  code:
+    status: open
+    url: https://github.com/TencentAI4S/IgGM
+    license: MIT
+    license_url: https://github.com/TencentAI4S/IgGM/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - antigen
+  - diffusion_model
+  - de_novo_design
+  - complex_prediction
+  - epitope_targeted_design
+  - open_source
+  keywords:
+  - iggm
+  - joint sequence structure generation
+  - antibody antigen complex
+  - cdr design
+  - consistency loss
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: iglm
+  name: IgLM
+  route: generative_design
+  year: 2023
+  venue: Cell Systems
+  venue_type: journal
+  paper:
+    title: 'IgLM: Infilling language modeling for antibody sequence design'
+    doi: 10.1016/j.cels.2023.10.001
+  code:
+    status: open
+    url: https://github.com/Graylab/IgLM
+    license: Custom-Academic-NonCommercial
+    license_url: https://github.com/Graylab/IgLM/blob/HEAD/LICENSE.md
+    noncommercial_restriction: true
+  tags:
+  - antibody
+  - protein_language_model
+  - autoregressive_generation
+  - library_design
+  - de_novo_design
+  - open_source
+  keywords:
+  - iglm
+  - infilling language model
+  - span generation of cdr
+  - conditioning on species and chain
+  - antibody sequence design
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: jam
+  name: JAM
+  route: generative_design
+  year: 2025
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: De novo design of epitope-specific antibodies against soluble and multipass membrane
+      proteins with high specificity, developability, and function
+    doi: 10.1101/2025.01.21.633066
+    biorxiv: 2025.01.21.633066
+  code:
+    status: none
+    license: null
+  tags:
+  - antibody
+  - autoregressive_generation
+  - de_novo_design
+  - protein_language_model
+  keywords:
+  - jam
+  - joint antibody modelling
+  - paired heavy light generation
+  - germline conditioning
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: mage
+  name: MAGE
+  route: generative_design
+  year: 2025
+  venue: Cell
+  venue_type: journal
+  paper:
+    title: Generation of antigen-specific paired-chain antibodies using large language models
+    doi: 10.1016/j.cell.2025.10.006
+    biorxiv: 2024.12.20.629482
+  code:
+    status: open
+    url: https://github.com/IGlab-VUMC/MAGE_ab_generation
+    license: Apache-2.0
+    license_url: https://github.com/IGlab-VUMC/MAGE_ab_generation/blob/HEAD/LICENSE
+  weights:
+    status: open
+    url: https://huggingface.co/perrywasdin/MAGE_V1
+  tags:
+  - antibody
+  - antigen
+  - autoregressive_generation
+  - de_novo_design
+  - high_throughput_screening
+  keywords:
+  - mage
+  - antigen conditioned antibody generation
+  - paired chain generation
+  - experimental validation
+  - generative model
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mean_antibody_design
+  name: MEAN
+  route: generative_design
+  year: 2022
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Conditional Antibody Design as 3D Equivariant Graph Translation
+    arxiv: '2208.06073'
+  code:
+    status: open
+    url: https://github.com/THUNLP-MT/MEAN
+    license: MIT
+    license_url: https://github.com/THUNLP-MT/MEAN/blob/HEAD/LICENSE
+  lineage_children:
+  - dymean
+  tags:
+  - antibody
+  - equivariant_network
+  - graph_neural_network
+  - de_novo_design
+  - cdr_loop_modelling
+  - open_source
+  keywords:
+  - multi-channel equivariant attention network
+  - antigen and light chain conditioning
+  - progressive full shot decoding
+  - cdr generation as graph translation
+  - amino acid recovery and rmsd
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: nos_lambo_2
+  name: NOS/LaMBO-2
+  route: generative_design
+  year: 2023
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: Protein Design with Guided Discrete Diffusion
+    doi: 10.52202/075280-0547
+    arxiv: '2305.20009'
+  code:
+    status: open
+    url: https://github.com/ngruver/NOS
+    license: MIT
+    license_url: https://github.com/ngruver/NOS/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - diffusion_model
+  - bayesian_optimisation
+  - multi_objective_optimisation
+  - active_learning
+  - open_source
+  keywords:
+  - nos
+  - lambo-2
+  - guided discrete diffusion
+  - genentech
+  - expression and binding objectives
+  - sequence design in latent space
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: odesign
+  name: ODesign
+  route: generative_design
+  year: 2025
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'ODesign: A World Model for Biomolecular Interaction Design'
+    arxiv: '2510.22304'
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - small_molecule
+  - de_novo_design
+  - epitope_targeted_design
+  - web_server
+  keywords:
+  - all-atom generative world model
+  - all-to-all biomolecular interaction design
+  - epitope specification on arbitrary targets
+  - entity token and atom level benchmarks
+  - protein binding rna and dna design
+  - rna and dna binding ligands
+  - multimodal generative framework
+  verified:
+    'on': '2026-08-15'
+    doi_source: arxiv
+    license_source: unverified
+- id: palm_h3
+  name: PALM-H3
+  route: generative_design
+  year: 2024
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: De novo generation of SARS-CoV-2 antibody CDRH3 with a pre-trained generative large
+      language model
+    doi: 10.1038/s41467-024-50903-y
+    biorxiv: 2023.10.17.562827
+  code:
+    status: open
+    url: https://github.com/TencentAILabHealthcare/PALM
+    license: null
+    license_url: https://github.com/TencentAILabHealthcare/PALM/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - antigen
+  - autoregressive_generation
+  - de_novo_design
+  - transformer
+  - open_source
+  keywords:
+  - palm-h3
+  - cdr h3 generation
+  - antigen sequence conditioning
+  - esm2 and progen2 backbones
+  - a2binder affinity predictor
+  - sars-cov-2
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: pg_abd
+  name: PG-AbD
+  route: generative_design
+  year: 2025
+  venue: Proceedings of the AAAI Conference on Artificial Intelligence
+  venue_type: conference
+  paper:
+    title: Synergy of GFlowNet and Protein Language Model Makes a Diverse Antibody Designer
+    doi: 10.1609/aaai.v39i21.34370
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - protein_language_model
+  - de_novo_design
+  - cdr_loop_modelling
+  - multi_objective_optimisation
+  keywords:
+  - pg-abd
+  - generative flow network cdr sampler
+  - products of experts reward
+  - potts model local distribution
+  - contrastive divergence joint training
+  - diverse cdr candidate generation
+  - sabdab and rabd evaluation sets
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: property_guided_diffusion
+  name: Property-Guided Antibody Diffusion
+  route: generative_design
+  year: 2024
+  venue: PRX Life
+  venue_type: journal
+  paper:
+    title: Guiding Diffusion Models for Antibody Sequence and Structure Co-design with Developability
+      Properties
+    doi: 10.1103/prxlife.2.033012
+    biorxiv: 2023.11.22.568230
+  code:
+    status: open
+    url: https://github.com/amelvim/antibody-diffusion-properties
+    license: Apache-2.0
+    license_url: https://github.com/amelvim/antibody-diffusion-properties/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - diffusion_model
+  - developability
+  - de_novo_design
+  - open_source
+  keywords:
+  - guidance on developability scores during sampling
+  - co design of cdr sequence and structure
+  - property targets steer the reverse process
+  - diffab backbone with property conditioning
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: proteinopd
+  name: ProteinOPD
+  route: generative_design
+  year: 2026
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'ProteinOPD: Towards Effective and Efficient Preference Alignment for Protein Design'
+    arxiv: '2605.10189'
+  code:
+    status: unknown
+    license: null
+  tags:
+  - general_protein
+  - protein_language_model
+  - multi_objective_optimisation
+  - de_novo_design
+  - transfer_learning
+  keywords:
+  - multi-objective preference alignment
+  - on-policy distillation
+  - preference-specific teacher models
+  - token-level distillation objective
+  - student trajectory sampling
+  - normalised geometric consensus of teachers
+  - bounded optimisation under objective conflicts
+  - catastrophic forgetting mitigation
+  - designability preservation
+  - 8x speedup over rl alignment
+  verified:
+    'on': '2026-08-15'
+    doi_source: arxiv
+    license_source: unverified
+- id: refinegnn
+  name: RefineGNN
+  route: generative_design
+  year: 2021
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Iterative Refinement Graph Neural Network for Antibody Sequence-Structure Co-design
+    arxiv: '2110.04624'
+  code:
+    status: open
+    url: https://github.com/wengong-jin/RefineGNN
+    license: MIT
+    license_url: https://github.com/wengong-jin/RefineGNN/blob/HEAD/LICENSE
+  lineage_children:
+  - mean_antibody_design
+  tags:
+  - antibody
+  - graph_neural_network
+  - de_novo_design
+  - cdr_loop_modelling
+  - open_source
+  keywords:
+  - iterative sequence and structure refinement
+  - cdr h3 co-design
+  - coarse grained residue graph
+  - perplexity and rmsd evaluation
+  - sars-cov-2 neutralisation optimisation task
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: rfantibody
+  name: RFantibody
+  route: generative_design
+  year: 2026
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: Atomically accurate de novo design of antibodies with RFdiffusion
+    doi: 10.1038/s41586-025-09721-5
+    biorxiv: 2024.03.14.585103
+  code:
+    status: open
+    url: https://github.com/RosettaCommons/RFantibody
+    license: MIT
+    license_url: https://github.com/RosettaCommons/RFantibody/blob/HEAD/LICENSE
+  tags:
+  - antibody
+  - nanobody_vhh
+  - diffusion_model
+  - de_novo_design
+  - epitope_targeted_design
+  - open_source
+  - weights_available
+  keywords:
+  - rfantibody
+  - rfdiffusion fine-tuned
+  - proteinmpnn
+  - rosettafold2 filter
+  - vhh and scfv design
+  - hotspot residues
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file

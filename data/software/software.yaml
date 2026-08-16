@@ -1,0 +1,1461 @@
+# Software and suites - 40 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/software.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/software.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: amber
+  name: Amber
+  routes:
+  - md_simulation
+  category: md_engine
+  url: https://ambermd.org
+  doi: 10.1002/jcc.20290
+  year: 2005
+  access: commercial
+  platforms:
+  - linux
+  - macos
+  - hpc
+  - gpu
+  interface:
+  - cli
+  - library
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - force_field
+  - free_energy_perturbation
+  - commercial
+  - software_tool
+  keywords:
+  - amber
+  - pmemd
+  - biomolecular simulation
+  - thermodynamic integration
+  - amber force fields
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: ambertools
+  name: AmberTools
+  routes:
+  - md_simulation
+  category: workflow
+  url: https://ambermd.org/AmberTools.php
+  code_url: https://github.com/Amber-MD/AmberClassic
+  doi: 10.1021/acs.jcim.3c01153
+  year: 2023
+  access: open
+  license: GPL-2.0
+  license_url: https://github.com/Amber-MD/AmberClassic/blob/HEAD/LICENSE
+  license_quote: Copyright (c) 2022 David A Case Except as noted below, the code in msander is
+    provided under the GNU General Public License, version 2, or (at your option) any later version.
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  - hpc
+  interface:
+  - cli
+  - python
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - force_field
+  - mmpbsa
+  - open_source
+  - software_tool
+  keywords:
+  - ambertools
+  - tleap
+  - cpptraj
+  - parmed
+  - system preparation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: anarci
+  name: ANARCI
+  routes:
+  - library_repertoire
+  - humanization_immunogenicity
+  category: numbering
+  url: https://github.com/oxpig/ANARCI
+  code_url: https://github.com/oxpig/ANARCI
+  doi: 10.1093/bioinformatics/btv552
+  year: 2016
+  access: open
+  license: BSD-3-Clause
+  license_url: https://github.com/oxpig/ANARCI/blob/HEAD/LICENCE
+  license_quote: Neither the name of the copyright holder nor the names of its contributors may
+    be used to endorse or promote products derived from this software without specific prior written
+    permission.
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  interface:
+  - cli
+  - python
+  tags:
+  - antibody
+  - nanobody_vhh
+  - tcr
+  - sequence_numbering
+  - open_source
+  - software_tool
+  keywords:
+  - anarci
+  - imgt numbering
+  - chothia and kabat schemes
+  - hmmer germline alignment
+  - species and chain assignment
+  - aho and enhanced chothia schemes
+  - five numbering schemes supported
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: ase
+  name: Atomic Simulation Environment
+  aliases:
+  - ASE
+  routes:
+  - force_fields
+  - md_simulation
+  category: workflow
+  url: https://ase-lib.org/
+  code_url: https://gitlab.com/ase/ase
+  doi: 10.1088/1361-648x/aa680e
+  year: 2017
+  access: open
+  interface:
+  - python
+  - library
+  tags:
+  - general_ml
+  - molecular_dynamics
+  - open_source
+  - software_tool
+  keywords:
+  - atomistic simulation setup
+  - python platform for atomistic simulations
+  - structure manipulation
+  - simulation visualisation and analysis
+  - community developed open source package
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: bioluminate
+  name: Schrodinger BioLuminate
+  routes:
+  - physics_cadd
+  - developability
+  - affinity_maturation
+  category: design_suite
+  url: https://www.schrodinger.com/platform/products/bioluminate/
+  access: commercial
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - gui
+  - cli
+  - python
+  tags:
+  - antibody
+  - homology_modelling
+  - free_energy_perturbation
+  - developability
+  - affinity
+  - commercial
+  - software_tool
+  keywords:
+  - bioluminate
+  - antibody structure prediction
+  - protein fep+
+  - aggregation and patch analysis
+  - residue scanning
+  verified:
+    'on': '2026-08-13'
+    doi_source: unverified
+    license_source: unverified
+- id: changeo
+  name: Change-O
+  routes:
+  - library_repertoire
+  category: workflow
+  url: https://changeo.readthedocs.io
+  code_url: https://github.com/immcantation/changeo
+  doi: 10.1093/bioinformatics/btv359
+  year: 2015
+  access: open
+  license: AGPL-3.0
+  license_url: https://github.com/immcantation/changeo/blob/HEAD/LICENSE
+  license_quote: GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007
+    Free Software Foundation, Inc.
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  interface:
+  - cli
+  - python
+  tags:
+  - antibody
+  - next_generation_sequencing
+  - repertoire_mining
+  - sequence_numbering
+  - open_source
+  - software_tool
+  keywords:
+  - change-o
+  - immcantation
+  - clonal clustering
+  - germline reconstruction
+  - igblast output parsing
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: chimerax
+  name: UCSF ChimeraX
+  routes:
+  - physics_cadd
+  - epitope_paratope
+  category: visualisation
+  url: https://www.cgl.ucsf.edu/chimerax/
+  doi: 10.1002/pro.3943
+  year: 2021
+  access: academic_free
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - gui
+  - cli
+  - python
+  tags:
+  - general_protein
+  - surface_representation
+  - interface_scoring
+  - academic_only
+  - software_tool
+  keywords:
+  - chimerax
+  - structure visualisation
+  - interface contact display
+  - map fitting
+  - python bundle api
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: cluspro
+  name: ClusPro
+  routes:
+  - epitope_paratope
+  - physics_cadd
+  category: docking
+  url: https://cluspro.bu.edu
+  doi: 10.1038/nprot.2016.169
+  year: 2017
+  access: registration
+  platforms:
+  - web
+  interface:
+  - web
+  tags:
+  - general_protein
+  - docking
+  - rigid_body_sampling
+  - registration
+  - web_server
+  - software_tool
+  keywords:
+  - cluspro
+  - piper fft docking
+  - cluster ranking
+  - antibody mode
+  - attraction and repulsion residues
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: colabfold
+  name: ColabFold
+  routes:
+  - folding
+  category: workflow
+  url: https://github.com/sokrypton/ColabFold
+  code_url: https://github.com/sokrypton/ColabFold
+  doi: 10.1038/s41592-022-01488-1
+  year: 2022
+  access: open
+  license: MIT
+  license_url: https://github.com/sokrypton/ColabFold/blob/HEAD/LICENSE
+  license_quote: MIT License Copyright (c) 2021 Sergey Ovchinnikov Permission is hereby granted,
+    free of charge, to any person obtaining a copy of this software and associated documentation
+    files (the "Software"), to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+  license_verified_on: '2026-08-13'
+  platforms:
+  - web
+  - linux
+  - gpu
+  interface:
+  - web
+  - cli
+  - python
+  tags:
+  - general_protein
+  - msa_conditioning
+  - structure_prediction
+  - complex_prediction
+  - open_source
+  - software_tool
+  keywords:
+  - colabfold
+  - mmseqs2 msa server
+  - alphafold2 and multimer wrapper
+  - google colab notebooks
+  - batch structure prediction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: cryosparc
+  name: CryoSPARC
+  routes:
+  - conformational_ensembles
+  category: cryoem
+  url: https://cryosparc.com/
+  doi: 10.1038/nmeth.4169
+  year: 2017
+  access: academic_free
+  platforms:
+  - gpu
+  interface:
+  - gui
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - map_reconstruction
+  - latent_heterogeneity
+  - academic_only
+  - software_tool
+  keywords:
+  - end-to-end single particle cryo-em workflow
+  - particle picking and 2d classification
+  - ab-initio 3d structure determination
+  - high resolution refinement
+  - heterogeneity analysis
+  - gpu accelerated processing
+  - real-time data quality assessment
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: unverified
+- id: deepmd_kit
+  name: DeePMD-kit
+  routes:
+  - force_fields
+  - md_simulation
+  category: ml_library
+  url: https://docs.deepmodeling.com/projects/deepmd/
+  code_url: https://github.com/deepmodeling/deepmd-kit
+  doi: 10.1016/j.cpc.2018.03.016
+  year: 2018
+  access: open
+  license: LGPL-3.0
+  license_url: https://github.com/deepmodeling/deepmd-kit/blob/HEAD/LICENSE
+  license_quote: GNU LESSER GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007
+    Free Software Foundation, Inc.
+  license_verified_on: '2026-08-15'
+  platforms:
+  - gpu
+  - hpc
+  interface:
+  - cli
+  - python
+  - library
+  tags:
+  - general_ml
+  - machine_learning_potential
+  - quantum_reference_data
+  - energy_and_force_prediction
+  - transfer_learning
+  - weights_available
+  - open_source
+  - software_tool
+  keywords:
+  - deep potential interatomic potentials
+  - quantum reference data training
+  - pretrained dpa models
+  - deeppot-se descriptors
+  - lammps and openmm interfaces
+  - distributed training and mpi parallel md
+  - model compression
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: discovery_studio
+  name: BIOVIA Discovery Studio
+  routes:
+  - physics_cadd
+  - developability
+  category: design_suite
+  url: https://www.3ds.com/products/biovia/discovery-studio
+  access: commercial
+  platforms:
+  - linux
+  - windows
+  interface:
+  - gui
+  - cli
+  tags:
+  - antibody
+  - homology_modelling
+  - docking
+  - developability
+  - commercial
+  - software_tool
+  keywords:
+  - discovery studio
+  - antibody modeling cascade
+  - charmm-based minimisation
+  - zdock and rdock integration
+  - aggregation scoring
+  verified:
+    'on': '2026-08-13'
+    doi_source: unverified
+    license_source: unverified
+- id: e3nn
+  name: e3nn
+  routes:
+  - geometric_dl
+  category: ml_library
+  url: https://e3nn.org/
+  code_url: https://github.com/e3nn/e3nn
+  access: open
+  license: MIT
+  license_url: https://github.com/e3nn/e3nn/blob/HEAD/LICENSE
+  license_quote: MIT License Euclidean neural networks (e3nn) Copyright (c) 2020, The Regents
+    of the University of California, through Lawrence Berkeley National Laboratory (subject to
+    receipt of any required approvals from the U.S.
+  license_verified_on: '2026-08-15'
+  interface:
+  - python
+  - library
+  tags:
+  - general_ml
+  - equivariant_network
+  - steerable_equivariance
+  - open_source
+  - software_tool
+  keywords:
+  - euclidean equivariant neural networks
+  - irreducible representation features
+  - tensor product operations
+  - spherical harmonics
+  - torch.compile support
+  - pip installable pytorch library
+  verified:
+    'on': '2026-08-15'
+    doi_source: unverified
+    license_source: repository_license_file
+- id: eman2
+  name: EMAN2
+  routes:
+  - conformational_ensembles
+  category: cryoem
+  url: https://blake.bcm.edu/emanwiki/EMAN2
+  code_url: https://github.com/cryoem/eman2
+  doi: 10.1016/j.jsb.2006.05.009
+  year: 2007
+  access: open
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - map_reconstruction
+  - open_source
+  - software_tool
+  keywords:
+  - greyscale scientific image processing suite
+  - transmission electron microscope data
+  - single particle reconstruction
+  - single particle cryo-et
+  - helical reconstruction and 2d crystallography
+  - whole cell tomography
+  - large data set processing
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: foldx
+  name: FoldX
+  routes:
+  - physics_cadd
+  - affinity_maturation
+  - developability
+  category: ddg
+  url: https://foldxsuite.crg.eu
+  doi: 10.1093/nar/gki387
+  year: 2005
+  access: academic_free
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - cli
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - ddg_prediction
+  - stability
+  - academic_only
+  - software_tool
+  keywords:
+  - foldx
+  - buildmodel
+  - positionscan
+  - analysecomplex
+  - empirical stability prediction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: gmx_mmpbsa
+  name: gmx_MMPBSA
+  routes:
+  - md_simulation
+  - affinity_maturation
+  category: ddg
+  url: https://valdes-tresanco-ms.github.io/gmx_MMPBSA/
+  code_url: https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA
+  doi: 10.1021/acs.jctc.1c00645
+  year: 2021
+  access: open
+  license: GPL-3.0
+  license_url: https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA/blob/HEAD/LICENSE.txt
+  license_quote: GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software
+    Foundation, Inc.
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  interface:
+  - cli
+  - python
+  - gui
+  tags:
+  - general_protein
+  - mmpbsa
+  - molecular_dynamics
+  - affinity
+  - open_source
+  - software_tool
+  keywords:
+  - gmx_mmpbsa
+  - end-state free energy
+  - binding free energy decomposition
+  - gromacs trajectories
+  - per-residue decomposition
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: gromacs
+  name: GROMACS
+  routes:
+  - md_simulation
+  category: md_engine
+  url: https://www.gromacs.org
+  code_url: https://github.com/gromacs/gromacs
+  doi: 10.1016/j.softx.2015.06.001
+  year: 2015
+  access: open
+  license: LGPL-2.1
+  license_url: https://github.com/gromacs/gromacs/blob/HEAD/COPYING
+  license_quote: GNU LESSER GENERAL PUBLIC LICENSE Version 2.1, February 1999 Copyright (C) 1991,
+    1999 Free Software Foundation, Inc.
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  - windows
+  - hpc
+  - gpu
+  interface:
+  - cli
+  - library
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - enhanced_sampling
+  - open_source
+  - software_tool
+  keywords:
+  - gromacs
+  - molecular dynamics engine
+  - gpu acceleration
+  - domain decomposition
+  - free energy calculations
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: haddock
+  name: HADDOCK
+  routes:
+  - epitope_paratope
+  - physics_cadd
+  category: docking
+  url: https://www.bonvinlab.org/software/haddock2.4/
+  doi: 10.1016/j.jmb.2015.09.014
+  year: 2016
+  access: registration
+  platforms:
+  - web
+  - linux
+  - hpc
+  interface:
+  - web
+  - cli
+  - rest_api
+  tags:
+  - general_protein
+  - docking
+  - rigid_body_sampling
+  - interface_scoring
+  - registration
+  - software_tool
+  keywords:
+  - haddock
+  - information-driven docking
+  - ambiguous interaction restraints
+  - water refinement
+  - antibody-antigen docking protocol
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: idptools_goose
+  name: GOOSE
+  routes:
+  - generative_design
+  category: workflow
+  url: https://goose.readthedocs.io/
+  code_url: https://github.com/idptools/goose
+  access: open
+  license: MIT
+  license_url: https://github.com/idptools/goose/blob/HEAD/LICENSE
+  license_quote: MIT License Copyright (c) 2022 Ryan Emenecker - Holehouse Lab Permission is hereby
+    granted, free of charge, to any person obtaining a copy of this software and associated documentation
+    files (the "Software"), to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublic
+  license_verified_on: '2026-08-14'
+  tags:
+  - general_protein
+  - de_novo_design
+  - software_tool
+  - open_source
+  keywords:
+  - disordered sequence generation
+  - biophysical parameter constraints
+  - variant design modes
+  - python api
+  - colab notebooks
+  - pip installable
+  verified:
+    'on': '2026-08-14'
+    doi_source: unverified
+    license_source: repository_license_file
+- id: igblast
+  name: IgBLAST
+  routes:
+  - library_repertoire
+  category: numbering
+  url: https://ncbi.github.io/igblast/
+  doi: 10.1093/nar/gkt382
+  year: 2013
+  access: open
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - cli
+  - web
+  tags:
+  - antibody
+  - tcr
+  - sequence_numbering
+  - next_generation_sequencing
+  - repertoire_mining
+  - open_source
+  - software_tool
+  keywords:
+  - igblast
+  - v(d)j germline assignment
+  - junction analysis
+  - airr formatted output
+  - somatic hypermutation counting
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: jax_md
+  name: JAX MD
+  routes:
+  - force_fields
+  - md_simulation
+  category: ml_library
+  url: https://jax-md.readthedocs.io/
+  code_url: https://github.com/jax-md/jax-md
+  doi: 10.1088/1742-5468/ac3ae9
+  year: 2021
+  access: open
+  license: Apache-2.0
+  license_url: https://github.com/jax-md/jax-md/blob/HEAD/LICENSE
+  license_quote: Apache License Version 2.0, January 2004 http://www.apache.org/licenses/ TERMS
+    AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION 1.
+  license_verified_on: '2026-08-15'
+  platforms:
+  - gpu
+  interface:
+  - python
+  - library
+  tags:
+  - general_ml
+  - molecular_dynamics
+  - open_source
+  - software_tool
+  keywords:
+  - differentiable molecular dynamics
+  - jax and xla compilation
+  - cpu gpu and tpu execution
+  - functional data driven library
+  - custom potential notebooks
+  - energy minimisation examples
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mace_torch
+  name: MACE (mace-torch)
+  aliases:
+  - mace-torch
+  routes:
+  - force_fields
+  - md_simulation
+  category: ml_library
+  url: https://mace-docs.readthedocs.io/
+  code_url: https://github.com/ACEsuit/mace
+  access: open
+  license: MIT
+  license_url: https://github.com/ACEsuit/mace/blob/HEAD/LICENSE.md
+  license_quote: MIT License Copyright (c) 2022 ACEsuit/mace Permission is hereby granted, free
+    of charge, to any person obtaining a copy of this software and associated documentation files
+    (the "Software"), to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  license_verified_on: '2026-08-15'
+  platforms:
+  - gpu
+  interface:
+  - cli
+  - python
+  - library
+  tags:
+  - general_ml
+  - machine_learning_potential
+  - equivariant_network
+  - message_passing
+  - energy_and_force_prediction
+  - weights_available
+  - open_source
+  - software_tool
+  keywords:
+  - higher order equivariant message passing
+  - machine learning interatomic potentials
+  - mace-mp materials project force fields
+  - mace-off transferable organic force fields
+  - ase calculator usage
+  - mace_run_train training cli
+  - foundation model finetuning
+  verified:
+    'on': '2026-08-15'
+    doi_source: unverified
+    license_source: repository_license_file
+- id: mdanalysis
+  name: MDAnalysis
+  routes:
+  - md_simulation
+  category: analysis
+  url: https://www.mdanalysis.org
+  code_url: https://github.com/MDAnalysis/mdanalysis
+  doi: 10.25080/majora-629e541a-00e
+  year: 2016
+  access: open
+  license: LGPL-3.0
+  license_url: https://github.com/MDAnalysis/mdanalysis/blob/HEAD/LICENSE
+  license_quote: Licensing of the MDAnalysis library The MDAnalyis library is packaged under the
+    terms of the GNU Lesser General Public License version 3 or any later version (LGPLv3+).
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - python
+  - library
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - conformational_ensemble
+  - open_source
+  - software_tool
+  keywords:
+  - mdanalysis
+  - trajectory analysis
+  - atom selection language
+  - universe object
+  - rmsd and rmsf analysis
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mdtraj
+  name: MDTraj
+  routes:
+  - md_simulation
+  category: analysis
+  url: https://www.mdtraj.org
+  code_url: https://github.com/mdtraj/mdtraj
+  doi: 10.1016/j.bpj.2015.08.015
+  year: 2015
+  access: open
+  license: LGPL-2.1
+  license_url: https://github.com/mdtraj/mdtraj/blob/HEAD/LICENSE
+  license_quote: GNU LESSER GENERAL PUBLIC LICENSE Version 2.1, February 1999 Copyright (C) 1991,
+    1999 Free Software Foundation, Inc.
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - python
+  - library
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - conformational_ensemble
+  - open_source
+  - software_tool
+  keywords:
+  - mdtraj
+  - trajectory file formats
+  - secondary structure assignment
+  - numpy interoperability
+  - hydrogen bond analysis
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: mixcr
+  name: MiXCR
+  routes:
+  - library_repertoire
+  category: analysis
+  url: https://mixcr.com
+  doi: 10.1038/nmeth.3364
+  year: 2015
+  access: academic_free
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - cli
+  tags:
+  - antibody
+  - tcr
+  - next_generation_sequencing
+  - repertoire_mining
+  - academic_only
+  - software_tool
+  keywords:
+  - mixcr
+  - clonotype assembly
+  - umi barcode correction
+  - adaptive immunity profiling
+  - rna-seq repertoire extraction
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: mmpbsa_py
+  name: MMPBSA.py
+  routes:
+  - md_simulation
+  - affinity_maturation
+  category: ddg
+  url: https://ambermd.org
+  doi: 10.1021/ct300418h
+  year: 2012
+  access: open
+  platforms:
+  - linux
+  - macos
+  - hpc
+  interface:
+  - cli
+  - python
+  tags:
+  - general_protein
+  - mmpbsa
+  - molecular_dynamics
+  - affinity
+  - open_source
+  - software_tool
+  keywords:
+  - mmpbsa.py
+  - end-state free energy
+  - generalized born
+  - poisson-boltzmann
+  - entropy estimation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: modeller
+  name: MODELLER
+  routes:
+  - physics_cadd
+  - folding
+  category: modelling
+  url: https://salilab.org/modeller/
+  doi: 10.1006/jmbi.1993.1626
+  year: 1993
+  access: academic_free
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - python
+  - cli
+  tags:
+  - general_protein
+  - homology_modelling
+  - loop_modelling
+  - structure_prediction
+  - academic_only
+  - software_tool
+  keywords:
+  - modeller
+  - satisfaction of spatial restraints
+  - comparative modelling
+  - loop refinement
+  - dope assessment score
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: moe
+  name: Molecular Operating Environment
+  aliases:
+  - MOE
+  routes:
+  - physics_cadd
+  - developability
+  - humanization_immunogenicity
+  category: design_suite
+  url: https://www.chemcomp.com/en/Products.htm
+  access: commercial
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - gui
+  - cli
+  tags:
+  - antibody
+  - homology_modelling
+  - empirical_energy_function
+  - developability
+  - humanization
+  - commercial
+  - software_tool
+  keywords:
+  - moe
+  - antibody modeller
+  - protein patch analysis
+  - svl scripting
+  - humanisation tools
+  verified:
+    'on': '2026-08-13'
+    doi_source: unverified
+    license_source: unverified
+- id: namd
+  name: NAMD
+  routes:
+  - md_simulation
+  category: md_engine
+  url: https://www.ks.uiuc.edu/Research/namd/
+  doi: 10.1063/5.0014475
+  year: 2020
+  access: academic_free
+  platforms:
+  - linux
+  - macos
+  - windows
+  - hpc
+  - gpu
+  interface:
+  - cli
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - enhanced_sampling
+  - academic_only
+  - software_tool
+  keywords:
+  - namd
+  - charm++ parallelism
+  - large system simulation
+  - colvars module
+  - steered molecular dynamics
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: openff_toolkit
+  name: Open Force Field Toolkit
+  aliases:
+  - OpenFF Toolkit
+  routes:
+  - force_fields
+  - md_simulation
+  category: force_field
+  url: https://docs.openforcefield.org/projects/toolkit/
+  code_url: https://github.com/openforcefield/openff-toolkit
+  doi: 10.1021/acs.jctc.8b00640
+  year: 2018
+  access: open
+  license: MIT
+  license_url: https://github.com/openforcefield/openff-toolkit/blob/HEAD/LICENSE
+  license_quote: MIT License Copyright (c) 2016-2019 Open Force Field Initiative Permission is
+    hereby granted, free of charge, to any person obtaining a copy of this software and associated
+    documentation files (the "Software"), to deal in the Software without restriction, including
+    without limitation the rights to use, copy, modify, merge, publish, distribute, subl
+  license_verified_on: '2026-08-15'
+  platforms:
+  - linux
+  - macos
+  interface:
+  - python
+  - library
+  tags:
+  - small_molecule
+  - force_field
+  - open_source
+  - software_tool
+  keywords:
+  - smirnoff force field tooling
+  - direct chemical perception
+  - statistical parameterization methods
+  - molecular mechanics force fields
+  - python toolkit
+  - conda-forge distribution
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: openmm
+  name: OpenMM
+  routes:
+  - force_fields
+  - md_simulation
+  category: md_engine
+  url: https://openmm.org
+  code_url: https://github.com/openmm/openmm
+  doi: 10.1371/journal.pcbi.1005659
+  year: 2017
+  access: open
+  platforms:
+  - linux
+  - macos
+  - windows
+  - gpu
+  - hpc
+  interface:
+  - python
+  - library
+  - cli
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - force_field
+  - open_source
+  - software_tool
+  keywords:
+  - openmm
+  - gpu molecular dynamics
+  - python scripting api
+  - custom forces
+  - openmm forcefields
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: plumed
+  name: PLUMED
+  routes:
+  - md_simulation
+  category: analysis
+  url: https://www.plumed.org
+  code_url: https://github.com/plumed/plumed2
+  doi: 10.1016/j.cpc.2013.09.018
+  year: 2014
+  access: open
+  license: LGPL-3.0
+  license_url: https://github.com/plumed/plumed2/blob/HEAD/COPYING.LESSER
+  license_quote: GNU LESSER GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007
+    Free Software Foundation, Inc.
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  - hpc
+  interface:
+  - cli
+  - library
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - enhanced_sampling
+  - conformational_ensemble
+  - open_source
+  - software_tool
+  keywords:
+  - plumed
+  - collective variables
+  - metadynamics implementation
+  - free energy reweighting
+  - md engine patching
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: presto
+  name: pRESTO
+  routes:
+  - library_repertoire
+  category: workflow
+  url: https://presto.readthedocs.io
+  code_url: https://github.com/immcantation/presto
+  doi: 10.1093/bioinformatics/btu138
+  year: 2014
+  access: open
+  license: AGPL-3.0
+  license_url: https://github.com/immcantation/presto/blob/HEAD/LICENSE
+  license_quote: GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007
+    Free Software Foundation, Inc.
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  interface:
+  - cli
+  - python
+  tags:
+  - antibody
+  - tcr
+  - next_generation_sequencing
+  - repertoire_mining
+  - open_source
+  - software_tool
+  keywords:
+  - presto
+  - immcantation
+  - read quality filtering
+  - umi consensus building
+  - paired-end assembly
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: prody
+  name: ProDy
+  routes:
+  - md_simulation
+  - physics_cadd
+  category: analysis
+  url: https://www.bahargroup.org/prody/
+  code_url: https://github.com/prody/ProDy
+  doi: 10.1093/bioinformatics/btr168
+  year: 2011
+  access: open
+  license: MIT
+  license_url: https://github.com/prody/ProDy/blob/HEAD/LICENSE.rst
+  license_quote: 'License ProDy ProDy is available under the MIT License: ProDy: A Python Package
+    for Protein Dynamics Analysis Copyright (C) 2010-2014 University of Pittsburgh Permission
+    is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+    documentation files (the "Software"), to deal in the Software without restriction, including
+    without limitation the rights to'
+  license_verified_on: '2026-08-13'
+  platforms:
+  - linux
+  - macos
+  - windows
+  interface:
+  - python
+  - library
+  tags:
+  - general_protein
+  - molecular_dynamics
+  - conformational_ensemble
+  - software_tool
+  - open_source
+  keywords:
+  - normal mode analysis
+  - elastic network models
+  - trajectory and ensemble analysis
+  - pdb parsing and atom selection
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: pytorch_geometric
+  name: PyTorch Geometric
+  aliases:
+  - PyG
+  routes:
+  - geometric_dl
+  category: ml_library
+  url: https://pytorch-geometric.readthedocs.io/
+  code_url: https://github.com/pyg-team/pytorch_geometric
+  access: open
+  license: MIT
+  license_url: https://github.com/pyg-team/pytorch_geometric/blob/HEAD/LICENSE
+  license_quote: Copyright (c) 2023 PyG Team Permission is hereby granted, free of charge, to
+    any person obtaining a copy of this software and associated documentation files (the "Software"),
+    to deal in the Software without restriction, including without limitation the rights to use,
+    copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software,
+    and to permit person
+  license_verified_on: '2026-08-15'
+  platforms:
+  - gpu
+  interface:
+  - python
+  - library
+  tags:
+  - general_ml
+  - graph_neural_network
+  - message_passing
+  - open_source
+  - software_tool
+  keywords:
+  - graph neural network library
+  - message passing api
+  - mini batch loaders
+  - benchmark dataset interfaces
+  - 3d meshes and point clouds
+  - heterogeneous and dynamic gnns
+  - multi gpu support
+  verified:
+    'on': '2026-08-15'
+    doi_source: unverified
+    license_source: repository_license_file
+- id: relion
+  name: RELION
+  routes:
+  - conformational_ensembles
+  category: cryoem
+  url: https://relion.readthedocs.io/
+  code_url: https://github.com/3dem/relion
+  doi: 10.1016/j.jsb.2012.09.006
+  year: 2012
+  access: open
+  license: GPL-2.0
+  license_url: https://github.com/3dem/relion/blob/HEAD/LICENSE
+  license_quote: GNU GENERAL PUBLIC LICENSE Version 2, June 1991 Copyright (C) 1989, 1991 Free
+    Software Foundation, Inc.
+  license_verified_on: '2026-08-15'
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - map_reconstruction
+  - open_source
+  - software_tool
+  keywords:
+  - regularised likelihood optimisation
+  - maximum a posteriori refinement
+  - 3d reconstruction and 2d class averages
+  - cryo-electron microscopy
+  - class ranker
+  - blush modelangelo and dynamight modules
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: rosetta_commons
+  name: Rosetta
+  routes:
+  - physics_cadd
+  - generative_design
+  - affinity_maturation
+  category: design_suite
+  url: https://www.rosettacommons.org
+  doi: 10.1038/s41592-020-0848-2
+  year: 2020
+  access: academic_free
+  platforms:
+  - linux
+  - macos
+  - hpc
+  interface:
+  - cli
+  - python
+  - library
+  tags:
+  - general_protein
+  - empirical_energy_function
+  - side_chain_packing
+  - de_novo_design
+  - academic_only
+  - software_tool
+  keywords:
+  - rosetta
+  - rosettascripts
+  - energy function ref15
+  - antibody protocols
+  - macromolecular design suite
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: scipion
+  name: Scipion
+  routes:
+  - conformational_ensembles
+  category: workflow
+  url: https://scipion.i2pc.es/
+  code_url: https://github.com/scipion-em/scipion-app
+  doi: 10.1016/j.jsb.2016.04.010
+  year: 2016
+  access: open
+  license: GPL-3.0
+  license_url: https://github.com/scipion-em/scipion-app/blob/HEAD/LICENSE.txt
+  license_quote: GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software
+    Foundation, Inc.
+  license_verified_on: '2026-08-15'
+  tags:
+  - general_protein
+  - single_particle_reconstruction
+  - map_reconstruction
+  - open_source
+  - software_tool
+  keywords:
+  - cryo-em image processing framework
+  - integrates multiple em software packages
+  - workflow based approach
+  - format conversions handled automatically
+  - tracked and reproducible steps
+  - plugin framework
+  - on the fly processing
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: torchmd_net
+  name: TorchMD-Net
+  routes:
+  - force_fields
+  - md_simulation
+  category: ml_library
+  url: https://torchmd-net.readthedocs.io/
+  code_url: https://github.com/torchmd/torchmd-net
+  doi: 10.1021/acs.jctc.4c00253
+  year: 2024
+  access: open
+  license: MIT
+  license_url: https://github.com/torchmd/torchmd-net/blob/HEAD/LICENSE
+  license_quote: MIT License Copyright (c) 2021-2023 Universitat Pompeu Fabra, https://www.compscience.org
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+    and associated documentation files (the "Software"), to deal in the Software without restriction,
+    including without limitation the rights to use, copy, modify, merge,
+  license_verified_on: '2026-08-15'
+  platforms:
+  - gpu
+  interface:
+  - python
+  - library
+  - cli
+  tags:
+  - general_ml
+  - machine_learning_potential
+  - equivariant_network
+  - energy_and_force_prediction
+  - weights_available
+  - open_source
+  - software_tool
+  keywords:
+  - neural network potentials
+  - tensornet architecture
+  - equivariant transformer
+  - openmm and acemd integration
+  - torchmd-train command line
+  - pretrained aceff models
+  - pytorch modules
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: zdock
+  name: ZDOCK
+  routes:
+  - epitope_paratope
+  - physics_cadd
+  category: docking
+  url: https://zdock.wenglab.org
+  doi: 10.1093/bioinformatics/btu097
+  year: 2014
+  access: academic_free
+  platforms:
+  - web
+  - linux
+  interface:
+  - web
+  - cli
+  tags:
+  - general_protein
+  - docking
+  - rigid_body_sampling
+  - interface_scoring
+  - academic_only
+  - software_tool
+  keywords:
+  - zdock
+  - fast fourier transform docking
+  - shape complementarity scoring
+  - blocked residues
+  - zrank rescoring
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified

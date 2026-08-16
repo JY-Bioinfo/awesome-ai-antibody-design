@@ -1,0 +1,165 @@
+# Closed-loop and active learning - 5 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: evolvepro
+  name: EVOLVEpro
+  route: closed_loop
+  year: 2025
+  venue: Science
+  venue_type: journal
+  paper:
+    title: Rapid in silico directed evolution by a protein language model with EVOLVEpro
+    doi: 10.1126/science.adr6006
+  code:
+    status: open
+    url: https://github.com/mat10d/EvolvePro
+    license: null
+    license_url: https://github.com/mat10d/EvolvePro/blob/HEAD/LICENSE.txt
+  tags:
+  - general_protein
+  - active_learning
+  - protein_language_model
+  - supervised_regression
+  - directed_evolution
+  - open_source
+  keywords:
+  - few-shot active learning
+  - plm embedding regression head
+  - iterative experimental rounds
+  - up to 100-fold activity improvement
+  - six protein activity campaigns
+  - generalisation across protein families
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found
+- id: lab_in_the_loop
+  name: Lab-in-the-loop
+  route: closed_loop
+  year: 2025
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: Lab-in-the-loop therapeutic antibody design with deep learning
+    doi: 10.1101/2025.02.19.639050
+    arxiv: '2306.12360'
+    biorxiv: 2025.01.28.635353
+  code:
+    status: unknown
+    license: null
+  tags:
+  - antibody
+  - active_learning
+  - bayesian_optimisation
+  - multi_objective_optimisation
+  - affinity_maturation
+  - developability
+  - high_throughput_screening
+  keywords:
+  - lab in the loop
+  - genentech
+  - multi-round antibody optimisation
+  - guided diffusion proposals
+  - spr measurements
+  - expression and affinity trade-off
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: unverified
+- id: low_n_protein_engineering
+  name: Low-N protein engineering
+  route: closed_loop
+  year: 2021
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: Low-N protein engineering with data-efficient deep learning
+    doi: 10.1038/s41592-021-01100-y
+  code:
+    status: open
+    url: https://github.com/churchlab/low-N-protein-engineering
+    license: null
+  tags:
+  - general_protein
+  - protein_language_model
+  - transfer_learning
+  - directed_evolution
+  - supervised_regression
+  - open_source
+  keywords:
+  - low-n engineering
+  - unirep evotuning
+  - data-efficient deep learning
+  - 24 mutant training set
+  - in silico directed evolution
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: ml_guided_directed_evolution
+  name: Machine-learning-guided directed evolution
+  route: closed_loop
+  year: 2019
+  venue: Nature Methods
+  venue_type: journal
+  paper:
+    title: Machine-learning-guided directed evolution for protein engineering
+    doi: 10.1038/s41592-019-0496-6
+  code:
+    status: none
+    license: null
+  tags:
+  - general_protein
+  - directed_evolution
+  - active_learning
+  - supervised_regression
+  - review
+  - no_code
+  keywords:
+  - machine learning guided directed evolution
+  - sequence-function model
+  - iterative library design
+  - exploration exploitation
+  - protein engineering campaigns
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: none_found
+- id: ori
+  name: ORI
+  route: closed_loop
+  year: 2026
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Functional protein design and enhancement with ontology reinforcement iteration
+    doi: 10.1038/s41467-026-69855-6
+  code:
+    status: open
+    url: https://github.com/TencentAI4S/ori
+    license: null
+    license_url: https://github.com/TencentAI4S/ori/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - active_learning
+  - multi_objective_optimisation
+  - thermostability
+  - open_source
+  keywords:
+  - ontology conditioned decoding
+  - reinforcement learning from experimental feedback
+  - closed loop generation and measurement
+  - enzymatic activity optimisation
+  - thermal stability enhancement
+  - multifunctional protein engineering
+  - lysozyme and chitinase variants
+  verified:
+    'on': '2026-08-15'
+    doi_source: crossref
+    license_source: none_found

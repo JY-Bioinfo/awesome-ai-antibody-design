@@ -1,0 +1,183 @@
+# Data resources: protein general - 5 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/database.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/database.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: alphafold_db
+  name: AlphaFold Protein Structure Database
+  aliases:
+  - AFDB
+  url: https://alphafold.ebi.ac.uk/
+  content_type:
+  - structure
+  scale: over 200 million predicted structures
+  access: open
+  license: CC-BY-4.0
+  license_url: https://europepmc.org/article/MED/37933859
+  license_quote: The full dataset, housing all predictions, is accessible from Google Cloud Public
+    Datasets under a CC-BY-4.0 license.
+  license_verified_on: '2026-08-13'
+  has_api: true
+  bulk_download: true
+  key_papers:
+  - 10.1093/nar/gkad1011
+  related_methods:
+  - alphafold2
+  - saprot
+  - itsflexible
+  tags:
+  - general_protein
+  - structure_prediction
+  - dataset
+  keywords:
+  - alphafold database
+  - predicted structures
+  - plddt confidence
+  - proteome-scale models
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: publisher_page
+- id: cath
+  name: CATH / Gene3D
+  aliases:
+  - CATH
+  - CATH-Plus
+  url: https://www.cathdb.info/
+  content_type:
+  - structure
+  scale: 'CATH-Plus v4.4.0: 601,493 domains in 6,573 superfamilies across 150,885 PDB entries;
+    Gene3D v21 adds 82,665,384 sequences with 151,013,797 domain predictions'
+  access: open
+  license: CC-BY-4.0
+  license_url: https://www.cathdb.info/
+  license_quote: Orengo is licensed under a Creative Commons Attribution 4.0 International License.
+  license_verified_on: '2026-08-13'
+  bulk_download: true
+  key_papers:
+  - 10.1016/j.jmb.2024.168551
+  tags:
+  - general_protein
+  - classification
+  - dataset
+  keywords:
+  - cath
+  - domain classification
+  - superfamilies
+  - homology-aware splits
+  - gene3d
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page
+- id: pdb
+  name: RCSB Protein Data Bank
+  aliases:
+  - PDB
+  - RCSB PDB
+  url: https://www.rcsb.org/
+  content_type:
+  - structure
+  - complex_structure
+  access: open
+  license: CC0-1.0
+  license_url: https://www.rcsb.org/pages/usage-policy
+  license_quote: The wwPDB policy states that data files contained in the PDB archive are available
+    under the CC0 1.0 Universal (CC0 1.0) Public Domain Dedication.
+  license_verified_on: '2026-08-13'
+  update_cadence: weekly
+  has_api: true
+  bulk_download: true
+  key_papers:
+  - 10.1093/nar/28.1.235
+  related_methods:
+  - alphafold2
+  - alphafold3
+  - boltz_1
+  - chai_1
+  - foldbench
+  tags:
+  - general_protein
+  - structure_prediction
+  - dataset
+  keywords:
+  - protein data bank
+  - experimental structures
+  - upstream source
+  - temporal split anchor
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page
+- id: string
+  name: STRING
+  url: https://string-db.org/
+  content_type:
+  - sequence
+  access: open
+  license: CC-BY-4.0
+  license_url: https://string-db.org/cgi/access
+  license_quote: All data and download files in STRING are freely available under a 'Creative
+    Commons BY 4.0' license.
+  license_verified_on: '2026-08-13'
+  has_api: true
+  bulk_download: true
+  key_papers:
+  - 10.1093/nar/gkac1000
+  related_methods:
+  - mint
+  tags:
+  - general_protein
+  - protein_language_model
+  - dataset
+  keywords:
+  - string database
+  - protein-protein interaction network
+  - functional associations
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page
+- id: uniprot
+  name: UniProt / UniRef
+  aliases:
+  - UniProtKB
+  - UniRef
+  - UniRef50
+  - UniRef90
+  url: https://www.uniprot.org/
+  content_type:
+  - sequence
+  access: open
+  license: CC-BY-4.0
+  license_url: https://rest.uniprot.org/help/license
+  license_quote: License We have chosen to apply the [Creative Commons Attribution 4.0 International
+    (CC BY 4.0) License](https://creativecommons.org/licenses/by/4.0/) to all copyrightable parts
+    of our databases.
+  license_verified_on: '2026-08-13'
+  update_cadence: bimonthly
+  has_api: true
+  bulk_download: true
+  key_papers:
+  - 10.1093/nar/gkw1099
+  - 10.1093/bioinformatics/btu739
+  related_methods:
+  - esm_2_esmfold
+  - esm3
+  tags:
+  - general_protein
+  - protein_language_model
+  - dataset
+  keywords:
+  - uniprot
+  - uniref clusters
+  - sequence corpus
+  - protein annotation
+  verified:
+    'on': '2026-08-13'
+    doi_source: crossref
+    license_source: official_page

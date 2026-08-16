@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/awesome-ai-antibody-design/schemas/software.schema.json",
+  "title": "Software entry",
+  "description": "One tool, package or suite that is used in antibody engineering practice, as distinct from a single publication. Access terms are recorded as stated by the vendor or maintainer. No pricing, no comparison, no recommendation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "routes", "category", "url", "access", "tags", "keywords", "verified"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_]*$", "maxLength": 64},
+    "name": {"type": "string", "minLength": 2, "maxLength": 80},
+    "aliases": {"type": "array", "uniqueItems": true, "items": {"type": "string", "maxLength": 80}},
+    "routes": {
+      "type": "array", "minItems": 1, "maxItems": 5, "uniqueItems": true,
+      "items": {"type": "string", "enum": ["geometric_dl", "plm", "diffusion_flow", "folding", "conformational_ensembles", "force_fields", "physics_cadd", "md_simulation", "epitope_paratope", "generative_design", "affinity_maturation", "developability", "humanization_immunogenicity", "library_repertoire", "closed_loop", "benchmarks"]},
+      "description": "Software may serve several routes; a method entry may not."
+    },
+    "category": {
+      "type": "string",
+      "enum": ["md_engine", "force_field", "docking", "modelling", "design_suite", "ddg", "numbering", "analysis", "visualisation", "workflow", "ml_library", "cryoem"]
+    },
+    "url": {"type": "string", "format": "uri", "description": "Official documentation or download page."},
+    "code_url": {"type": "string", "format": "uri"},
+    "doi": {"type": "string", "pattern": "^10\\.[0-9]{4,9}/[^\\s]+$", "description": "Citation the maintainers ask for."},
+    "year": {"type": "integer", "minimum": 1975, "maximum": 2027, "description": "Year of the cited reference, not of the latest release."},
+    "access": {
+      "type": "string",
+      "enum": ["open", "academic_free", "commercial", "registration"],
+      "description": "open: obtainable and usable without asking anyone. academic_free: free for academic use, commercial use needs a separate licence. commercial: paid licence required for any use. registration: free but requires an account or signed agreement."
+    },
+    "license": {"type": ["string", "null"]},
+    "license_url": {"type": "string", "format": "uri"},
+    "license_quote": {
+      "type": "string", "minLength": 10, "maxLength": 400,
+      "description": "One verbatim sentence from license_url that establishes the terms. Required whenever license is set, so that a later change of terms upstream stays auditable."
+    },
+    "license_verified_on": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "platforms": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "enum": ["linux", "macos", "windows", "web", "hpc", "gpu"]}},
+    "interface": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "enum": ["cli", "gui", "python", "r", "web", "rest_api", "library"]}},
+    "tags": {"type": "array", "minItems": 2, "maxItems": 14, "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_]*$"}},
+    "keywords": {"type": "array", "minItems": 3, "maxItems": 25, "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9 _.+/()'^*-]*$", "maxLength": 60}},
+    "verified": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["on"],
+      "properties": {
+        "on": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "doi_source": {"type": "string", "enum": ["crossref", "datacite", "publisher_page", "arxiv", "unverified"]},
+        "license_source": {"type": "string", "enum": ["repository_license_file", "repository_metadata", "official_page", "publisher_page", "package_metadata", "none_found", "unverified"]}
+      }
+    }
+  }
+}

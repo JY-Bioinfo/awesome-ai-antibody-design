@@ -1,0 +1,804 @@
+# Diffusion and flow-matching generative models - 26 entries
+#
+# HAND-MAINTAINED FILE. Add entries with:
+#     python3 tools/add_entry.py --json new_entries.json
+# which fills identifiers from public sources, validates against
+# schemas/method.schema.json, and regenerates the generated views.
+#
+# Field semantics: schemas/method.schema.json
+# Route and tag vocabularies: schemas/taxonomy.yaml, schemas/keywords.yaml
+- id: chroma
+  name: Chroma
+  route: diffusion_flow
+  year: 2023
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: Illuminating protein space with a programmable generative model
+    doi: 10.1038/s41586-023-06728-8
+  code:
+    status: open
+    url: https://github.com/generatebio/chroma
+    license: Apache-2.0
+    license_url: https://github.com/generatebio/chroma/blob/HEAD/LICENSE.txt
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - de_novo_design
+  - open_source
+  keywords:
+  - correlated diffusion respects polymer statistics
+  - random graph network scales subquadratically
+  - conditioners compose symmetry shape and text
+  - joint backbone and sequence design
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: classifier_free_guidance
+  name: Classifier-Free Guidance
+  route: diffusion_flow
+  year: 2022
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Classifier-Free Diffusion Guidance
+    arxiv: '2207.12598'
+  code:
+    status: none
+    license: null
+  lineage_children:
+  - property_guided_diffusion
+  - proteina
+  tags:
+  - general_ml
+  - denoising_diffusion
+  - no_code
+  keywords:
+  - joint conditional and unconditional training
+  - random dropout of the conditioning signal
+  - guided score as an extrapolated difference
+  - removes the external classifier
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: d3pm
+  name: D3PM
+  route: diffusion_flow
+  year: 2021
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: Structured Denoising Diffusion Models in Discrete State-Spaces
+    arxiv: '2107.03006'
+  code:
+    status: open
+    url: https://github.com/google-research/google-research/tree/master/d3pm
+    license: Apache-2.0
+    license_url: https://github.com/google-research/google-research/blob/HEAD/LICENSE
+  lineage_children:
+  - evodiff
+  - multiflow
+  tags:
+  - general_ml
+  - denoising_diffusion
+  - open_source
+  keywords:
+  - categorical transition matrices define the corruption
+  - absorbing state and uniform kernels
+  - discrete time reverse parameterisation
+  - auxiliary cross entropy loss term
+  - token generation without continuous relaxation
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: ddim
+  name: DDIM
+  route: diffusion_flow
+  year: 2021
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: Denoising Diffusion Implicit Models
+    arxiv: '2010.02502'
+  code:
+    status: open
+    url: https://github.com/ermongroup/ddim
+    license: MIT
+    license_url: https://github.com/ermongroup/ddim/blob/HEAD/LICENSE
+  lineage_children:
+  - chroma
+  - framediff
+  tags:
+  - general_ml
+  - denoising_diffusion
+  - open_source
+  keywords:
+  - non markovian forward process family
+  - deterministic sampling with fewer steps
+  - consistent latent space interpolation
+  - accelerated trajectory subsequence
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: ddpm
+  name: DDPM
+  route: diffusion_flow
+  year: 2020
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: Denoising Diffusion Probabilistic Models
+    arxiv: '2006.11239'
+  code:
+    status: open
+    url: https://github.com/hojonathanho/diffusion
+    license: null
+  lineage_children:
+  - ddim
+  - guided_diffusion
+  - d3pm
+  - foldingdiff
+  - rfdiffusion
+  - diffab
+  - dig
+  tags:
+  - general_ml
+  - denoising_diffusion
+  - open_source
+  keywords:
+  - simplified epsilon prediction training objective
+  - fixed variance reverse process
+  - denoising score matching connection
+  - linear beta noise schedule
+  - u net noise prediction backbone
+  - sampling as annealed langevin dynamics
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: diffusion_probabilistic_models
+  name: Diffusion Probabilistic Models
+  route: diffusion_flow
+  year: 2015
+  venue: ICML
+  venue_type: conference
+  paper:
+    title: Deep Unsupervised Learning using Nonequilibrium Thermodynamics
+    arxiv: '1503.03585'
+  code:
+    status: open
+    url: https://github.com/Sohl-Dickstein/Diffusion-Probabilistic-Models
+    license: MIT
+    license_url: https://github.com/Sohl-Dickstein/Diffusion-Probabilistic-Models/blob/HEAD/LICENSE
+  lineage_children:
+  - ddpm
+  tags:
+  - general_ml
+  - denoising_diffusion
+  - open_source
+  keywords:
+  - forward gaussian noising markov chain
+  - learned reverse trajectory
+  - variational bound on the log likelihood
+  - binomial diffusion for discrete data
+  - annealed noise schedule
+  - tractable normalisation of the model
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: evodiff
+  name: EvoDiff
+  route: diffusion_flow
+  year: 2023
+  venue: bioRxiv
+  venue_type: preprint
+  paper:
+    title: 'Protein generation with evolutionary diffusion: sequence is all you need'
+    doi: 10.1101/2023.09.11.556673
+    biorxiv: 2023.09.11.556673
+  code:
+    status: open
+    url: https://github.com/microsoft/evodiff
+    license: MIT
+    license_url: https://github.com/microsoft/evodiff/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - de_novo_design
+  - open_source
+  keywords:
+  - order agnostic autoregressive discrete diffusion
+  - sequence space generation without structure
+  - alignment conditioned scaffold generation
+  - disordered region generation
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: flow_matching_generative
+  name: Flow Matching
+  route: diffusion_flow
+  year: 2023
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: Flow Matching for Generative Modeling
+    arxiv: '2210.02747'
+  code:
+    status: open
+    url: https://github.com/facebookresearch/flow_matching
+    license: CC-BY-NC-4.0
+    license_url: https://github.com/facebookresearch/flow_matching/blob/HEAD/LICENSE
+    noncommercial_restriction: true
+  lineage_children:
+  - frameflow
+  - foldflow
+  - multiflow
+  - proteina
+  - dyab
+  - alphaflow
+  tags:
+  - general_ml
+  - flow_matching
+  - academic_only
+  keywords:
+  - regress a vector field along probability paths
+  - conditional objective avoids simulation
+  - optimal transport gaussian paths
+  - continuous normalising flow trained without ode solves
+  - diffusion paths as a special case
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: foldflow
+  name: FoldFlow
+  route: diffusion_flow
+  year: 2024
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: SE(3)-Stochastic Flow Matching for Protein Backbone Generation
+    arxiv: '2310.02391'
+  code:
+    status: open
+    url: https://github.com/DreamFold/FoldFlow
+    license: CC-BY-NC-4.0
+    license_url: https://github.com/DreamFold/FoldFlow/blob/HEAD/LICENSE
+    noncommercial_restriction: true
+  tags:
+  - general_protein
+  - flow_matching
+  - equivariant_network
+  - de_novo_design
+  - academic_only
+  keywords:
+  - riemannian flow matching on se3 frames
+  - optimal transport and stochastic variants
+  - simulation free training on protein frames
+  - robust to the choice of prior
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: foldingdiff
+  name: FoldingDiff
+  route: diffusion_flow
+  year: 2024
+  venue: Nature Communications
+  venue_type: journal
+  paper:
+    title: Protein structure generation via folding diffusion
+    doi: 10.1038/s41467-024-45051-2
+    arxiv: '2209.15611'
+  code:
+    status: open
+    url: https://github.com/microsoft/foldingdiff
+    license: MIT
+    license_url: https://github.com/microsoft/foldingdiff/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - de_novo_design
+  - open_source
+  keywords:
+  - internal angle representation of the backbone
+  - wrapped gaussian diffusion on torsions
+  - transformer denoiser over residue angles
+  - designability judged by refolding the design
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: framediff
+  name: FrameDiff
+  route: diffusion_flow
+  year: 2023
+  venue: ICML
+  venue_type: conference
+  paper:
+    title: SE(3) diffusion model with application to protein backbone generation
+    arxiv: '2302.02277'
+  code:
+    status: open
+    url: https://github.com/jasonkyuyim/se3_diffusion
+    license: MIT
+    license_url: https://github.com/jasonkyuyim/se3_diffusion/blob/HEAD/LICENSE
+  lineage_children:
+  - frameflow
+  - igdiff
+  - multiflow
+  - confdiff
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - equivariant_network
+  - de_novo_design
+  - open_source
+  keywords:
+  - diffusion over se3 rigid body frames
+  - invariant score on rotations and translations
+  - score matching on so3
+  - frame based backbone parameterisation
+  - no pretrained structure predictor required
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: frameflow
+  name: FrameFlow
+  route: diffusion_flow
+  year: 2023
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: Fast protein backbone generation with SE(3) flow matching
+    arxiv: '2310.05297'
+  code:
+    status: open
+    url: https://github.com/microsoft/protein-frame-flow
+    license: MIT
+    license_url: https://github.com/microsoft/protein-frame-flow/blob/HEAD/LICENSE
+  lineage_children:
+  - multiflow
+  tags:
+  - general_protein
+  - flow_matching
+  - equivariant_network
+  - de_novo_design
+  - open_source
+  keywords:
+  - flow matching on the se3 manifold
+  - fewer sampling steps than score based frames
+  - rotation conditional vector field
+  - inference time schedule tuning
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: genie
+  name: Genie
+  route: diffusion_flow
+  year: 2023
+  venue: ICML
+  venue_type: conference
+  paper:
+    title: Generating Novel, Designable, and Diverse Protein Structures by Equivariantly Diffusing
+      Oriented Residue Clouds
+    arxiv: '2301.12485'
+  code:
+    status: open
+    url: https://github.com/aqlaboratory/genie
+    license: Apache-2.0
+    license_url: https://github.com/aqlaboratory/genie/blob/HEAD/LICENSE.md
+  lineage_children:
+  - genie2
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - equivariant_network
+  - de_novo_design
+  - open_source
+  keywords:
+  - oriented residue cloud representation
+  - asymmetric encoder decoder denoiser
+  - gaussian diffusion on c alpha coordinates
+  - frenet serret frames built from coordinates
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: genie2
+  name: Genie 2
+  route: diffusion_flow
+  year: 2024
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'Out of Many, One: Designing and Scaffolding Proteins at the Scale of the Structural
+      Universe with Genie 2'
+    arxiv: '2405.15489'
+  code:
+    status: open
+    url: https://github.com/aqlaboratory/genie2
+    license: Apache-2.0
+    license_url: https://github.com/aqlaboratory/genie2/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - de_novo_design
+  - open_source
+  keywords:
+  - trained on afdb scale predicted structures
+  - multi motif scaffolding without a fixed order
+  - single and multiple motif conditioning
+  - improved designability and diversity
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: guided_diffusion
+  name: Guided Diffusion
+  route: diffusion_flow
+  year: 2021
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: Diffusion Models Beat GANs on Image Synthesis
+    arxiv: '2105.05233'
+  code:
+    status: open
+    url: https://github.com/openai/guided-diffusion
+    license: MIT
+    license_url: https://github.com/openai/guided-diffusion/blob/HEAD/LICENSE
+  lineage_children:
+  - chroma
+  - property_guided_diffusion
+  tags:
+  - general_ml
+  - denoising_diffusion
+  - open_source
+  keywords:
+  - classifier gradient guides the reverse process
+  - guidance scale trades diversity for fidelity
+  - cascaded upsampling stack
+  - adaptive group normalisation conditioning
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: multiflow
+  name: MultiFlow
+  route: diffusion_flow
+  year: 2024
+  venue: ICML
+  venue_type: conference
+  paper:
+    title: 'Generative Flows on Discrete State-Spaces: Enabling Multimodal Flows with Applications
+      to Protein Co-Design'
+    arxiv: '2402.04997'
+  code:
+    status: open
+    url: https://github.com/jasonkyuyim/multiflow
+    license: MIT
+    license_url: https://github.com/jasonkyuyim/multiflow/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - flow_matching
+  - de_novo_design
+  - open_source
+  keywords:
+  - discrete flow models with a ctmc generator
+  - joint sequence and structure co generation
+  - multimodal continuous and discrete flows
+  - distillation of the discrete sampler
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: ncsn
+  name: NCSN
+  route: diffusion_flow
+  year: 2019
+  venue: NeurIPS
+  venue_type: conference
+  paper:
+    title: Generative Modeling by Estimating Gradients of the Data Distribution
+    arxiv: '1907.05600'
+  code:
+    status: open
+    url: https://github.com/ermongroup/ncsn
+    license: GPL-3.0
+    license_url: https://github.com/ermongroup/ncsn/blob/HEAD/LICENSE
+  lineage_children:
+  - score_sde
+  tags:
+  - general_ml
+  - score_matching
+  - open_source
+  keywords:
+  - noise conditional score network
+  - denoising score matching at many noise levels
+  - annealed langevin dynamics sampling
+  - manifold hypothesis motivates noise perturbation
+  - one network shared across noise scales
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: protdiff_smcdiff
+  name: ProtDiff / SMCDiff
+  route: diffusion_flow
+  year: 2023
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: Diffusion probabilistic modeling of protein backbones in 3D for the motif-scaffolding
+      problem
+    arxiv: '2206.04119'
+  code:
+    status: open
+    url: https://github.com/blt2114/ProtDiff_SMCDiff
+    license: null
+  lineage_children:
+  - rfdiffusion
+  - genie
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - de_novo_design
+  - open_source
+  keywords:
+  - c alpha only backbone diffusion
+  - sequential monte carlo conditional sampling
+  - motif scaffolding posed as inpainting
+  - particle filter corrects the conditional bias
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: proteina
+  name: Proteina
+  route: diffusion_flow
+  year: 2025
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: 'Proteina: Scaling Flow-based Protein Structure Generative Models'
+    arxiv: '2503.00710'
+  code:
+    status: open
+    url: https://github.com/NVIDIA-Digital-Bio/proteina
+    license: Custom-Academic-NonCommercial
+    license_url: https://github.com/NVIDIA-Digital-Bio/proteina/blob/main/LICENSE
+    noncommercial_restriction: true
+  tags:
+  - general_protein
+  - flow_matching
+  - de_novo_design
+  - academic_only
+  keywords:
+  - scaled non equivariant transformer denoiser
+  - fold class conditioning by cath labels
+  - twenty one million synthetic training structures
+  - hierarchical fold class guidance
+  - new metrics for diversity and novelty
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: proteinsgm
+  name: ProteinSGM
+  route: diffusion_flow
+  year: 2023
+  venue: Nature Computational Science
+  venue_type: journal
+  paper:
+    title: Score-based generative modeling for de novo protein design
+    doi: 10.1038/s43588-023-00440-3
+  code:
+    status: open
+    url: https://gitlab.com/mjslee0921/proteinsgm
+    license: null
+  tags:
+  - general_protein
+  - score_matching
+  - de_novo_design
+  - open_source
+  keywords:
+  - inter residue distance and angle images
+  - image inpainting formulation of conditional design
+  - rosetta minimisation recovers coordinates
+  - experimentally characterised de novo designs
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: unverified
+- id: protpardelle
+  name: Protpardelle
+  route: diffusion_flow
+  year: 2024
+  venue: Proceedings of the National Academy of Sciences
+  venue_type: journal
+  paper:
+    title: An all-atom protein generative model
+    doi: 10.1073/pnas.2311500121
+  code:
+    status: open
+    url: https://github.com/ProteinDesignLab/protpardelle
+    license: MIT
+    license_url: https://github.com/ProteinDesignLab/protpardelle/blob/HEAD/LICENSE
+  tags:
+  - general_protein
+  - denoising_diffusion
+  - side_chain_packing
+  - de_novo_design
+  - open_source
+  keywords:
+  - superposition over side chain states
+  - all atom coordinates generated jointly
+  - backbone diffusion with sequence conditioned packing
+  - mini protein designs tested experimentally
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: rectified_flow
+  name: Rectified Flow
+  route: diffusion_flow
+  year: 2023
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: 'Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow'
+    arxiv: '2209.03003'
+  code:
+    status: open
+    url: https://github.com/gnobitab/RectifiedFlow
+    license: null
+  lineage_children:
+  - foldflow
+  - proteina
+  tags:
+  - general_ml
+  - flow_matching
+  - open_source
+  keywords:
+  - straight line transport between two distributions
+  - reflow procedure straightens trajectories
+  - one step generation after distillation
+  - linear interpolation replaces a curved ode
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
+- id: rfdiffusion
+  name: RFdiffusion
+  route: diffusion_flow
+  year: 2023
+  venue: Nature
+  venue_type: journal
+  paper:
+    title: De novo design of protein structure and function with RFdiffusion
+    doi: 10.1038/s41586-023-06415-8
+  code:
+    status: open
+    url: https://github.com/RosettaCommons/RFdiffusion
+    license: BSD-3-Clause
+    license_url: https://github.com/RosettaCommons/RFdiffusion/blob/HEAD/LICENSE
+  lineage_children:
+  - rfantibody
+  - germinal
+  tags:
+  - general_protein
+  - miniprotein_binder
+  - denoising_diffusion
+  - de_novo_design
+  - open_source
+  keywords:
+  - rosettafold fine tuned as a denoiser
+  - self conditioning on the previous prediction
+  - binder design symmetric oligomers motif scaffolding
+  - designs validated by crystallography and cryo em
+  verified:
+    'on': '2026-08-14'
+    doi_source: crossref
+    license_source: repository_license_file
+- id: riemannian_flow_matching
+  name: Riemannian Flow Matching
+  route: diffusion_flow
+  year: 2024
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: Flow Matching on General Geometries
+    arxiv: '2302.03660'
+  code:
+    status: open
+    url: https://github.com/facebookresearch/riemannian-fm
+    license: CC-BY-NC-4.0
+    license_url: https://github.com/facebookresearch/riemannian-fm/blob/HEAD/LICENSE
+    noncommercial_restriction: true
+  lineage_children:
+  - foldflow
+  - frameflow
+  tags:
+  - general_ml
+  - flow_matching
+  - academic_only
+  keywords:
+  - premetric based conditional vector fields
+  - simple manifolds need no divergence computation
+  - geodesic interpolation paths
+  - spheres tori and general manifolds
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: score_sde
+  name: Score SDE
+  route: diffusion_flow
+  year: 2021
+  venue: ICLR
+  venue_type: conference
+  paper:
+    title: Score-Based Generative Modeling through Stochastic Differential Equations
+    arxiv: '2011.13456'
+  code:
+    status: open
+    url: https://github.com/yang-song/score_sde
+    license: Apache-2.0
+    license_url: https://github.com/yang-song/score_sde/blob/HEAD/LICENSE
+  lineage_children:
+  - framediff
+  - protdiff_smcdiff
+  - proteinsgm
+  - str2str
+  tags:
+  - general_ml
+  - score_matching
+  - open_source
+  keywords:
+  - continuous time forward sde
+  - variance preserving and variance exploding limits
+  - reverse time sde driven by the score
+  - probability flow ode likelihood
+  - predictor corrector samplers
+  - controllable generation by conditional score
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: repository_license_file
+- id: stochastic_interpolants
+  name: Stochastic Interpolants
+  route: diffusion_flow
+  year: 2023
+  venue: arXiv
+  venue_type: preprint
+  paper:
+    title: 'Stochastic Interpolants: A Unifying Framework for Flows and Diffusions'
+    arxiv: '2303.08797'
+  code:
+    status: open
+    url: https://github.com/malbergo/stochastic-interpolants
+    license: null
+  lineage_children:
+  - foldflow
+  tags:
+  - general_ml
+  - stochastic_interpolant
+  - open_source
+  keywords:
+  - interpolant connects two arbitrary densities
+  - velocity and score are both learnable
+  - family of sdes with the same marginals
+  - unifies flow and diffusion training losses
+  verified:
+    'on': '2026-08-14'
+    doi_source: arxiv
+    license_source: none_found
