@@ -6,8 +6,8 @@ message: >-
   recorded in each entry are theirs, not this repository's.
 type: dataset
 authors:
-  - given-names: YOUR-GIVEN-NAME
-    family-names: YOUR-FAMILY-NAME
+  - given-names: Jinyuan
+    family-names: Guo
     # orcid: "https://orcid.org/0000-0000-0000-0000"
 repository-code: "https://github.com/JY-Bioinfo/awesome-ai-antibody-design"
 license: CC-BY-4.0

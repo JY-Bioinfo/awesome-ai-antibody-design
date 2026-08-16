@@ -29,7 +29,7 @@ import xml.etree.ElementTree as ET
 
 UA = "awesome-ai-antibody-design/0.2 (+https://github.com/; catalogue verification)"
 CROSSREF = "https://api.crossref.org/works"
-MAILTO = "openaccess@example.org"  # replaced by the maintainer before first push
+MAILTO = "jinyuan.guo.pku@outlook.com"  # replaced by the maintainer before first push
 SLEEP = 1.2
 TITLE_MATCH = 0.82
 
