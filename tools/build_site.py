@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate the static site from the data layer.
 
-Called by tools/build.py. Writes site/data.json, site/index.html, site/style.css
+Called by tools/build.py. Writes site/data.json, site/catalogue.html, site/style.css
 and site/app.js. The page is a single static file that filters a JSON payload in
 the browser: no build step, no dependencies, no tracking, and it works when opened
 from disk as well as from GitHub Pages.
@@ -154,7 +154,7 @@ experimental methods, software and data resources for antibody engineering.">
   was read at its source.</p>
   <p class="meta"><span id="counts"></span> &middot; sources checked through
   <span id="checked"></span> &middot;
-  <a href="roadmap.html">roadmap</a> &middot;
+  <a href="index.html">roadmap</a> &middot;
   <a href="https://github.com/JY-Bioinfo/awesome-ai-antibody-design">repository</a></p>
 </header>
 
@@ -417,7 +417,7 @@ def build(db: dict, out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
     (out / "data.json").write_text(
         json.dumps(payload(db), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    (out / "index.html").write_text(INDEX_HTML, encoding="utf-8")
+    (out / "catalogue.html").write_text(INDEX_HTML, encoding="utf-8")
     (out / "style.css").write_text(STYLE_CSS, encoding="utf-8")
     (out / "app.js").write_text(APP_JS, encoding="utf-8")
     import build_roadmap

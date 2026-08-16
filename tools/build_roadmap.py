@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the roadmap view: site/roadmap.json, roadmap.html, roadmap.js, roadmap.css.
+"""Generate the roadmap view: site/roadmap.json, index.html, roadmap.js, roadmap.css.
+
+The roadmap is the landing page (site/index.html); the searchable catalogue lives at
+site/catalogue.html.
 
 The roadmap is a swimlane timeline. One lane per route, lanes grouped into the seven
 stages declared in schemas/taxonomy.yaml, x axis by publication year, one dot per method
@@ -121,7 +124,7 @@ which work each technique descends from.">
   physics and design, to developability and evaluation. A curve joins a work to the
   entries here that inherit its technique.</p>
   <p class="meta"><span id="rm-counts"></span> &middot;
-  <a href="index.html">catalogue and search</a> &middot;
+  <a href="catalogue.html">catalogue and search</a> &middot;
   <a href="https://github.com/JY-Bioinfo/awesome-ai-antibody-design">repository</a></p>
 </header>
 
@@ -475,7 +478,7 @@ function detail() {
       <dt>descends from</dt><dd>${list([...up])}</dd>
       <dt>inherited by</dt><dd>${list([...down])}</dd>
     </dl>
-    <p class="meta"><a href="index.html#q=${encodeURIComponent(n.id)}">open in catalogue</a></p>`;
+    <p class="meta"><a href="catalogue.html#q=${encodeURIComponent(n.id)}">open in catalogue</a></p>`;
 }
 
 function controls() {
@@ -528,7 +531,7 @@ function stagedIndex() {
       const lane = RM.lanes.find((l) => l.route === r);
       const items = RM.nodes.filter((n) => n.route === r)
         .sort((a, b) => a.year - b.year || a.name.localeCompare(b.name))
-        .map((n) => `<li><a href="index.html#q=${encodeURIComponent(n.id)}">${esc(n.name)}</a>
+        .map((n) => `<li><a href="catalogue.html#q=${encodeURIComponent(n.id)}">${esc(n.name)}</a>
           <span class="meta">${n.year}</span></li>`).join("");
       return `<h4>${esc(lane.title)}</h4><ol>${items}</ol>`;
     }).join("");
@@ -554,6 +557,6 @@ def build(db: dict, out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
     (out / "roadmap.json").write_text(
         json.dumps(payload(db), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    (out / "roadmap.html").write_text(ROADMAP_HTML, encoding="utf-8")
+    (out / "index.html").write_text(ROADMAP_HTML, encoding="utf-8")
     (out / "roadmap.css").write_text(ROADMAP_CSS, encoding="utf-8")
     (out / "roadmap.js").write_text(ROADMAP_JS, encoding="utf-8")

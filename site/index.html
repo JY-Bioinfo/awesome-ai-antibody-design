@@ -3,41 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Awesome AI Antibody Design</title>
-<meta name="description" content="A verified catalogue of AI, physics-based and
-experimental methods, software and data resources for antibody engineering.">
+<title>Roadmap - Awesome AI Antibody Design</title>
+<meta name="description" content="Swimlane roadmap of AI, physics-based and experimental
+antibody engineering methods: one lane per technical route, dots by year, curves showing
+which work each technique descends from.">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="roadmap.css">
 </head>
 <body>
 <header>
-  <h1>Awesome AI Antibody Design</h1>
-  <p class="lede">A catalogue of methods, software, data resources and reading for
-  antibody engineering: protein language models, geometric deep learning, diffusion and
-  flow matching, structure prediction, conformational ensembles, force fields and
-  molecular dynamics, classical CADD, affinity maturation, developability, humanization
-  and library design. Every entry carries a resolvable identifier and the licence that
-  was read at its source.</p>
-  <p class="meta"><span id="counts"></span> &middot; sources checked through
-  <span id="checked"></span> &middot;
-  <a href="roadmap.html">roadmap</a> &middot;
+  <h1>Roadmap</h1>
+  <p class="lede">Every method entry placed on its technical route and its publication
+  year. Lanes are grouped into the stages a project meets them in, from the
+  representations and generative frameworks the field builds on, through structure,
+  physics and design, to developability and evaluation. A curve joins a work to the
+  entries here that inherit its technique.</p>
+  <p class="meta"><span id="rm-counts"></span> &middot;
+  <a href="catalogue.html">catalogue and search</a> &middot;
   <a href="https://github.com/JY-Bioinfo/awesome-ai-antibody-design">repository</a></p>
 </header>
 
 <main>
-<section id="controls">
-  <input id="q" type="search" placeholder="Search name, title, tag or keyword" autocomplete="off">
-  <div id="chips"></div>
-  <div id="facets"></div>
-  <p class="meta"><span id="shown"></span> <button id="reset" type="button">clear filters</button></p>
+<section id="rm-controls">
+  <input id="rm-q" type="search" placeholder="Search name, tag or keyword" autocomplete="off">
+  <div id="rm-stage-filters"></div>
+  <p class="meta rm-row">
+    <label><input type="checkbox" id="rm-ab-only"> antibody-anchored entries only</label>
+    <label>from <select id="rm-from"></select></label>
+    <span id="rm-shown"></span>
+    <button id="rm-reset" type="button">clear</button>
+  </p>
 </section>
-<section id="results"></section>
+
+<section id="rm-plot-wrap">
+  <div id="rm-plot"></div>
+  <aside id="rm-detail"><p class="meta">Select a dot to see the entry, its ancestors and
+  the entries that inherit from it.</p></aside>
+</section>
+
+<section id="rm-legend"></section>
+
+<section id="rm-index">
+  <h2>Staged index</h2>
+  <div id="rm-index-body"></div>
+</section>
 </main>
 
 <footer>
   <p>Catalogue text and data: CC BY 4.0. Code in <code>tools/</code>: MIT.
-  Licences and access terms are recorded as stated by each source on the date shown
-  and are not legal advice.</p>
+  Lanes and stages come from <code>schemas/taxonomy.yaml</code>; positions come from the
+  publication year in the data. Nothing on this page is a ranking.</p>
 </footer>
-<script src="app.js"></script>
+<script src="roadmap.js"></script>
 </body>
 </html>

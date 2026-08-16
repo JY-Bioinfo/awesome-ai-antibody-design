@@ -676,9 +676,10 @@ def test_roadmap_lanes_cover_every_route_and_stage(db, roadmap):
 
 
 def test_roadmap_page_loads_the_generated_json(roadmap):
-    html = (ROOT / "site/roadmap.html").read_text(encoding="utf-8")
+    # The roadmap is the landing page (site/index.html).
+    html = (ROOT / "site/index.html").read_text(encoding="utf-8")
     for asset in ("roadmap.css", "roadmap.js"):
-        assert asset in html, f"roadmap.html does not load {asset}"
+        assert asset in html, f"site/index.html does not load {asset}"
     js = (ROOT / "site/roadmap.js").read_text(encoding="utf-8")
     assert "roadmap.json" in js, "roadmap.js does not fetch the generated payload"
     for key in ("stages", "lanes", "nodes", "edges", "axis"):
@@ -687,17 +688,19 @@ def test_roadmap_page_loads_the_generated_json(roadmap):
 
 
 def test_site_pages_link_both_ways():
-    """Either page is a plausible entry point, so each has to reach the other."""
-    index = (ROOT / "site/index.html").read_text(encoding="utf-8")
-    roadmap_html = (ROOT / "site/roadmap.html").read_text(encoding="utf-8")
-    assert "roadmap.html" in index, "index.html does not link to the roadmap"
-    assert "index.html" in roadmap_html, "roadmap.html does not link back to the catalogue"
+    """Either page is a plausible entry point, so each has to reach the other.
+    The roadmap is the landing page (index.html); the catalogue lives at catalogue.html."""
+    roadmap_html = (ROOT / "site/index.html").read_text(encoding="utf-8")
+    catalogue = (ROOT / "site/catalogue.html").read_text(encoding="utf-8")
+    assert "catalogue.html" in roadmap_html, "index.html does not link to the catalogue"
+    assert "index.html" in catalogue, "catalogue.html does not link back to the roadmap"
 
 
 def test_site_has_no_build_timestamp():
     """A timestamp would make every rebuild dirty and break the freshness gate."""
-    for rel in ("site/index.html", "site/data.json", "site/app.js",
-                "site/roadmap.html", "site/roadmap.json", "site/roadmap.js"):
+    for rel in ("site/index.html", "site/catalogue.html", "site/data.json",
+                "site/app.js", "site/style.css", "site/roadmap.json",
+                "site/roadmap.js", "site/roadmap.css"):
         text = (ROOT / rel).read_text(encoding="utf-8")
         assert not re.search(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", text), f"{rel}: has a timestamp"
 

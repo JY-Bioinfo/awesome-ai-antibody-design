@@ -22,7 +22,7 @@ Checked here:
 
 Generated, never edited by hand:
   docs/catalog.md  docs/artifacts.md  docs/data-resources.md  docs/keyword-index.md
-  docs/reading.md  data/index.json  site/stats.json  site/index.html  site/data.json
+  docs/reading.md  data/index.json  site/stats.json  site/catalogue.html  site/data.json
 """
 from __future__ import annotations
 
@@ -496,7 +496,7 @@ def gen_keyword_index(db: dict, out: Path) -> None:
 
 
 def gen_lineage_roadmap(db: dict, out: Path) -> None:
-    """Text form of site/roadmap.html: stage, route, entries by year, lineage edges.
+    """Text form of the roadmap (site/index.html): stage, route, entries by year, lineage edges.
 
     Same data as the interactive view, so the roadmap survives a reader who never opens
     the site. Ordering is stage order, then year: no ranking is expressed."""
@@ -507,7 +507,7 @@ def gen_lineage_roadmap(db: dict, out: Path) -> None:
              "Every method entry on its technical route and its publication year, grouped "
              "into the stages declared in [`../schemas/taxonomy.yaml`]"
              "(../schemas/taxonomy.yaml). Stage is a property of the route, so an entry "
-             "inherits it. The interactive version of this view is `site/roadmap.html`.", ""]
+             "inherits it. The interactive version of this view is `site/index.html`.", ""]
     for stage in sorted(db["stages"], key=lambda s: s["order"]):
         routes = [r for r in db["routes"] if stage_of[r] == stage["id"]]
         lines += [f"## {stage['order']}. {stage['title']}", ""]

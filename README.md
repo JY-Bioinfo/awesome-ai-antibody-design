@@ -58,7 +58,7 @@ scored, ranked or reviewed: the catalogue records what exists and what its terms
 | [`docs/keyword-index.md`](docs/keyword-index.md) | Generated view: every tag and keyword with the ids that carry it. |
 | [`docs/lineage-roadmap.md`](docs/lineage-roadmap.md) | Generated view: every method by stage, route and year, with the entries that inherit from it. |
 | [`docs/scholars.md`](docs/scholars.md) | Maintenance record: the research groups whose record is re-checked as a group, what each one has here, and what was surveyed and left out. |
-| [`site/`](site) | Static, searchable site published with GitHub Pages: catalogue search in `index.html`, the swimlane roadmap in `roadmap.html`. |
+| [`site/`](site) | Static site published with GitHub Pages: the swimlane roadmap is the landing page (`index.html`), with catalogue search at `catalogue.html`. |
 | [`tools/`](tools) | Build, verification and maintenance scripts. |
 | [`AGENTS.md`](AGENTS.md) | The contract for adding entries, including automated contributions. |
 

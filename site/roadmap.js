@@ -226,7 +226,7 @@ function detail() {
       <dt>descends from</dt><dd>${list([...up])}</dd>
       <dt>inherited by</dt><dd>${list([...down])}</dd>
     </dl>
-    <p class="meta"><a href="index.html#q=${encodeURIComponent(n.id)}">open in catalogue</a></p>`;
+    <p class="meta"><a href="catalogue.html#q=${encodeURIComponent(n.id)}">open in catalogue</a></p>`;
 }
 
 function controls() {
@@ -279,7 +279,7 @@ function stagedIndex() {
       const lane = RM.lanes.find((l) => l.route === r);
       const items = RM.nodes.filter((n) => n.route === r)
         .sort((a, b) => a.year - b.year || a.name.localeCompare(b.name))
-        .map((n) => `<li><a href="index.html#q=${encodeURIComponent(n.id)}">${esc(n.name)}</a>
+        .map((n) => `<li><a href="catalogue.html#q=${encodeURIComponent(n.id)}">${esc(n.name)}</a>
           <span class="meta">${n.year}</span></li>`).join("");
       return `<h4>${esc(lane.title)}</h4><ol>${items}</ol>`;
     }).join("");

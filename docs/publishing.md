@@ -28,9 +28,10 @@ python3 tools/build.py                         # site/ is generated, so rebuild 
 | `Awesome AI Antibody Design maintainers` | `tools/LICENSE` | `--copyright`, defaulting to the author name |
 | `openaccess@example.org` | `MAILTO` in `tools/verify.py` | `--email`; Crossref asks API callers to identify themselves |
 
-`site/index.html` and `site/roadmap.html` carry the owner too, but they are generated: the
-placeholder lives in `tools/build_site.py` and `tools/build_roadmap.py` and reaches the site
-through `tools/build.py`. `tests/test_data_integrity.py` reads the tables in
+`site/index.html` (the roadmap landing page) and `site/catalogue.html` carry the owner too,
+but they are generated: the placeholder lives in `tools/build_roadmap.py` and
+`tools/build_site.py` and reaches the site through `tools/build.py`.
+`tests/test_data_integrity.py` reads the tables in
 `tools/set_identity.py`, so a new file that carries a placeholder fails the suite until it is
 registered there, and a half-finished replacement fails it as well.
 

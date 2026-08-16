@@ -2,7 +2,7 @@
 
 # Lineage roadmap
 
-Every method entry on its technical route and its publication year, grouped into the stages declared in [`../schemas/taxonomy.yaml`](../schemas/taxonomy.yaml). Stage is a property of the route, so an entry inherits it. The interactive version of this view is `site/roadmap.html`.
+Every method entry on its technical route and its publication year, grouped into the stages declared in [`../schemas/taxonomy.yaml`](../schemas/taxonomy.yaml). Stage is a property of the route, so an entry inherits it. The interactive version of this view is `site/index.html`.
 
 ## 1. Foundational representations
 

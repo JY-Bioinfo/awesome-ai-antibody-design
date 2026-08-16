@@ -12,9 +12,10 @@ that carries one, which keeps the set from being half-replaced.
 
     python3 tools/set_identity.py --check      # report what is still unresolved
 
-Run `python3 tools/build.py` afterwards. `site/index.html` and `site/roadmap.html` are
-generated, so the owner placeholder lives in `tools/build_site.py` and
-`tools/build_roadmap.py` and reaches the site only through a rebuild.
+Run `python3 tools/build.py` afterwards. `site/index.html` (the roadmap landing page)
+and `site/catalogue.html` (the searchable catalogue) are generated, so the owner
+placeholder lives in `tools/build_roadmap.py` and `tools/build_site.py` and reaches
+the site only through a rebuild.
 
 `docs/publishing.md` documents the placeholders and is left alone on purpose: it has to keep
 naming them to stay readable. `tests/test_data_integrity.py` imports the tables below, so a
@@ -52,8 +53,8 @@ TARGETS: dict[str, tuple[str, ...]] = {
 
 # generated files that inherit a placeholder from their generator
 GENERATED: dict[str, str] = {
-    "site/index.html": "tools/build_site.py",
-    "site/roadmap.html": "tools/build_roadmap.py",
+    "site/index.html": "tools/build_roadmap.py",
+    "site/catalogue.html": "tools/build_site.py",
 }
 
 # files that have to name the placeholders to do their job: the documentation, and the
